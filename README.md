@@ -186,6 +186,7 @@ de cine. Dices «edita mi video con la plantilla …» y funciona sin instalar n
 
 ### Crear apps (sin ser programadora)
 - `seguridad-tu-app-f100k` — Revisa, arregla y PRUEBA la seguridad de tu app antes de publicarla (27 controles, solo los que aplican a tu tipo de app) y te deja un informe en palabras simples
+- `videos-avatar-formula100k` — Convierte una idea o guion en un video hablado por un avatar con tu cara y tu voz real (pones tus propias llaves)
 - `agente-whatsapp-f100k` — Agente de IA en el WhatsApp de tu negocio que conversa, recuerda y agenda en Cal.com, solo por la API oficial de Meta (para que no te baneen el número)
 - `constructor-miniapps-f100k` — Construye mini-apps reales y las despliega: extensiones de Chrome, scrapers, calculadoras, generadores, analizadores, quizzes capta-correos, dashboards y mini-SaaS de suscripción. Motor de las 20 plantillas del artifact "40 Trucos de Claude + 20 Mini-Apps"
 - `landing-producto-formula100k` — Landing de venta con mockups, copy, Stripe y deploy en Vercel

@@ -1,4 +1,4 @@
-// ESCENA DE EJEMPLO «Las batidoras, 1954»: estacionamiento -> un vendedor se asusta -> la cámara entra por la
+// ESCENA «FONDA» (las batidoras, 1954): estacionamiento -> un vendedor se asusta -> la cámara entra por la
 // ventana -> fila de 8 batidoras. Una sola toma continua. Usa el look del motor (tinta, two-tone, tarjetas de
 // personaje, desenfoque, grade) desde ../../motor; el mundo y la cámara son de esta escena. Cópiala para hacer las tuyas.
 import * as THREE from "three";

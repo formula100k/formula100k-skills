@@ -1,4 +1,4 @@
-// Composición de la escena de ejemplo. Cadena de post del motor: tinta -> desenfoque -> bloom -> tone map -> grade.
+// Corto «Tus excusas». Misma cadena de post que la skill: tinta -> desenfoque -> bloom -> tone map -> grade.
 import React, { useEffect, useMemo } from "react";
 import * as THREE from "three";
 import { AbsoluteFill, getInputProps, useCurrentFrame } from "remotion";
@@ -9,9 +9,10 @@ import { BlendFunction, BloomEffect, ToneMappingEffect, ToneMappingMode } from "
 import { InkPass, noInkFallback } from "../../motor/ink";
 import { LensBlur } from "../../motor/lensblur";
 import { GradeEffect, GRADES, GRADE_STRENGTH, gradeFor } from "../../motor/grade";
-import { Mundo, TOTAL } from "./mundo";
+import { Mundo, Shot } from "./mundo";
 
-export const EJEMPLO_FRAMES = TOTAL;
+const DEF: Shot = { s: "fuera", n: 150, talk: "", who: "t", cue: [] };
+export const shotOf = (): Shot => (getInputProps() as { shot?: Shot }).shot ?? DEF;
 const fwd = new THREE.Vector3(), fpt = new THREE.Vector3();
 const makeBloom = () => {
   const b = new BloomEffect({ blendFunction: BlendFunction.ADD, intensity: 0.5, luminanceThreshold: 1.0, luminanceSmoothing: 0.2, mipmapBlur: true, levels: 6, radius: 0.6 });
@@ -23,7 +24,8 @@ const makeBloom = () => {
 const Inner: React.FC = () => {
   const f = useCurrentFrame();
   const { camera, scene } = useThree();
-  const mundo = useMemo(() => new Mundo(), []);
+  const mundo = useMemo(() => new Mundo(shotOf()), []);
+  const gl = useThree((s) => s.gl); gl.localClippingEnabled = true;
   const fx = useMemo(() => ({
     ink: new InkPass(scene, camera as THREE.PerspectiveCamera),
     lens: new LensBlur({ maxCoC: 24, nearScale: 1.2 }),
@@ -53,7 +55,7 @@ const Inner: React.FC = () => {
   return (<><primitive object={mundo.root} dispose={null} />{post}</>);
 };
 
-export const Ejemplo: React.FC = () => (
+export const Calle: React.FC = () => (
   <AbsoluteFill style={{ background: "#cfe3f2" }}>
     <ThreeCanvas width={1080} height={1920} shadows gl={{ antialias: false, stencil: false, powerPreference: "high-performance", toneMappingExposure: 1.0 }}
       camera={{ fov: 36, near: 0.1, far: 1500 }}>

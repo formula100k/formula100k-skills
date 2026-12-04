@@ -55,7 +55,7 @@ Mismo molde en todos; ninguno menciona reels ni embudos. Haz exactamente eso.
 
 Esta skill es el **examen final del módulo de Creación de Contenido**. La alumna corre
 una sola skill sobre SU nicho y termina con la misma página de caso de estudio que
-produjo la alumna Mafe Rojas en `crucerista-camba-club.netlify.app`: investigación de
+produjo una alumna real del reto: investigación de
 virales → guiones → ingeniería de ganchos → calendario de 30 días → plan mes 2,
 maquetada como una página web lista para su portafolio.
 

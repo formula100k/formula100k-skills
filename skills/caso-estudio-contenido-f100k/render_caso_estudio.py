@@ -10,15 +10,15 @@ Uso:
 
 Esquema de data.json (todas las listas pueden venir vacías; lo que falte se omite):
 {
-  "nicho": "Cruceros y viajes en crucero",
-  "handle": "@crucerista_camba",
-  "autora": "Mafe Rojas (@cambamberaporelmundo)",
+  "nicho": "Repostería creativa para eventos",
+  "handle": "@tu_cuenta",
+  "autora": "Tu nombre (@tu_cuenta)",
   "fecha": "2026-06-22",
   "proposito": "Crecimiento",
   "avatar": {
-    "nombre": "Nerea", "edad": "32-43",
-    "creencia": "Un crucero es un lujo caro e inalcanzable para mí",
-    "deseo": "Vivir un viaje inolvidable sin endeudarse"
+    "nombre": "Laura", "edad": "28-40",
+    "creencia": "Un pastel de diseño es carísimo y solo para bodas",
+    "deseo": "Una mesa de postres linda sin pagar de más"
   },
   "resumen": {"referencias": 12, "guiones": 5, "variantes": 15, "reels": 30},
   "patrones_cuenta": {
@@ -50,8 +50,8 @@ Esquema de data.json (todas las listas pueden venir vacías; lo que falte se omi
   ],
   "sheets_url": "https://docs.google.com/...",
   "plan_mes2": {
-    "ancla": "Podcast de entrevistas a viajeros",
-    "sistema": "1 episodio = 8-10 reels",
+    "ancla": "Clase en vivo de decoración",
+    "sistema": "1 clase = 8-10 reels",
     "detalle": "Texto explicativo (opcional)"
   }
 }

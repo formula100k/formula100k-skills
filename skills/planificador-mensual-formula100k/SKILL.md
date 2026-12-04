@@ -79,7 +79,7 @@ Convierte el vaciado mental de objetivos del mes en proyectos ordenados, con res
 - «Estas son mis metas de julio, dime qué falta» / «organízalas»
 - «Quiero planear el mes» / «arma el plan de [mes]»
 - Inicio de mes o preparación del siguiente
-- Cuando la estratega (`agente-estratega-f100k`) pide convertir una estrategia en plan
+- Cuando ya hay una estrategia hecha (por ejemplo, de `creador-estrategia-contenido-formula100k`) y hay que convertirla en plan
 
 ## Reglas que no se negocian
 
@@ -110,7 +110,7 @@ QUIÉN HACE QUÉ
 - Externos: [nombre] ([qué hace])
 ```
 
-Si te llamó la estratega y ya trae estos datos, no vuelvas a preguntar.
+Si estos datos ya vienen en el pedido o en la estrategia, no vuelvas a preguntar.
 
 ---
 

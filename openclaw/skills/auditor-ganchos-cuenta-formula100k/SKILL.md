@@ -429,7 +429,7 @@ Ofrecer: "¿Quieres más variantes de un gancho, layouts para editores, o el cal
 
 La auditoría alimenta el resto del trabajo. Si el usuario lo pide (o proactivamente al final):
 - **Calendario de guiones** (`CALENDARIO_GUIONES.md`): una semana de guiones que cumplan SOLO el criterio ganador (cada uno con gancho textual/visual/verbal + guion teleprompter con re-hooks por segundo + CTA + nota de producción). Aplicar la jugada combinada carrusel→reel.
-- **Ficha del negocio**: anotar el criterio ganador en `entregables/` para que la calendarizadora lo use.
+- **Ficha del negocio**: anotar el criterio ganador en `entregables/` para que `calendarizador-contenido-formula100k` lo use.
 - **Segundo Cerebro**: si la persona tiene uno, ofrecer copiar ahí el `REPORTE.md`.
 - **Yapper**: si tiene el conector de Yapper, ofrecer subir cada guion con `save_yapper_script` (con `scheduled_date` y `entry_type` script/carousel).
 

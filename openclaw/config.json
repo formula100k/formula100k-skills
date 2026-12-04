@@ -784,22 +784,6 @@
       ],
       "description_override": "Convierte lo que dice un video grabado por la usuaria en una serie de gráficos scrapbook listos para superponerse sobre la toma. Parte de la transcripción con tiempos (el .srt que exporta CapCut/Premiere/DaVinci o el texto con marcas mm:ss), identifica los momentos visuales clave, propone gráficos con la estética scrapbook FÓRMULA 100K (paleta crema, washi tape, post-its, Caveat + Poppins) y los genera con Higgsfield nano_banana_2 (costo + ✅). Activar SIEMPRE que la usuaria mande un video o su transcripción y diga \"hazme gráficos\", \"saca timestamps y genera scrapbook para este reel\", \"haz los b-roll de este video\", \"convierte este video en gráficos\", \"acompáñame esta toma con scrapbook\", o cualquier variación que combine un video grabado con overlays visuales. No edita ni compone el video: entrega los PNG + plan de superposición en entregables/graficos-video/."
     },
-    "agente-investigadora-f100k": {
-      "notes": [
-        "Aquí no eres un agente aparte: corres cada skill de la tabla TÚ, una detrás de otra, en el orden del PASO 1A→1D, y guardas lo que sale de cada una antes de pasar a la siguiente (así no pierdes nada si se corta).",
-        "Si una de las skills orquestadas no está instalada en este agente (por ejemplo `analizador-referencias-virales-f100k`, `benchmark-producto-formula100k` o `auditor-ganchos-cuenta-formula100k`), dilo en una línea y cubre ese paso así: referencias virales con `investigacion-contenido-formula100k` + Apify; competencia con `investigacion-nicho-formula100k` (Modo 2); patrones de la cuenta con `patron-ig-f100k` o `analizador-perfiles-formula100k`.",
-        "PASO 1D (tu cuenta): métricas con Composio si su Instagram profesional está conectado; si no, Apify con `APIFY_TOKEN` o capturas de estadísticas. Nunca navegador logueado. Si no hay 9+ reels con datos reales, la sección 5 va con la frase de «sin historial suficiente».",
-        "El Tipo D completo gasta Apify en varias skills: antes de empezar suma el costo estimado de todas y espera un solo ✅.",
-        "El brief va a `informes/brief-<nicho-slug>-AAAA-MM-DD.md`. Por Telegram manda las secciones 6 y 7 (fusión + ideas) en el chat y el brief completo como documento. Si luego piden el calendario, `calendario-semanal-f100k` o `calendarizador-contenido-formula100k` lo leen de `informes/`."
-      ],
-      "replace": [
-        [
-          "~/Documents/Vault-F100K/03-INVESTIGACION/brief-[nicho-slug]-[YYYY-MM-DD].md",
-          "informes/brief-[nicho-slug]-[YYYY-MM-DD].md"
-        ]
-      ],
-      "description_override": "Investigación profunda antes de crear contenido o calendarios, corrida en secuencia dentro del agente: referencias virales con análisis de ganchos, validación de nicho, competencia, y patrones de la PROPIA cuenta. Hace DOBLE lectura de patrones: los del NICHO (referencias virales de la competencia) y los de TU CUENTA (top vs bottom de tus reels) cuando se da un handle, y los FUSIONA en un brief con ideas listas para el calendario. Encadena las skills F100K instaladas con Apify, Composio y búsqueda web; nunca navegador logueado. Usar cuando se pida 'investígame este nicho antes de empezar', 'dame un brief de investigación completo', 'qué está funcionando en TikTok/IG en el nicho X', 'dame referencias virales con análisis de ganchos', 'investiga a la competencia de mi clienta', 'analiza los patrones de mi cuenta', 'cruza mis patrones con los del nicho'."
-    },
     "carrusel-render-formula100k": {
       "notes": [
         "Cómo renderizar en el servidor: en la carpeta de esta skill corre `npm install --omit=dev` una sola vez (solo instala `puppeteer-core`, no baja navegador). Luego `CHROME_PATH=\"$(command -v chromium || command -v chromium-browser || command -v google-chrome)\" node export.js <html> --width 1080 --height 1350 --scale 2`. Si el Chromium del agente es el de Playwright, la ruta es `~/.cache/ms-playwright/chromium-*/chrome-linux/chrome`. Esta versión del script ya busca `CHROME_PATH` y rutas de Linux y lanza con `--no-sandbox`.",
@@ -1373,7 +1357,7 @@
     },
     "caso-estudio-contenido-f100k": {
       "notes": [
-        "LUNA y CALI no existen aquí: haz tú la investigación y luego guiones, ganchos y calendario, en secuencia, con `investigacion-contenido-formula100k`, `analizador-referencias-virales-f100k`, `guionizacion-formula100k`, `generador-ganchos-formula100k` y `calendarizador-contenido-formula100k` si están instaladas. El checkpoint entre investigación y producción va por Telegram y se espera su ✅.",
+        "Aquí no hay subagentes: corre tú cada skill de la tabla, en secuencia y en el orden de las fases, y guarda lo que sale de cada una antes de pasar a la siguiente. El checkpoint entre investigación y producción va por Telegram y se espera su ✅.",
         "Las 12 referencias virales salen de Apify con `APIFY_TOKEN` (datos públicos, costo estimado y ✅ antes) o de los links que mande la alumna. Nunca navegador logueado. Si no hay Apify, dilo y deja las vistas como «pendiente», nunca «Original» ni inventadas.",
         "Los patrones de SU cuenta: Composio si tiene Instagram profesional conectado; si no, pídele capturas de sus estadísticas por Telegram. Sin datos, sáltalo y anótalo.",
         "Todo va a `entregables/casos-de-estudio/<nicho-slug>-<AAAA-MM-DD>/`. El render usa solo la librería estándar: `python3 skills/caso-estudio-contenido-f100k/render_caso_estudio.py <carpeta>/data.json <carpeta>/index.html`.",
@@ -1426,7 +1410,7 @@
           "\"ancla\": \"Podcast de entrevistas a reposteras\","
         ]
       ],
-      "description_override": "Reto final del módulo de Creación de Contenido de FÓRMULA 100K: corre el pipeline completo sobre el nicho de una alumna y entrega una PÁGINA DE CASO DE ESTUDIO (HTML de una sola página) lista para subir a Netlify/Vercel como portafolio, más el calendario en CSV. Activar SIEMPRE que se pida 'quiero hacer el reto final', 'crea mi caso de estudio de contenido', 'arma mi calendario + investigación del reto', 'el reto del módulo de contenido', 'haz mi caso de estudio', o cuando se invoque /caso-estudio. Investiga referencias virales reales, arma guiones, ganchos y calendario de 30 días con un checkpoint humano en medio, suma el plan de mes 2 y maqueta el HTML final. NO confundir con calendarizador-contenido (solo el calendario) ni con MAESTRO (semana completa con colocación en Yapper/Bento)."
+      "description_override": "Reto final del módulo de Creación de Contenido de FÓRMULA 100K: corre el pipeline completo sobre el nicho de una alumna y entrega una PÁGINA DE CASO DE ESTUDIO (HTML de una sola página) lista para subir a Netlify/Vercel como portafolio, más el calendario en CSV. Activar SIEMPRE que se pida 'quiero hacer el reto final', 'crea mi caso de estudio de contenido', 'arma mi calendario + investigación del reto', 'el reto del módulo de contenido', 'haz mi caso de estudio', o cuando se invoque /caso-estudio. Investiga referencias virales reales, arma guiones, ganchos y calendario de 30 días con un checkpoint humano en medio, suma el plan de mes 2 y maqueta el HTML final. NO confundir con calendarizador-contenido (solo el calendario semanal)."
     },
     "creador-estrategia-contenido-formula100k": {
       "notes": [

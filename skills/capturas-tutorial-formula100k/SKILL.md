@@ -400,7 +400,6 @@ Estos defaults se incluyen en el MANIFEST.md como sugerencia. El editor-video lo
 - **`recursos-de-video-formula100k`** invoca esta skill en modo BATCH cuando detecta video tutorial. Pasa el MANIFEST_UI.yml ya armado.
 - **`editor-video-formula100k`** consume los PNG de `USER/` (screenshots manuales y capturas UI de esta skill en modo BATCH) y los compone sobre el video como overlays.
 - **`generador-artifact-educativo-formula100k`** puede invocar esta skill en modo STANDALONE para insertar capturas tipo tutorial dentro de un artifact HTML.
-- **`agente-produccion-f100k`** la llama para los guiones de tutorial.
 - **`carrusel-render-formula100k`** puede usar capturas individuales (terminal, callout) como elemento de un slide.
 
 ## Roadmap (futuro, no implementado)

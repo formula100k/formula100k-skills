@@ -59,8 +59,8 @@ produjo la alumna Mafe Rojas en `crucerista-camba-club.netlify.app`: investigaci
 virales → guiones → ingeniería de ganchos → calendario de 30 días → plan mes 2,
 maquetada como una página web lista para su portafolio.
 
-**Es una skill ORQUESTADORA (thin):** no reimplementa nada. Despacha a los agentes que
-ya existen y al final maqueta el HTML.
+**Es una skill ORQUESTADORA (thin):** no reimplementa nada. Llama una por una a las skills
+de FÓRMULA 100K que ya existen, guarda lo que sale de cada una y al final maqueta el HTML.
 
 ## Contexto crítico
 
@@ -72,9 +72,28 @@ ya existen y al final maqueta el HTML.
 - **Salida:** `~/Documents/FORMULA100K/CASOS-DE-ESTUDIO/<nicho-slug>-<AAAA-MM-DD>/`
   - `index.html` — la página de caso de estudio (deploy a Netlify/Vercel).
   - `data.json` — los datos estructurados que alimentan el HTML.
-  - `calendario.csv` + `calendario.xlsx` — los que devuelve CALI.
+  - `investigacion.md` — el brief de la Fase 1 (lo que se aprueba en el checkpoint).
+  - `calendario.csv` + `calendario.xlsx` — el calendario de 30 días (Fase 4).
 - **Render:** `python3` (ver `render_caso_estudio.py` en esta carpeta). El HTML es
   estático (CSS inline, sin React/Babel) — evita el gotcha del artifact en blanco.
+
+## Las skills que usa
+
+| Fase | Skill | Qué aporta |
+|---|---|---|
+| 1 · Referencias | `analizador-referencias-virales-f100k` | **Siempre.** Referencias reales con URL, vistas y sus 3 ganchos |
+| 1 · Contexto del nicho | `investigacion-contenido-formula100k` | Tendencias web y de YouTube, preguntas reales del avatar |
+| 1 · Nicho sin validar | `investigacion-nicho-formula100k` | Demanda real y quién domina (solo si el nicho es nuevo) |
+| 1 · Su cuenta | `auditor-ganchos-cuenta-formula100k` + `analizador-perfiles-formula100k` | Patrones de SU cuenta (solo con handle y ~9+ reels) |
+| 2 · Guiones | `guionizacion-formula100k` | Los 5 guiones desarrollados |
+| 3 · Ganchos | `generador-ganchos-formula100k` + `evaluador-ganchos-formula100k` | 3 variantes por guion y el ganador con su porqué |
+| 3 · Pulido | `corrector-guiones-formula100k` + `optimizador-cta-formula100k` | Guiones con su voz y un CTA con palabra ligada al tema |
+| 4 · Calendario | `calendarizador-contenido-formula100k` | Su script `references/generate_calendar.py` exporta el CSV + XLSX |
+| 5 · Mes 2 | `multiplicador-de-contenido` | El sistema 1 pieza ancla → 8–10 reels |
+
+Si una de estas skills no está instalada, dilo en una línea y haz ese paso tú con el
+mismo criterio. Si quieres cuidar el contexto, puedes correr la Fase 1 en un subagente
+genérico (contexto aislado) pasándole el encargo de abajo; el resto va en la conversación.
 
 ## Flujo paso a paso (6 fases, 1 checkpoint)
 
@@ -92,25 +111,45 @@ Si la alumna no dio los datos en el mensaje, pregunta SOLO lo esencial (una tand
 Si la alumna ya dio nicho + propósito, no preguntes de más: asume defaults razonables
 y anótalos.
 
-### Fase 1 — Investigación (despacha a LUNA)
-Despacha el agente **agente-investigadora-f100k** (LUNA) en contexto aislado con este
-brief:
+### Fase 1 — Investigación
+El encargo de esta fase, para ti o para el subagente genérico:
 
 > Investiga el nicho **<nicho>** para una cuenta de Instagram/TikTok (<nueva|existente>)
-> que vende **<oferta>**. Necesito un brief que incluya: (1) **12 referencias virales
-> reales** del nicho con URL + reproducciones + comentarios + engagement + el gancho
-> verbal/textual de los primeros 3 segundos; (2) **5 patrones virales recurrentes** que
-> se repiten entre esas referencias; (3) un **avatar nombrado** (nombre, rango de edad,
-> creencia restrictiva principal, deseo profundo); (4) **si te paso el handle de la
-> cuenta del usuario (<@handle>) y tiene historial (~9+ reels), tu PASO 1D: analiza los
-> patrones de ESA cuenta (TOP vs BOTTOM con auditor-ganchos-cuenta + analizador-perfiles)
-> y sintetiza su ADN — patrones ganadores propios, patrones negativos propios y
-> voz/formato/cadencia — y FUSIÓNALO con los del nicho** (qué duplicar, qué oportunidad
-> sin explotar, qué evitar). Si la cuenta es nueva/sin data, sáltalo y anótalo, no
-> inventes patrones propios. Respeta las reglas: métricas reales, nunca "Original",
-> agent-browser primero y Apify si no. Devuelve todo estructurado.
+> que vende **<oferta>**. Necesito: (1) **12 referencias virales reales** del nicho con
+> URL + reproducciones + comentarios + engagement + el gancho verbal/textual de los
+> primeros 3 segundos; (2) **5 patrones virales recurrentes** que se repiten entre esas
+> referencias; (3) un **avatar nombrado** (nombre, rango de edad, creencia restrictiva
+> principal, deseo profundo); (4) si hay handle propio (<@handle>) con historial
+> (~9+ reels), el **ADN de su cuenta** y su **fusión** con el nicho. Métricas reales,
+> nunca "Original"; agent-browser primero y Apify si no.
 
-Cuando LUNA devuelva, **NO sigas todavía**.
+Pasos, en este orden (guarda lo que sale de cada uno antes de seguir, así no pierdes nada
+si se corta):
+
+1. **Referencias (siempre)** → `analizador-referencias-virales-f100k` con las keywords
+   del nicho, plataforma TikTok + IG, cantidad **12**. Sale la tabla URL · vistas ·
+   comentarios · engagement · gancho verbal · gancho textual · gancho visual.
+   Una referencia entra solo si se pudo ver el video (o al menos su portada y primeros
+   segundos); la que no se pudo mirar va a una lista «por revisar», no a las 12.
+2. **Contexto y avatar** → `investigacion-contenido-formula100k` (tendencias y preguntas
+   reales del avatar). Si el nicho todavía no está validado, suma
+   `investigacion-nicho-formula100k`. Con eso armas el **avatar nombrado**.
+3. **Patrones del nicho** → de las 12 referencias saca los **5 patrones** que se repiten
+   (nombre + qué hacen + en cuántas referencias aparece).
+4. **Su cuenta (solo con handle y ~9+ reels)** → `auditor-ganchos-cuenta-formula100k
+   <@handle>` (top contra bottom) + `analizador-perfiles-formula100k <@handle>` (formatos,
+   cadencia, voz). Resume el **ADN de la cuenta**: 3 a 5 patrones ganadores propios, 2 o
+   3 patrones a dejar, y su voz/formato/cadencia. Luego la **fusión**: patrón propio que
+   coincide con el nicho → «duplica aquí»; patrón del nicho que aún no usa →
+   «oportunidad»; patrón propio que no rinde → «evítalo aunque el nicho lo use».
+   Si la cuenta es nueva o no hay datos, **sáltalo y anótalo**: no inventes patrones.
+5. **Sin Apify ni `agent-browser`:** búsqueda web de Claude + 3 a 5 enlaces que pidas a la
+   alumna. Toda cifra que no leíste de la fuente va «sin verificar» y lo dices.
+
+Guarda todo en `investigacion.md` dentro de la carpeta de salida, con la línea de
+herramientas usadas (Apify / agent-browser / búsqueda web) y la lista «por revisar».
+
+Cuando termines la investigación, **NO sigas todavía**.
 
 ### CHECKPOINT humano
 Muéstrale a la alumna el resumen de la investigación: las 12 referencias (con métricas),
@@ -123,22 +162,47 @@ qué oportunidad, qué evitar). Pregunta:
 
 Solo continúa cuando la alumna lo apruebe (o corrige y vuelve a Fase 1 acotada).
 
-### Fase 2 + 3 + 4 — Guiones, ganchos y calendario (despacha a CALI)
-Despacha el agente **agente-calendarizadora-f100k** (CALI) en contexto aislado,
-pasándole la investigación de LUNA y este brief:
+### Fase 2 — Guiones
+Con la investigación aprobada, llama a `guionizacion-formula100k` para **5 guiones**
+desarrollados. A cada uno pásale la idea, la referencia de la que sale y su gancho, el
+avatar y el propósito del mes. Cada guion sale con: **pilar temático**, **gancho verbal**,
+**texto en pantalla**, **cuerpo** y **propósito estratégico**. Adapta el ángulo de la
+referencia a la voz y al rubro de la alumna; máximo 60 segundos leído.
 
-> Con esta investigación ya hecha (te paso referencias, patrones y avatar), arma para el
-> nicho **<nicho>**, propósito **<propósito>**, un mes completo (**30 reels**):
-> (1) **5 guiones** desarrollados, cada uno con pilar temático, gancho verbal, texto en
-> pantalla y propósito estratégico; (2) para cada guion, **3 variantes de gancho** con
-> la técnica usada (enemigo común / datos concretos / morbo controlado / etc.) y cuál es
-> el **ganador y por qué**; (3) un **calendario de 30 días** (día · semana · pilar ·
-> título · CTA · formato) respetando la distribución del propósito, exportado en CSV +
-> XLSX. Reglas: español neutro, referencias con URL + views reales, nunca inventes
-> métricas. Devuélveme las rutas de calendario.csv y calendario.xlsx y el detalle por día.
+### Fase 3 — Ingeniería de ganchos
+1. `generador-ganchos-formula100k` → **3 variantes de gancho por guion**, cada una con la
+   técnica usada (enemigo común / datos concretos / morbo controlado / etc.).
+2. `evaluador-ganchos-formula100k` → nota de las 3 y elige el **ganador y por qué**. Si
+   ninguna pasa, genera otra tanda y vuelve a evaluar.
+3. `corrector-guiones-formula100k` → pule los guiones con el gancho ganador y la voz de
+   la alumna.
+4. `optimizador-cta-formula100k` → CTA por pieza con una palabra ligada al tema (nunca la
+   misma palabra genérica en todas).
+
+### Fase 4 — Calendario de 30 días
+Arma el mes completo (**30 reels**, uno por día, semanas 1 a 4+) respetando la
+distribución del propósito: cada día lleva **día · semana · pilar · título · CTA ·
+formato**, y su referencia (URL real o «sin referencia verificada»). Los 5 guiones de la
+Fase 2 van en sus días; el resto lleva idea + CTA.
+
+Exporta con el script de `calendarizador-contenido-formula100k`
+(`<carpeta de esa skill>/references/generate_calendar.py`), modo reels, directo a la
+carpeta de salida:
+
+```bash
+uv run --with openpyxl python "<carpeta de calendarizador-contenido-formula100k>/references/generate_calendar.py" \
+  --tipo-pieza "reels" --modo "<propósito>" \
+  --output-dir "<carpeta_salida>" --output-name "calendario" \
+  --data-file "<carpeta_salida>/calendario.json"
+```
+
+En `calendario.json` cada fila va así: `dia` = «Día N · S<semana> · <pilar>»,
+`idea` = título, `guion` = el guion completo si es uno de los 5 (si no, la idea en una
+línea), `cta`, `formato`, `referencia`. Sin `uv`, usa `python3`; sin `openpyxl` sale solo
+el CSV y lo dices. Si no hay Python, escribe tú el CSV (abre en Excel y en Google Sheets).
 
 ### Fase 5 — Plan mes 2
-Redacta tú (no requiere agente) un plan de mes 2 corto basado en `multiplicador-de-contenido`:
+Redacta tú un plan de mes 2 corto basado en `multiplicador-de-contenido`:
 un **formato ancla** (por defecto un podcast de entrevistas del nicho) y el sistema de
 reutilización **1 pieza ancla = 8–10 reels**, conectado a la cuenta madre. Ajusta el
 ejemplo al nicho de la alumna.
@@ -157,13 +221,12 @@ ejemplo al nicho de la alumna.
    - el recordatorio del checklist de entrega (página publicada + Sheets) para dar el reto por completado.
 
 ## Degradación elegante
-- Si un agente no está disponible o falla, corre las sub-skills equivalentes
-  directamente (`analizador-referencias-virales-f100k`, `guionizacion-formula100k`,
-  `generador-ganchos-formula100k`, `calendarizador-contenido-formula100k`) y sigue.
+- Si una skill no está instalada o falla, haz ese paso tú con el mismo criterio, dilo en
+  una línea y sigue.
 - Si no hay datos reales para una métrica, déjala marcada como pendiente y avisa — NUNCA
   la inventes.
 
 ## Lo que esta skill NO hace
 - No automatiza el deploy a Netlify (la alumna lo sube; tú le explicas cómo).
-- No genera B-roll ni recursos visuales (eso es NOVA / recursos-de-video).
+- No genera B-roll ni recursos visuales (eso es `recursos-de-video-formula100k`).
 - No coloca nada en Yapper/Bento (esto es un entregable-portafolio).

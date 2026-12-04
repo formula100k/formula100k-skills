@@ -196,7 +196,7 @@ uv run --with openpyxl python "<carpeta de calendarizador-contenido-formula100k>
   --data-file "<carpeta_salida>/calendario.json"
 ```
 
-En `calendario.json` cada fila va así: `dia` = «Día N · S<semana> · <pilar>»,
+`calendario.json` es un objeto `{"modo": "<propósito>", "filas": [ … ]}` (no una lista suelta) y cada fila va así: `dia` = «Día N · S<semana> · <pilar>»,
 `idea` = título, `guion` = el guion completo si es uno de los 5 (si no, la idea en una
 línea), `cta`, `formato`, `referencia`. Sin `uv`, usa `python3`; sin `openpyxl` sale solo
 el CSV y lo dices. Si no hay Python, escribe tú el CSV (abre en Excel y en Google Sheets).

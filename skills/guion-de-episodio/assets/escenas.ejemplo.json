@@ -1,0 +1,182 @@
+{
+  "serie": "El pastel",
+  "episodio": 1,
+  "estilo": "animada",
+  "look": "stop-motion clay puppets, fingerprints on the clay, warm practical lamps, shallow depth of field",
+  "formato": "9:16",
+  "personajes": {
+    "ANA": {
+      "altura_m": 1.65,
+      "color_blockin": "#E8504A",
+      "voz": "warm adult female voice, quick and expressive, Mexican Spanish",
+      "descripcion": "clay puppet woman in her 30s, short curly black hair, mustard yellow apron over a white t-shirt, red sneakers."
+    },
+    "LUIS": {
+      "altura_m": 1.8,
+      "color_blockin": "#3A7BD5",
+      "voz": "deep adult male voice, slow and calm, Colombian Spanish",
+      "descripcion": "clay puppet man in his 30s, full brown beard, blue flannel shirt, grey trousers."
+    }
+  },
+  "escenas": [
+    {
+      "id": "esc01",
+      "lugar": "COCINA",
+      "set": "Cocina chica de 4 x 3 m. Refri blanco sin logo en la pared izquierda (x=-1.6). Mesa redonda de 90 cm en el centro (x=0, y=1). Ventana al fondo (y=2.8).",
+      "luz": "una lámpara colgante cálida sobre la mesa; el resto en penumbra",
+      "duracion": 24,
+      "parte": "1 de 1",
+      "asientos_fijos": false,
+      "personajes": [
+        "ANA",
+        "LUIS"
+      ],
+      "posiciones": {
+        "ANA": [
+          -1.2,
+          0.2
+        ],
+        "LUIS": [
+          0.4,
+          1.0
+        ]
+      },
+      "planos": [
+        {
+          "n": 1,
+          "ini": 0,
+          "fin": 8,
+          "encuadre": "general",
+          "lente_mm": 28,
+          "movimiento": "push-in",
+          "accion": "Ana abre el refri y mira adentro; Luis come en la mesa de espaldas a ella",
+          "en_cuadro": [
+            "ANA",
+            "LUIS"
+          ]
+        },
+        {
+          "n": 2,
+          "ini": 8,
+          "fin": 16,
+          "encuadre": "medio",
+          "lente_mm": 50,
+          "movimiento": "cámara en mano",
+          "accion": "Luis esconde el plato bajo la mesa con la boca llena",
+          "en_cuadro": [
+            "LUIS"
+          ]
+        },
+        {
+          "n": 3,
+          "ini": 16,
+          "fin": 24,
+          "encuadre": "primer plano",
+          "lente_mm": 85,
+          "movimiento": "dolly lateral",
+          "accion": "Ana cierra el refri despacio y lo mira fijo",
+          "en_cuadro": [
+            "ANA"
+          ]
+        }
+      ],
+      "lineas": [
+        {
+          "quien": "ANA",
+          "tono": "molesta",
+          "texto": "¿Otra vez te comiste mi pastel?",
+          "plano": 1
+        },
+        {
+          "quien": "LUIS",
+          "tono": "con la boca llena",
+          "texto": "¿Cuál pastel? Aquí no hay ningún pastel.",
+          "plano": 2
+        },
+        {
+          "quien": "ANA",
+          "tono": "seca",
+          "texto": "Tienes betún en la barba, Luis.",
+          "plano": 3
+        }
+      ]
+    },
+    {
+      "id": "esc02",
+      "lugar": "COCINA",
+      "set": "La misma cocina. Ahora los dos están sentados a la mesa, frente a frente.",
+      "luz": "la misma lámpara colgante sobre la mesa",
+      "duracion": 20,
+      "parte": "1 de 1",
+      "asientos_fijos": true,
+      "personajes": [
+        "ANA",
+        "LUIS"
+      ],
+      "posiciones": {
+        "ANA": [
+          -0.5,
+          1.0
+        ],
+        "LUIS": [
+          0.5,
+          1.0
+        ]
+      },
+      "planos": [
+        {
+          "n": 1,
+          "ini": 0,
+          "fin": 7,
+          "encuadre": "plano-contraplano",
+          "lente_mm": 50,
+          "movimiento": "push-in",
+          "accion": "Luis se limpia la barba con la servilleta",
+          "en_cuadro": [
+            "ANA",
+            "LUIS"
+          ]
+        },
+        {
+          "n": 2,
+          "ini": 7,
+          "fin": 14,
+          "encuadre": "inserto",
+          "lente_mm": 100,
+          "movimiento": "paneo",
+          "accion": "la mano de Ana empuja un pastel nuevo hacia él",
+          "en_cuadro": [
+            "ANA"
+          ]
+        },
+        {
+          "n": 3,
+          "ini": 14,
+          "fin": 20,
+          "encuadre": "medio",
+          "lente_mm": 50,
+          "movimiento": "pull-out",
+          "accion": "Luis sonríe y toma el tenedor",
+          "en_cuadro": [
+            "ANA",
+            "LUIS"
+          ]
+        }
+      ],
+      "lineas": [
+        {
+          "quien": "LUIS",
+          "tono": "avergonzado",
+          "texto": "Perdón. Mañana te compro otro.",
+          "plano": 1
+        },
+        {
+          "quien": "ANA",
+          "tono": "pícara",
+          "texto": "No hace falta. Ese era el de prueba.",
+          "plano": 2
+        }
+      ]
+    }
+  ]
+}

@@ -94,6 +94,33 @@ Si prefieres instalar todo de una vez con el gestor de paquetes, la skill trae t
 |---|---|
 | Mac con chip Apple (M1 o más nuevo) | mlx-whisper |
 | Windows y Mac con procesador Intel | faster-whisper (más lento: usa el procesador) |
+| Cualquier compu con llave de transcripción guardada (menos Mac con chip Apple) | por internet (Groq, OpenAI o ElevenLabs) |
+
+### Transcripción por internet (si tu compu no puede transcribir)
+
+Sirve cuando faster-whisper no corre en la compu. El caso típico es **Windows con el Control inteligente de aplicaciones encendido**, que lo bloquea con `WinError 4551: Una directiva de Control de aplicaciones bloqueó este archivo`. **No le pidas a la persona que apague el Control inteligente**: después no se puede volver a encender sin reinstalar Windows.
+
+Con la ruta por internet, el audio del video (solo el sonido, comprimido) se manda a un servicio que devuelve el texto con el tiempo de cada palabra. No se instala ningún programa nuevo y el resto de la edición sigue igual en la compu. Opciones de llave, todas de la cuenta de la persona:
+
+| Servicio | Dónde se saca la llave | Empieza con | Nota |
+|---|---|---|---|
+| **Groq** (recomendado) | console.groq.com → «API Keys» → «Create API Key» | `gsk_` | Tiene plan gratis con límite de uso. Modelo whisper-large-v3. |
+| OpenAI | platform.openai.com → «API keys» | `sk-` | De pago por uso: hay que cargarle saldo. Modelo whisper-1. |
+| ElevenLabs | elevenlabs.io → «Developers» → «API Keys» | `sk_` | Sirve si ya la usa para voces. Modelo Scribe. |
+
+**Dónde se guarda.** Igual que la de Anthropic, en un archivo propio:
+
+```
+~/.editor-video/llave-transcripcion.txt
+```
+
+Crea la carpeta y el archivo vacío y ábrelo para que la persona pegue la llave ella misma (`notepad` en Windows, `open -e` en Mac). **No le pidas que la pegue en el chat.** El editor reconoce el servicio por cómo empieza la llave; si no lo reconoce, se indica con `EDITOR_SERVICIO_TRANSCRIPCION=groq|openai|elevenlabs`.
+
+Con la llave guardada, Windows y Mac con procesador Intel transcriben por internet solos: `node "$SKILL/scripts/editar.mjs" --revisar` lo confirma en la línea «Transcripción». En una Mac con chip Apple se fuerza con `EDITOR_TRANSCRIPCION=nube` delante del comando. Para volver a transcribir en la compu, borra el archivo de la llave o usa `EDITOR_TRANSCRIPCION=faster`.
+
+Límite: unos 90 minutos de audio por video. Para algo más largo, parte el video.
+
+Si aun así Windows bloquea otra pieza (el mensaje vuelve a decir «Control de aplicaciones»), queda usar otra compu (una Mac o un Windows sin el Control inteligente) o editar en Yapper, que trabaja en la nube.
 
 ¿Quieres comprobar que todo funciona sin grabar nada? `node "$SKILL/scripts/toma-de-prueba.mjs" "<carpeta>"` fabrica una toma de prueba con la voz de la compu, pausas largas y una frase repetida; edítala como cualquier video.
 
@@ -495,6 +522,9 @@ Guárdalo en <carpeta>/IA/motion-paso1/ y renderiza el .mp4.
 | `semantic: Claude propuso borrar >40%` | Sugerencia descartada por seguridad. Si el video de verdad tiene mucho descarte, `--recortar --semantic-max-drop 0.6`. |
 | `no detecté voz en el video` | El archivo no tiene audio o no se oye a nadie hablar. |
 | `mlx-whisper no pudo transcribir` | Corre de nuevo con `EDITOR_TRANSCRIPCION=faster` delante del comando. |
+| `WinError 4551` o «Windows bloqueó el transcriptor de tu compu» | El Control inteligente de aplicaciones bloquea faster-whisper. No lo apagues: guarda una llave en `~/.editor-video/llave-transcripcion.txt` (ver «Transcripción por internet») y vuelve a correr. |
+| «Groq/OpenAI/ElevenLabs respondió 401» | La llave de transcripción está mal copiada o fue borrada. |
+| «… respondió 429» | Llegaste al límite de uso del servicio (en el plan gratis de Groq pasa si editas muchos videos seguidos). Espera unos minutos. |
 | `[warn] keyword … no aparece` | Cambia esa keyword por palabras que estén en `captions.json`. |
 | Remotion dice «Can only download URLs starting with http:// or https://» | Un archivo del MANIFEST está fuera de `USER/`, `IA/` o `WEB/`. Muévelo a una de esas tres. |
 | `npm install` falla por la caché de npm (Mac) | Borra `~/.npm` y corre de nuevo `preparar.mjs`. |

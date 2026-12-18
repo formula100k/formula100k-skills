@@ -38,10 +38,46 @@ export function leerLlave(entorno = process.env, archivo = ARCHIVO_LLAVE) {
   return { llave: null, origen: null };
 }
 
-export function motorTranscripcion(entorno = process.env) {
+// Transcripción por internet (para compus que no pueden transcribir en local,
+// como Windows con el Control inteligente de aplicaciones encendido).
+// El servicio se reconoce por cómo empieza la llave.
+export const ARCHIVO_LLAVE_TRANSCRIPCION = join(homedir(), '.editor-video', 'llave-transcripcion.txt');
+const SERVICIOS = { groq: 'Groq', openai: 'OpenAI', elevenlabs: 'ElevenLabs' };
+
+export function servicioDeLlave(llave) {
+  if (llave.startsWith('gsk_')) return 'groq';
+  if (llave.startsWith('sk-')) return 'openai';
+  if (llave.startsWith('sk_') || /^[0-9a-f]{32}$/.test(llave)) return 'elevenlabs';
+  return null;
+}
+
+export function leerLlaveTranscripcion(entorno = process.env, archivo = ARCHIVO_LLAVE_TRANSCRIPCION) {
+  let llave = (entorno.EDITOR_LLAVE_TRANSCRIPCION || '').trim();
+  if (!llave && existsSync(archivo)) {
+    const m = readFileSync(archivo, 'utf8').match(/(gsk_[A-Za-z0-9]+|sk-[A-Za-z0-9_-]+|sk_[A-Za-z0-9]+|\b[0-9a-f]{32}\b)/);
+    llave = m ? m[1] : '';
+  }
+  if (!llave) return { llave: null, servicio: null };
+  const forzado = (entorno.EDITOR_SERVICIO_TRANSCRIPCION || '').trim().toLowerCase();
+  return { llave, servicio: SERVICIOS[forzado] ? forzado : servicioDeLlave(llave) };
+}
+
+export function motorTranscripcion(entorno = process.env, archivo = ARCHIVO_LLAVE_TRANSCRIPCION) {
   const forzado = (entorno.EDITOR_TRANSCRIPCION || '').trim().toLowerCase();
-  if (forzado === 'mlx' || forzado === 'faster') return forzado;
-  return macApple ? 'mlx' : 'faster';
+  if (['mlx', 'faster', 'nube'].includes(forzado)) return forzado;
+  if (macApple) return 'mlx';
+  return leerLlaveTranscripcion(entorno, archivo).llave ? 'nube' : 'faster';
+}
+
+function textoMotor() {
+  const motor = motorTranscripcion();
+  if (motor === 'mlx') return 'mlx-whisper (Mac con chip Apple). La primera vez descarga el modelo de voz.';
+  if (motor === 'nube') {
+    const { servicio } = leerLlaveTranscripcion();
+    return `por internet con ${SERVICIOS[servicio] || 'un servicio que no reconozco (revisa la llave)'} (llave en ${ARCHIVO_LLAVE_TRANSCRIPCION}).`;
+  }
+  return 'faster-whisper (en tu compu). La primera vez descarga el modelo de voz.'
+    + (win ? `\n  Si Windows lo bloquea (Control inteligente de aplicaciones), usa la transcripción por internet:\n  guarda una llave de Groq, OpenAI o ElevenLabs en ${ARCHIVO_LLAVE_TRANSCRIPCION}` : '');
 }
 
 const prueba = (cmd, args) => {
@@ -116,7 +152,7 @@ function principal() {
   if (a.revisar) {
     console.log('Editor de video · revisión\n');
     for (const f of filas) console.log(`${f.ok ? '✓' : '✗'} ${f.nombre}${f.ok ? '' : `\n    Se arregla con: ${f.arreglo}`}`);
-    console.log(`\nTranscripción: ${motorTranscripcion() === 'mlx' ? 'mlx-whisper (Mac con chip Apple)' : 'faster-whisper'}. La primera vez descarga el modelo de voz.`);
+    console.log(`\nTranscripción: ${textoMotor()}`);
     console.log(avisoLlave(llave));
     process.exit(filas.every((f) => f.ok) ? 0 : 1);
   }
@@ -151,6 +187,7 @@ function principal() {
     ...(a.soloCorte ? ['--solo-corte'] : []), ...(a.recortar ? ['--recortar'] : []), ...a.resto];
   const entorno = { ...process.env, PYTHONUTF8: '1', PYTHONIOENCODING: 'utf-8', EDITOR_TRANSCRIPCION: motor };
   if (llave.llave) entorno.ANTHROPIC_API_KEY = llave.llave; else delete entorno.ANTHROPIC_API_KEY;
+  console.error(`Transcripción: ${textoMotor()}`);
 
   const r = spawnSync('uv', args, { cwd: skill, stdio: 'inherit', env: entorno });
   if (r.status !== 0) {

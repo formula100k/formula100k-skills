@@ -710,6 +710,15 @@ def _transcribe_faster_whisper(audio_path: Path, work_dir: Path) -> list[dict]:
             'faster-whisper no está disponible. Corre el editor con '
             'scripts/editar.mjs, que lo trae solo.'
         ) from e
+    except OSError as e:
+        # WinError 4551: el Control inteligente de aplicaciones de Windows
+        # bloquea la librería de faster-whisper (ctranslate2).
+        raise RuntimeError(
+            'Windows bloqueó el transcriptor de tu compu (' + str(e) + '). '
+            'Usa la transcripción por internet: guarda tu llave en '
+            + str(ARCHIVO_LLAVE_TRANSCRIPCION) + ' y corre el editor otra vez '
+            '(los pasos están en la sección «Transcripción por internet» de la skill).'
+        ) from e
     nombre = os.environ.get('EDITOR_WHISPER_MODELO') or DEFAULT_WHISPER_MODEL
     print(f'      faster-whisper ({nombre}); la primera vez descarga el modelo',
           file=sys.stderr)
@@ -738,24 +747,173 @@ def _transcribe_faster_whisper(audio_path: Path, work_dir: Path) -> list[dict]:
     return words
 
 
+# ── Transcripción por internet ───────────────────────────────────────────
+# Para compus donde no se puede transcribir en local (por ejemplo, Windows con
+# el Control inteligente de aplicaciones encendido, que bloquea ctranslate2).
+# Solo usa la librería estándar de Python: no instala ningún programa nuevo.
+# La llave va en ~/.editor-video/llave-transcripcion.txt y el servicio se
+# reconoce por cómo empieza: gsk_ = Groq, sk- = OpenAI, sk_ = ElevenLabs.
+
+ARCHIVO_LLAVE_TRANSCRIPCION = Path.home() / '.editor-video' / 'llave-transcripcion.txt'
+NUBE_LIMITE_BYTES = 24 * 1024 * 1024  # Groq y OpenAI aceptan hasta 25 MB
+
+SERVICIOS_NUBE = {
+    'groq': {
+        'nombre': 'Groq',
+        'url': 'https://api.groq.com/openai/v1/audio/transcriptions',
+        'modelo': 'whisper-large-v3',
+    },
+    'openai': {
+        'nombre': 'OpenAI',
+        'url': 'https://api.openai.com/v1/audio/transcriptions',
+        'modelo': 'whisper-1',
+    },
+    'elevenlabs': {
+        'nombre': 'ElevenLabs',
+        'url': 'https://api.elevenlabs.io/v1/speech-to-text',
+        'modelo': 'scribe_v1',
+    },
+}
+
+
+def servicio_de_llave(llave: str) -> str | None:
+    if llave.startswith('gsk_'):
+        return 'groq'
+    if llave.startswith('sk-'):
+        return 'openai'
+    if llave.startswith('sk_') or re.fullmatch(r'[0-9a-f]{32}', llave):
+        return 'elevenlabs'
+    return None
+
+
+def leer_llave_transcripcion() -> tuple[str | None, str | None]:
+    """(llave, servicio). La variable EDITOR_LLAVE_TRANSCRIPCION gana al archivo."""
+    llave = (os.environ.get('EDITOR_LLAVE_TRANSCRIPCION') or '').strip()
+    if not llave and ARCHIVO_LLAVE_TRANSCRIPCION.is_file():
+        texto = ARCHIVO_LLAVE_TRANSCRIPCION.read_text(encoding='utf-8', errors='ignore')
+        m = re.search(r'(gsk_[A-Za-z0-9]+|sk-[A-Za-z0-9_-]+|sk_[A-Za-z0-9]+|\b[0-9a-f]{32}\b)', texto)
+        llave = m.group(1) if m else ''
+    if not llave:
+        return None, None
+    forzado = (os.environ.get('EDITOR_SERVICIO_TRANSCRIPCION') or '').strip().lower()
+    return llave, (forzado if forzado in SERVICIOS_NUBE else servicio_de_llave(llave))
+
+
+def _multipart(campos: list[tuple[str, str]], archivo: tuple[str, str, bytes, str]) -> tuple[bytes, str]:
+    limite = '----editorvideo' + os.urandom(8).hex()
+    partes: list[bytes] = []
+    for nombre, valor in campos:
+        partes.append(
+            f'--{limite}\r\nContent-Disposition: form-data; name="{nombre}"\r\n\r\n{valor}\r\n'.encode('utf-8'))
+    campo, nombre_archivo, datos, tipo = archivo
+    partes.append(
+        f'--{limite}\r\nContent-Disposition: form-data; name="{campo}"; filename="{nombre_archivo}"\r\n'
+        f'Content-Type: {tipo}\r\n\r\n'.encode('utf-8') + datos + b'\r\n')
+    partes.append(f'--{limite}--\r\n'.encode('utf-8'))
+    return b''.join(partes), f'multipart/form-data; boundary={limite}'
+
+
+def _contexto_ssl():
+    import ssl
+    try:
+        import certifi  # type: ignore
+        return ssl.create_default_context(cafile=certifi.where())
+    except ImportError:
+        return ssl.create_default_context()
+
+
+def _transcribe_nube(audio_path: Path, work_dir: Path) -> list[dict]:
+    llave, servicio = leer_llave_transcripcion()
+    if not llave:
+        raise RuntimeError(
+            'Elegiste la transcripción por internet, pero no encuentro la llave. '
+            f'Guárdala en {ARCHIVO_LLAVE_TRANSCRIPCION} (una llave de Groq, OpenAI o ElevenLabs).')
+    if servicio not in SERVICIOS_NUBE:
+        raise RuntimeError(
+            f'No reconozco de qué servicio es la llave de {ARCHIVO_LLAVE_TRANSCRIPCION}. '
+            'Las de Groq empiezan con gsk_, las de OpenAI con sk- y las de ElevenLabs con sk_. '
+            'Si es correcta, indica el servicio con EDITOR_SERVICIO_TRANSCRIPCION=groq|openai|elevenlabs.')
+    s = SERVICIOS_NUBE[servicio]
+    print(f'      transcripción por internet ({s["nombre"]}, {s["modelo"]})', file=sys.stderr)
+
+    # Se sube un mp3 mono de 16 kHz (unos 0,25 MB por minuto) en vez del WAV.
+    mp3 = work_dir / (audio_path.stem + '_nube.mp3')
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', str(audio_path), '-ac', '1', '-ar', '16000',
+                    '-b:a', '32k', str(mp3)], check=True)
+    datos = mp3.read_bytes()
+    if len(datos) > NUBE_LIMITE_BYTES:
+        raise RuntimeError(
+            'El audio es demasiado largo para mandarlo de una vez (más de ~90 minutos). '
+            'Parte el video en trozos más cortos y edítalos por separado.')
+
+    if servicio == 'elevenlabs':
+        campos = [('model_id', s['modelo']), ('language_code', 'spa'),
+                  ('timestamps_granularity', 'word'), ('tag_audio_events', 'false')]
+        cabeceras = {'xi-api-key': llave}
+        archivo = ('file', mp3.name, datos, 'audio/mpeg')
+    else:
+        campos = [('model', s['modelo']), ('language', 'es'), ('temperature', '0'),
+                  ('response_format', 'verbose_json'), ('timestamp_granularities[]', 'word')]
+        cabeceras = {'Authorization': f'Bearer {llave}'}
+        archivo = ('file', mp3.name, datos, 'audio/mpeg')
+    cuerpo, tipo = _multipart(campos, archivo)
+    req = urllib.request.Request(s['url'], data=cuerpo, method='POST',
+                                 headers={**cabeceras, 'Content-Type': tipo,
+                                          'User-Agent': 'editor-video-f100k'})
+    try:
+        with urllib.request.urlopen(req, timeout=600, context=_contexto_ssl()) as r:
+            data = json.loads(r.read().decode('utf-8'))
+    except urllib.error.HTTPError as e:
+        detalle = e.read().decode('utf-8', errors='ignore')[:300]
+        pista = {401: 'la llave está mal copiada o se borró',
+                 402: 'la cuenta no tiene saldo',
+                 413: 'el audio es demasiado grande',
+                 429: 'llegaste al límite de uso; espera unos minutos o revisa tu plan'}.get(e.code, '')
+        raise RuntimeError(f'{s["nombre"]} respondió {e.code}{": " + pista if pista else ""}. {detalle}') from e
+    except urllib.error.URLError as e:
+        raise RuntimeError(f'No pude conectarme con {s["nombre"]}: {e.reason}. Revisa tu internet.') from e
+    finally:
+        mp3.unlink(missing_ok=True)
+
+    (work_dir / (audio_path.stem + '_nube.json')).write_text(
+        json.dumps(data, ensure_ascii=False), encoding='utf-8')
+    words: list[dict] = []
+    for w in data.get('words', []) or []:
+        if servicio == 'elevenlabs' and w.get('type', 'word') != 'word':
+            continue
+        txt = (w.get('word') if servicio != 'elevenlabs' else w.get('text')) or ''
+        txt = txt.strip()
+        if txt and w.get('start') is not None and w.get('end') is not None:
+            words.append({'word': txt, 'start': float(w['start']), 'end': float(w['end'])})
+    if not words:
+        raise RuntimeError(f'{s["nombre"]} no devolvió palabras con tiempos. ¿El video tiene voz?')
+    return words
+
+
 def motor_de_transcripcion() -> str:
     """`mlx` solo en Mac con chip Apple; `faster` en todo lo demás.
 
-    Se puede forzar con EDITOR_TRANSCRIPCION=mlx|faster (útil para probar en
-    una Mac la ruta que usa Windows).
+    Se puede forzar con EDITOR_TRANSCRIPCION=mlx|faster|nube (útil para probar
+    en una Mac la ruta que usa Windows). Fuera de una Mac con chip Apple, si hay
+    llave de transcripción guardada se usa `nube`.
     """
     forzado = (os.environ.get('EDITOR_TRANSCRIPCION') or '').strip().lower()
-    if forzado in ('mlx', 'faster'):
+    if forzado in ('mlx', 'faster', 'nube'):
         return forzado
     if sys.platform == 'darwin' and platform.machine() == 'arm64':
         return 'mlx'
+    if leer_llave_transcripcion()[0]:
+        return 'nube'
     return 'faster'
 
 
 def transcribe_words(audio_path: Path, work_dir: Path) -> list[dict]:
     """Devuelve una lista plana de palabras con timestamps."""
-    if motor_de_transcripcion() == 'mlx':
+    motor = motor_de_transcripcion()
+    if motor == 'mlx':
         return _transcribe_mlx(audio_path, work_dir)
+    if motor == 'nube':
+        return _transcribe_nube(audio_path, work_dir)
     return _transcribe_faster_whisper(audio_path, work_dir)
 
 

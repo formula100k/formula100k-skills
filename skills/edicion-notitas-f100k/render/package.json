@@ -6,14 +6,14 @@
     "render": "tsx scripts/render.ts"
   },
   "dependencies": {
-    "@remotion/bundler": "4.0.460",
-    "@remotion/cli": "4.0.460",
-    "@remotion/google-fonts": "4.0.460",
-    "@remotion/renderer": "4.0.460",
+    "@remotion/bundler": "4.0.469",
+    "@remotion/cli": "4.0.469",
+    "@remotion/google-fonts": "4.0.469",
+    "@remotion/renderer": "4.0.469",
     "puppeteer-core": "^24.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "remotion": "4.0.460"
+    "remotion": "4.0.469"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

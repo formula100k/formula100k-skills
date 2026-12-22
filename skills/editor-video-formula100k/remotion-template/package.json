@@ -8,13 +8,13 @@
     "test": "tsx --test src/*.test.ts src/formatos/*.test.ts src/layers/*.test.ts"
   },
   "dependencies": {
-    "@remotion/bundler": "^4.0.300",
-    "@remotion/cli": "^4.0.300",
-    "@remotion/google-fonts": "^4.0.460",
-    "@remotion/renderer": "^4.0.300",
+    "@remotion/bundler": "4.0.469",
+    "@remotion/cli": "4.0.469",
+    "@remotion/google-fonts": "4.0.469",
+    "@remotion/renderer": "4.0.469",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "remotion": "^4.0.300"
+    "remotion": "4.0.469"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

@@ -3,13 +3,13 @@
   "private": true,
   "version": "1.0.0",
   "dependencies": {
-    "@remotion/bundler": "4.0.460",
-    "@remotion/cli": "4.0.460",
-    "@remotion/renderer": "4.0.460",
+    "@remotion/bundler": "4.0.469",
+    "@remotion/cli": "4.0.469",
+    "@remotion/renderer": "4.0.469",
     "playwright-core": "^1.48.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
-    "remotion": "4.0.460"
+    "remotion": "4.0.469"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",

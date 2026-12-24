@@ -64,6 +64,7 @@ de `fin`.
 | campo | valores |
 |---|---|
 | `encuadre` | `general` (cuerpo entero) · `medio` (cintura arriba) · `primer plano` (cara y hombros) · `inserto` (detalle; usa `"foco": [x, y, z]` si es un objeto) · `plano-contraplano` (sobre el hombro: el primero de `en_cuadro` de frente, el segundo de espaldas en primer término) · `cenital` |
+| `intensidad` | cuánto se mueve la cámara (la trae la ficha visual; pasa sola a `ajuste`) |
 | `movimiento` | `push-in` · `pull-out` · `dolly lateral` · `paneo` · `cámara en mano` · `grúa` · `órbita` |
 | `en_cuadro` | quiénes tienen que verse |
 | `habla` | quiénes hablan en ese plano (sale de `lineas`); el script exige que se les vea la cara |

@@ -33,8 +33,9 @@ def color(hexa):
 
 
 def ts(t):
-    t = max(0, int(round(t)))
-    return f"{t // 60:02d}:{t % 60:02d}"
+    t = max(0, round(t, 1))                      # con décimas: los cortes caen justo donde caen en el previs
+    m, s = int(t // 60), t % 60
+    return f"{m:02d}:{s:02.0f}" if abs(s - round(s)) < 0.05 else f"{m:02d}:{s:04.1f}"
 
 
 def palabras(t):
@@ -57,7 +58,8 @@ def en(d, k):
     return d.get(k + "_en") or d.get(k, "")
 
 
-def armar(d, e, refs, medias, faltan):
+def armar(d, e, refs, medias, faltan, ficha=None):
+    v = (ficha or {}).get("prompt")
     pers = e["personajes"]
     estados = e.get("estados", {})
     imgs, mapa = [], []
@@ -80,7 +82,7 @@ def armar(d, e, refs, medias, faltan):
     else:
         faltan.append(f"{e['id']}: falta la foto del lugar «LUGAR | {e.get('lugar','').upper()}»")
     if ("ESTILO", "ancla") in refs:
-        imgs.append(refs[("ESTILO", "ancla")]); mapa.append(f"image {len(imgs)} = style anchor frame (texture and light)")
+        imgs.append(refs[("ESTILO", "ancla")]); mapa.append(f"image {len(imgs)} = style anchor frame (copy its texture, color and light; not its pose)")
     if len(imgs) > LIMITE_IMAGENES:
         faltan.append(f"{e['id']}: {len(imgs)} imágenes de referencia; el límite del modelo es {LIMITE_IMAGENES}.")
     elif len(imgs) > AVISO_IMAGENES:
@@ -93,7 +95,8 @@ def armar(d, e, refs, medias, faltan):
 
     P = d["personajes"]
     bloques = []
-    bloques.append(f"{d['look']}. Vertical 9:16 cinematic shot. Every frame keeps this exact look. "
+    estilo = f"{d['look']}. {v['look']}" if v else d["look"]
+    bloques.append(f"{estilo}. Vertical 9:16 cinematic shot. Every frame keeps this exact look. "
                    "NO subtitles, NO burned-in text, NO logos, NO music.")
     bloques.append("CHARACTERS: " + " ".join(
         f"{n}: {P[n].get('descripcion', '')} {P[n]['altura_m']} m tall, real-world scale, same size relative to the set in every shot."
@@ -101,6 +104,12 @@ def armar(d, e, refs, medias, faltan):
     bloques.append("REFERENCE IMAGES: " + ", ".join(mapa) + ". Every character must look EXACTLY like their face and sheet "
                    "in every frame: same face, same body, same outfit, same side for bags and jewelry. Do not redesign or beautify them.")
     bloques.append(f"SET & SPATIAL CONTINUITY (strictly consistent for the whole clip): {en(e, 'set')} LIGHT: {en(e, 'luz')}")
+    if v:
+        bloques.append(f"CINEMATOGRAPHY (same in every shot): OPTICS: {v['optica']}. LIGHTING STYLE: {v['luz']}. "
+                       f"COMPOSITION: {v['composicion']}; always three layers of depth: something near the lens, the character, "
+                       f"something alive in the background. COLOR PALETTE: {v['paleta']}. TEXTURES: {v['texturas']}.")
+        bloques.append(f"CAMERA FEEL: {v['camara']}. EDITING RHYTHM: {v['ritmo']}. Exactly {len(e['planos'])} shots joined by hard cuts at the "
+                       "timestamps below, matching the cuts of video 1.")
     colores = ", ".join(f"the {color(P[n].get('color_blockin', ''))} block figure is {n}" for n in pers)
     bloques.append("BLOCK-IN VIDEO REFERENCE (video 1): a grey-box 3D previs that fixes the CAMERA ANGLES, CAMERA MOVES, CUT TIMING "
                    f"and the POSITIONS of every character ({colores}). Follow its staging, framing and cuts exactly, but render "
@@ -113,7 +122,8 @@ def armar(d, e, refs, medias, faltan):
     if voces:
         bloques.append("VOICES: " + ", ".join(f"AUDIO {i+1} = {n}" for i, (n, _) in enumerate(voces)) +
                        ". Each character speaks only with their own audio reference voice.")
-    bloques.append("DIALOGUE PACING: natural, relaxed Latin American Spanish, about 2.5 words per second, every syllable clearly articulated, "
+    bloques.append("DIALOGUE PACING: natural, relaxed Latin American Spanish, about " +
+                   f"{(ficha or {}).get('palabras_por_segundo', 2.5)}" + " words per second, every syllable clearly articulated, "
                    "a short beat between lines, each line starts at its timestamp. The LAST lines are spoken at exactly the same relaxed pace "
                    "as the first ones: NEVER speed up, compress or slur the end. NO high-pitched beeps, bells or horns.")
     if e.get("parte", "1 de 1") != "1 de 1":
@@ -154,6 +164,10 @@ def main():
     refs = leer_refs(f"{serie}/REFS_OFICIALES.txt")
     medias = json.load(open(f"{ep}/medias.json", encoding="utf-8")) if os.path.exists(f"{ep}/medias.json") else {}
     solo = set(sys.argv[2:])
+    fv = f"{serie}/ficha_visual.json"
+    ficha = json.load(open(fv, encoding="utf-8")) if os.path.exists(fv) else None
+    if not ficha:
+        print("△ sin ficha visual: el prompt lleva solo el look de la biblia (para el acabado de cine, haz el paso 2 de la guía)")
     os.makedirs(f"{ep}/prompts", exist_ok=True)
     faltan, lote = [], []
     for k, e in enumerate(d["escenas"]):
@@ -162,7 +176,7 @@ def main():
         pal = sum(palabras(l["texto"]) for l in e["lineas"])
         if pal > 110 or e["duracion"] > 45:
             faltan.append(f"{e['id']}: {pal} palabras en {e['duracion']} s; pásala antes por guion-de-episodio (--partir)")
-        prompt, params = armar(d, e, refs, medias, faltan)
+        prompt, params = armar(d, e, refs, medias, faltan, ficha)
         open(f"{ep}/prompts/{e['id']}.txt", "w", encoding="utf-8").write(prompt)
         lote.append({"index": k + 1, "escena": e["id"], "params": params})
         print(f"{e['id']}: {e['duracion']} s · {pal} palabras · {sum(1 for x in params['medias'] if x['role']=='image_references')} imágenes"

@@ -3,11 +3,11 @@
 
   python3 blockin.py comprobar [mi-serie]               Paso 0: busca Blender, renderiza un cubo de prueba, mira ffmpeg
   python3 blockin.py plan     mi-serie/ep01 [--escena esc01] [--reemplazar]
-                                                         Paso 4A-1: borrador del plan de cada escena (blockin/escNN_plan.json)
+                                                         Paso 5A-1: borrador del plan de cada escena (blockin/escNN_plan.json)
   python3 blockin.py paneles  mi-serie/ep01 [--escena esc01] [--motor eevee] [--res 480x854]
-                                                         Paso 4A-2 / 4B: arma el .blend, renderiza paneles y la hoja de contacto
+                                                         Paso 5A-2 / 5B: arma el .blend, renderiza paneles y la hoja de contacto
   python3 blockin.py previs   mi-serie/ep01 [--escena esc01]
-                                                         Paso 4C: previs mp4 de cada escena + medición de movimiento
+                                                         Paso 5C: previs mp4 de cada escena + medición de movimiento
   python3 blockin.py medir    mi-serie/ep01 [--escena esc01]
   python3 blockin.py anotar   mi-serie "texto"           Una línea en mi-serie/avance.md
 
@@ -71,7 +71,7 @@ def comprobar(args):
         print(comun.instrucciones_ffmpeg())
 
 
-# ------------------------------------------------------------------ paso 4A-1
+# ------------------------------------------------------------------ paso 5A-1
 def hacer_plan(args):
     ep = Path(args[0]); datos = leer_escenas(ep)
     bl = ep / "blockin"; bl.mkdir(parents=True, exist_ok=True)
@@ -132,7 +132,7 @@ def imprimir_informe(R):
     return malos
 
 
-# ------------------------------------------------------------------ paso 4A-2 / 4B
+# ------------------------------------------------------------------ paso 5A-2 / 5B
 def paneles(args):
     ff = comun.exigir_ffmpeg(); comun.exigir_blender()
     ep = Path(args[0]); datos = leer_escenas(ep); bl = ep / "blockin"
@@ -159,7 +159,7 @@ def paneles(args):
     print(f"PROBLEMAS DE CÁMARA: {total_malos}" + ("  → corrige el plan y vuelve a correr paneles" if total_malos else "  ✓"))
 
 
-# ------------------------------------------------------------------ paso 4C
+# ------------------------------------------------------------------ paso 5C
 def previs(args):
     ff = comun.exigir_ffmpeg(); comun.exigir_blender()
     ep = Path(args[0]); datos = leer_escenas(ep); bl = ep / "blockin"

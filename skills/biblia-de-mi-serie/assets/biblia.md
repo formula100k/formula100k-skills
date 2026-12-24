@@ -5,14 +5,22 @@ fecha:
 ## La idea
 - nombre de la serie:
 - en una frase:
-- para qué la hago:
+- a quién le hablo y qué problema tiene:
 - dónde se publica:
 - duración de cada episodio:
 
-## Estilo
+## Regalo
+- qué vendo:
+- regalo que entrego (o «ninguno»):
+- palabra que comentan (una sola, en MAYÚSCULAS):
+- cómo lo reciben y enlace:
+- cadena: lo que vendo → regalo → palabra → problema → drama:
+
+## Look
 - estilo: (animada | real)
-- look (una línea en inglés):
-- el look siempre tiene: 1) … 2) … 3) …
+- look (la técnica, una línea en inglés):
+- lo que se repite en mi moodboard (luz, 4 colores, 4 texturas, distancia, emoción):
+- estética, cámara y ritmo: están en ficha_visual.json (esa ficha manda)
 
 ## Personajes
 <!-- Copia este bloque por cada personaje. El NOMBRE en mayúsculas es el que usan todas las skills. -->

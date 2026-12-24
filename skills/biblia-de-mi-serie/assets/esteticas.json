@@ -1,0 +1,88 @@
+{
+  "esteticas": {
+    "sueno": {
+      "nombre": "Sueño inquietante",
+      "se_siente": "Calma rara, como si algo estuviera por pasar. Una sola luz y el resto casi negro. Va con el cine de David Lynch.",
+      "sirve_para": "misterio, humor seco, secretos, transformaciones",
+      "camara": "lenta", "ritmo": "pausado", "acabado": "sueno",
+      "look": "dreamlike unsettling calm, heavy organic film grain, warm amber halation blooming around every lamp and bright edge, crushed velvety blacks, subtle sickly green undertone in the deepest shadows, soft dark vignette",
+      "optica": "vintage spherical prime lenses, gentle softness toward the frame edges and corners, sharp focus on the eyes, natural motion blur",
+      "composicion": "dark negative space around the subject, slightly low camera, unsettling symmetry or subject on one third",
+      "luz": "one single motivated practical light carves a sharp pool of warm light (key-to-fill 8:1); everything outside it falls to near-black, thin haze visible in the beam",
+      "paleta": "deep black, amber, oxblood red, olive green",
+      "texturas": "heavy velvet, brushed brass, worn wood, floating dust",
+      "lentes": {"general": 32, "medio": 50, "primer plano": 85, "inserto": 100, "plano-contraplano": 50, "cenital": 28}
+    },
+    "niebla": {
+      "nombre": "Niebla melancólica",
+      "se_siente": "Silencio, memoria y distancia. Tonos sepia, humedad y luz de día nublado.",
+      "sirve_para": "drama íntimo, pérdidas, búsquedas, historias de superación",
+      "camara": "mano", "ritmo": "pausado", "acabado": "niebla",
+      "look": "warm silver-sepia near-monochrome palette, tobacco-charcoal blacks and ivory highlights, milky highlight bloom in the mist, organic film grain",
+      "optica": "vintage spherical lenses with lowered micro-contrast, crisp eyes and soft roll-off toward the corners, natural motion blur",
+      "composicion": "a dark post, column or door frame out of focus covers about one fifth of one side in the foreground; the background dissolves into mist",
+      "luz": "giant overcast sky diffused through thick mist as a soft side-back key (key-to-fill 3:1), wet surfaces with soft reflections",
+      "paleta": "tobacco brown, clay, ivory, charcoal",
+      "texturas": "damp wool, wet floor, breath vapor, weathered wood",
+      "lentes": {"general": 35, "medio": 50, "primer plano": 75, "inserto": 100, "plano-contraplano": 50, "cenital": 28}
+    },
+    "pasion": {
+      "nombre": "Color apasionado",
+      "se_siente": "Emoción a flor de piel. Rojos, mostazas y azules fuertes, con luz cálida en la cara.",
+      "sirve_para": "romance, enredos familiares, comedia dramática, belleza y moda",
+      "camara": "fluida", "ritmo": "conversado", "acabado": "pasion",
+      "look": "rich saturated primary colors, warm highlight bloom around bright edges, fine organic film grain, melodrama glow without neon",
+      "optica": "vintage portrait primes with a light diffusion filter, creamy out-of-focus background, gentle softness toward the corners",
+      "composicion": "a glossy primary-colored object out of focus in the foreground edge, faces close and off-center with strong eye-lines",
+      "luz": "warm tungsten key wraps softly around the face (key-to-fill 3:1) with a crisp catchlight in both eyes; amber and red practical lights glow in the background",
+      "paleta": "carmine red, mustard yellow, cobalt blue, warm skin tones",
+      "texturas": "glossy lacquer, patterned wallpaper, silk, ceramic",
+      "lentes": {"general": 35, "medio": 50, "primer plano": 85, "inserto": 100, "plano-contraplano": 60, "cenital": 28}
+    },
+    "espia": {
+      "nombre": "Oficina espía",
+      "se_siente": "Como si una cámara de documental los pescara en el peor momento. Real, torpe y chistoso.",
+      "sirve_para": "comedia de trabajo, negocios, servicios, problemas con clientes",
+      "camara": "mano", "ritmo": "rapido", "acabado": "espia",
+      "look": "candid 16mm documentary realism, chunky film grain, slightly muted colors, milky bloom on overexposed windows",
+      "optica": "16mm documentary zoom lens, soft corner resolution, warm halation around windows and screens",
+      "composicion": "the camera spies through a dirty frame: a blind, a plant or a door frame out of focus covers about one fifth of one side",
+      "luz": "unstaged mixed light: overhead cool-greenish fluorescent tubes against one bright overexposed side window (key-to-fill 4:1)",
+      "paleta": "beige, dusty blue, pale green, off-white",
+      "texturas": "plastic blinds, wrinkled cotton, ceramic mugs, office carpet",
+      "lentes": {"general": 35, "medio": 50, "primer plano": 85, "inserto": 85, "plano-contraplano": 50, "cenital": 28}
+    },
+    "cuento": {
+      "nombre": "Animada cálida",
+      "se_siente": "Como un cuento que quieres abrazar. Colores limpios, luz de tarde y poco grano.",
+      "sirve_para": "series animadas tiernas, educación, familias, mascotas",
+      "camara": "fluida", "ritmo": "conversado", "acabado": "cuento",
+      "look": "warm storybook color, clean rich tones, soft golden glow around the lights, very subtle film grain",
+      "optica": "miniature-set photography, shallow depth of field, soft background",
+      "composicion": "clear silhouettes, a small foreground object out of focus, layered background full of little details",
+      "luz": "late-afternoon golden key light with soft bounce (key-to-fill 2:1) and small warm practical lamps in the background",
+      "paleta": "honey yellow, coral, leaf green, cream",
+      "texturas": "handmade surfaces, visible brush or finger marks, soft fabric, matte paint",
+      "lentes": {"general": 28, "medio": 50, "primer plano": 75, "inserto": 100, "plano-contraplano": 50, "cenital": 28}
+    }
+  },
+  "camaras": {
+    "lenta": {"nombre": "Lenta que se acerca", "se_siente": "La cámara avanza casi sin que se note: da tensión.",
+              "movimientos": ["push-in", "push-in", "pull-out"], "intensidad": 0.5,
+              "prompt": "slow, deliberate, almost imperceptible camera moves on a heavy dolly; never shaky"},
+    "mano": {"nombre": "En mano, como documental", "se_siente": "La cámara respira con la persona: da realidad.",
+             "movimientos": ["cámara en mano", "cámara en mano", "paneo"], "intensidad": 0.8,
+             "prompt": "shoulder-mounted observational camera with slow natural breathing sway and small human reframings; never jittery"},
+    "fluida": {"nombre": "Fluida que acompaña", "se_siente": "La cámara baila con los personajes: da elegancia.",
+               "movimientos": ["dolly lateral", "push-in", "órbita"], "intensidad": 0.7,
+               "prompt": "smooth gliding camera that travels with the characters; elegant and continuous inside each shot"}
+  },
+  "ritmos": {
+    "pausado": {"nombre": "Pausado", "se_siente": "3 planos cada 10 segundos. Deja respirar.", "planos_por_10s": 3, "palabras_por_segundo": 2.2,
+                "prompt": "unhurried pacing with held looks and silences"},
+    "conversado": {"nombre": "Conversado", "se_siente": "4 planos cada 10 segundos. Como una buena plática.", "planos_por_10s": 4, "palabras_por_segundo": 2.5,
+                   "prompt": "natural conversational pacing, cutting to the listener's reactions"},
+    "rapido": {"nombre": "Rápido", "se_siente": "5 planos cada 10 segundos. Comedia y enredo.", "planos_por_10s": 5, "palabras_por_segundo": 2.7,
+               "prompt": "brisk comedic pacing with quick hard cuts to reactions; the speech itself stays clear"}
+  }
+}

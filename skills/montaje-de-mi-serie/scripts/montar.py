@@ -3,7 +3,8 @@
 Monta el episodio por código, sin editar nada a mano:
  1. Recorta la entrada y la cola muda de cada toma por la ENERGÍA de la voz.
  2. Une las tomas con corte seco (micro fundido de audio de 8 ms para que no haya pops).
- 3. Escala 480p → 1080x1920 con lanczos + nitidez suave + grano leve.
+ 3. Escala 480p → 1080x1920 con lanczos + nitidez suave, y pone el acabado de cine de la ficha visual
+    (grano, halo en las luces y bordes suaves). Las letras van encima, limpias.
  4. Letras de cine: EB Garamond, conectores chicos blancos y la palabra clave grande en itálica
     crema, palabra por palabra con corte seco, sombra suave sin cuadro negro, y esquivando las caras.
  5. Sonido: voces a −16 LUFS; música solo si hay un archivo tuyo en mi-serie/musica/ (baja sola
@@ -11,6 +12,7 @@ Monta el episodio por código, sin editar nada a mano:
 
 Opciones:
   --rotulo            nombre de la serie + lugar de la primera escena al inicio (texto quieto)
+  --acabado normal    suave | normal | fuerte | ninguno (por defecto, el de mi-serie/ficha_visual.json)
   --sin-efectos       sin el soplo grave en los cambios de escena
   --modelo small      modelo de whisper (tiny, base, small, medium). small es buen equilibrio
   --reemplazar        si ya hay un FINAL, lo guarda en _anteriores/ y hace uno nuevo
@@ -30,6 +32,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from comun import (FPS, afinar_con_palabras, hoja_de_cuadros, FUENTES, H, W, cargar_escenas, con_ortografia_del_guion, dur, falta_ffmpeg,
                    guion_de, norm, palabras_de, palabras_del_guion, recorte_por_voz, ruta_concat, sh)
 
+from acabado import NIVELES, de_ficha, filtro
+
 try:
     from PIL import Image, ImageDraw, ImageFilter, ImageFont
 except ImportError:
@@ -42,6 +46,7 @@ ap.add_argument("--sin-efectos", action="store_true")
 ap.add_argument("--modelo", default="small")
 ap.add_argument("--reemplazar", action="store_true")
 ap.add_argument("--solo", default="")
+ap.add_argument("--acabado", choices=[*NIVELES, "ninguno"])
 A = ap.parse_args()
 
 if falta_ffmpeg():
@@ -111,12 +116,22 @@ for e in escenas:
 print("2/6 · Cortando, escalando a 1080x1920 y uniendo con corte seco…")
 FADE = 0.008
 VF = (f"fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
-      "unsharp=5:5:0.55:5:5:0.0,noise=alls=4:allf=t,format=yuv420p")
+      "unsharp=5:5:0.55:5:5:0.0")
+ACAB = de_ficha(SERIE)
+if A.acabado == "ninguno":
+    ACAB = None
+elif A.acabado and ACAB:
+    ACAB = (ACAB[0], A.acabado)
+elif A.acabado:
+    sys.exit("Para usar --acabado hace falta mi-serie/ficha_visual.json con una estética (skill biblia-de-mi-serie).")
+print(f"   acabado de cine: {ACAB[0]} · {ACAB[1]}" if ACAB else "   sin acabado de cine (solo un grano leve)")
 lista, t, cortes = [], 0.0, []
 for i, s in enumerate(info):
     nfr = max(1, round((s["fin"] - s["ini"]) * FPS)); d = nfr / FPS
     o = B / f"seg{i:02d}.mkv"
-    sh("ffmpeg", "-v", "error", "-y", "-ss", f"{s['ini']:.3f}", "-i", s["toma"], "-frames:v", nfr, "-vf", VF,
+    sh("ffmpeg", "-v", "error", "-y", "-ss", f"{s['ini']:.3f}", "-i", s["toma"], "-frames:v", nfr, "-filter_complex",
+       filtro(*ACAB, W, H, FPS, d, previo=VF) if ACAB else f"[0:v]{VF},noise=alls=4:allf=t,format=yuv420p[v]",
+       "-map", "[v]", "-map", "0:a",
        "-af", f"aresample=48000,aformat=channel_layouts=stereo,highpass=f=70,"
               f"afade=t=in:d={FADE},afade=t=out:st={max(0, d - FADE):.3f}:d={FADE},apad,atrim=0:{d:.4f}",
        "-c:v", "libx264", "-crf", "16", "-preset", "fast", "-c:a", "pcm_s16le", o)
@@ -145,7 +160,7 @@ def limpio(w):
     return w.strip("¿?¡!.,:;…«»\"'()—-")
 
 
-CLAVE_FIJA = set()
+CLAVE_FIJA = set(norm((E.get("regalo") or {}).get("palabra", "")))      # la palabra del regalo siempre va grande
 for s in info:
     for l in s["e"].get("lineas", []):
         for c in l.get("clave", []) or []:
@@ -429,7 +444,7 @@ if FINAL.exists():
     print(f"   El FINAL anterior quedó guardado en {destino}")
 sh("ffmpeg", "-v", "error", "-y", "-i", B / "base.mkv", "-i", B / "letras.mov", "-i", B / "audio.wav",
    "-filter_complex", "[0:v][1:v]overlay=0:0:format=auto,format=yuv420p[v]", "-map", "[v]", "-map", "2:a",
-   "-c:v", "libx264", "-crf", "18", "-preset", "medium", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k",
+   "-c:v", "libx264", "-crf", "18", "-maxrate", "14M", "-bufsize", "28M", "-preset", "medium", "-profile:v", "high", "-c:a", "aac", "-b:a", "192k",
    "-ar", "48000", "-t", f"{TOTAL:.3f}", "-movflags", "+faststart", FINAL)
 
 # ------------------------------------------------------------------ revisión para Claude
@@ -438,6 +453,7 @@ paso = max(1, len(cuadros) // 12)
 hoja_de_cuadros(FINAL, (cuadros[::paso][:12] or [TOTAL / 2]), B / "revision_letras.jpg")
 
 rev = [f"# Revisión del montaje · {FINAL.name}", "", f"Duración: {TOTAL:.1f} s · {len(info)} tomas · {len(bloques)} bloques de letras"
+       + (f" · acabado {ACAB[0]} {ACAB[1]}" if ACAB else " · sin acabado")
        + (f" · música: {musica.name}" if musica else " · sin música"), "",
        "| toma | largo original | se usa | p/s | palabras de | parecido al guion |", "|---|---|---|---|---|---|"]
 for s in info:

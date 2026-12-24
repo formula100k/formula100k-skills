@@ -2,8 +2,12 @@
   "serie": "El pastel",
   "episodio": 1,
   "estilo": "animada",
-  "look": "stop-motion clay puppets, fingerprints on the clay, warm practical lamps, shallow depth of field",
+  "look": "stop-motion clay puppets, fingerprints on the clay",
   "formato": "9:16",
+  "regalo": {
+    "que": "recetario de 5 postres sin horno",
+    "palabra": "RECETA"
+  },
   "personajes": {
     "ANA": {
       "altura_m": 1.65,
@@ -24,7 +28,7 @@
       "lugar": "COCINA",
       "set": "Cocina chica de 4 x 3 m. Refri blanco sin logo en la pared izquierda (x=-1.6). Mesa redonda de 90 cm en el centro (x=0, y=1). Ventana al fondo (y=2.8).",
       "luz": "una lámpara colgante cálida sobre la mesa; el resto en penumbra",
-      "duracion": 24,
+      "duracion": 13,
       "parte": "1 de 1",
       "asientos_fijos": false,
       "personajes": [
@@ -44,40 +48,61 @@
       "planos": [
         {
           "n": 1,
-          "ini": 0,
-          "fin": 8,
+          "ini": 0.0,
+          "fin": 3.2,
           "encuadre": "general",
-          "lente_mm": 28,
+          "lente_mm": 32,
           "movimiento": "push-in",
-          "accion": "Ana abre el refri y mira adentro; Luis come en la mesa de espaldas a ella",
+          "intensidad": 0.5,
+          "accion": "Ana abre el refri y busca; al fondo Luis come de espaldas. Una vela de cumpleaños apagada queda cerca del lente",
           "en_cuadro": [
             "ANA",
             "LUIS"
-          ]
+          ],
+          "accion_en": "Ana opens the fridge and searches; Luis eats at the table behind her. An unlit birthday candle sits near the lens"
         },
         {
           "n": 2,
-          "ini": 8,
-          "fin": 16,
+          "ini": 3.2,
+          "fin": 6.5,
           "encuadre": "medio",
           "lente_mm": 50,
-          "movimiento": "cámara en mano",
+          "movimiento": "push-in",
+          "intensidad": 0.5,
           "accion": "Luis esconde el plato bajo la mesa con la boca llena",
           "en_cuadro": [
             "LUIS"
-          ]
+          ],
+          "accion_en": "Luis hides the plate under the table with his mouth full"
         },
         {
           "n": 3,
-          "ini": 16,
-          "fin": 24,
+          "ini": 6.5,
+          "fin": 9.8,
           "encuadre": "primer plano",
           "lente_mm": 85,
-          "movimiento": "dolly lateral",
+          "movimiento": "pull-out",
+          "intensidad": 0.5,
           "accion": "Ana cierra el refri despacio y lo mira fijo",
           "en_cuadro": [
             "ANA"
-          ]
+          ],
+          "accion_en": "Ana slowly closes the fridge and stares at him"
+        },
+        {
+          "n": 4,
+          "ini": 9.8,
+          "fin": 13,
+          "encuadre": "plano-contraplano",
+          "lente_mm": 50,
+          "movimiento": "push-in",
+          "intensidad": 0.5,
+          "accion": "Por encima del hombro de Ana, Luis traga y se toca la barba",
+          "en_cuadro": [
+            "ANA",
+            "LUIS"
+          ],
+          "accion_en": "Over Ana's shoulder, Luis swallows and touches his beard"
         }
       ],
       "lineas": [
@@ -85,28 +110,36 @@
           "quien": "ANA",
           "tono": "molesta",
           "texto": "¿Otra vez te comiste mi pastel?",
-          "plano": 1
+          "plano": 1,
+          "ini": 0.5,
+          "fin": 3.2
         },
         {
           "quien": "LUIS",
           "tono": "con la boca llena",
           "texto": "¿Cuál pastel? Aquí no hay ningún pastel.",
-          "plano": 2
+          "plano": 2,
+          "ini": 3.7,
+          "fin": 6.9
         },
         {
           "quien": "ANA",
           "tono": "seca",
           "texto": "Tienes betún en la barba, Luis.",
-          "plano": 3
+          "plano": 3,
+          "ini": 7.4,
+          "fin": 10.1
         }
-      ]
+      ],
+      "set_en": "Small 4 x 3 m kitchen. White fridge with no logo on the left wall. Round table in the center. Window at the back.",
+      "luz_en": "one warm pendant lamp over the table; the rest in shadow"
     },
     {
       "id": "esc02",
       "lugar": "COCINA",
       "set": "La misma cocina. Ahora los dos están sentados a la mesa, frente a frente.",
       "luz": "la misma lámpara colgante sobre la mesa",
-      "duracion": 20,
+      "duracion": 13,
       "parte": "1 de 1",
       "asientos_fijos": true,
       "personajes": [
@@ -126,41 +159,61 @@
       "planos": [
         {
           "n": 1,
-          "ini": 0,
-          "fin": 7,
-          "encuadre": "plano-contraplano",
-          "lente_mm": 50,
+          "ini": 0.0,
+          "fin": 3.2,
+          "encuadre": "general",
+          "lente_mm": 32,
           "movimiento": "push-in",
-          "accion": "Luis se limpia la barba con la servilleta",
+          "intensidad": 0.5,
+          "accion": "Los dos en la mesa; Luis se limpia la barba. La vela sigue ahí",
           "en_cuadro": [
             "ANA",
             "LUIS"
-          ]
+          ],
+          "accion_en": "Both at the table; Luis wipes his beard with a napkin. The candle is still there"
         },
         {
           "n": 2,
-          "ini": 7,
-          "fin": 14,
-          "encuadre": "inserto",
-          "lente_mm": 100,
-          "movimiento": "paneo",
-          "accion": "la mano de Ana empuja un pastel nuevo hacia él",
+          "ini": 3.2,
+          "fin": 6.5,
+          "encuadre": "medio",
+          "lente_mm": 50,
+          "movimiento": "push-in",
+          "intensidad": 0.5,
+          "accion": "Ana empuja un pastel nuevo hacia él sin dejar de mirarlo",
           "en_cuadro": [
             "ANA"
-          ]
+          ],
+          "accion_en": "Ana pushes a new cake towards him without looking away"
         },
         {
           "n": 3,
-          "ini": 14,
-          "fin": 20,
-          "encuadre": "medio",
-          "lente_mm": 50,
+          "ini": 6.5,
+          "fin": 9.8,
+          "encuadre": "primer plano",
+          "lente_mm": 85,
           "movimiento": "pull-out",
-          "accion": "Luis sonríe y toma el tenedor",
+          "intensidad": 0.5,
+          "accion": "Luis escucha y se le ilumina la cara",
           "en_cuadro": [
-            "ANA",
             "LUIS"
-          ]
+          ],
+          "accion_en": "Luis listens and his face lights up"
+        },
+        {
+          "n": 4,
+          "ini": 9.8,
+          "fin": 13,
+          "encuadre": "plano-contraplano",
+          "lente_mm": 50,
+          "movimiento": "push-in",
+          "intensidad": 0.5,
+          "accion": "Ana enciende por fin la vela; Luis entiende que era su cumpleaños",
+          "en_cuadro": [
+            "LUIS",
+            "ANA"
+          ],
+          "accion_en": "Ana finally lights the candle; Luis realizes it was his birthday"
         }
       ],
       "lineas": [
@@ -168,15 +221,21 @@
           "quien": "LUIS",
           "tono": "avergonzado",
           "texto": "Perdón. Mañana te compro otro.",
-          "plano": 1
+          "plano": 1,
+          "ini": 0.5,
+          "fin": 2.8
         },
         {
           "quien": "ANA",
           "tono": "pícara",
-          "texto": "No hace falta. Ese era el de prueba.",
-          "plano": 2
+          "texto": "No hace falta. Comenta RECETA y te paso la mía.",
+          "plano": 2,
+          "ini": 3.3,
+          "fin": 7.8
         }
-      ]
+      ],
+      "set_en": "The same kitchen. Both now sit at the round table, face to face.",
+      "luz_en": "the same pendant lamp over the table"
     }
   ]
 }

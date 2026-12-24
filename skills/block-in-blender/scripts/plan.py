@@ -1,7 +1,7 @@
 """Plan de block-in (solo Python estándar).
 
 1) borrador(escena, personajes_serie) → escNN_plan.json: set, personajes, trayectorias, poses y planos con sus ajustes.
-   Claude lo revisa y lo corrige en palabras simples (paso 4B).
+   Claude lo revisa y lo corrige en palabras simples (paso 5B).
 2) resolver(plan) → escNN_resuelto.json: todas las claves que Blender necesita (posiciones por cuadro, cámaras
    con su recorrido, paneles) + la lista de chequeos (180°, nadie dentro de la cámara, extras a ≥2,5 m,
    nadie de espaldas en su réplica, nada importante tapado, sujetos dentro del cuadro, ningún plano quieto).
@@ -152,7 +152,8 @@ def borrador(esc, personajes_serie):
         planos.append({"n": pl["n"], "ini": pl["ini"], "fin": pl["fin"], "encuadre": pl.get("encuadre", "medio"),
                        "lente_mm": pl.get("lente_mm", 35), "movimiento": pl.get("movimiento", "push-in"),
                        "en_cuadro": pl.get("en_cuadro") or nombres, "habla": sorted(set(hablan.get(pl["n"], []))),
-                       "accion": pl.get("accion", ""), "ajuste": {}})
+                       "accion": pl.get("accion", ""),
+                       "ajuste": {"intensidad": pl["intensidad"]} if "intensidad" in pl else {}})
     return {"escena": esc["id"], "lugar": esc.get("lugar", ""), "set_descripcion": esc.get("set", ""),
             "luz": esc.get("luz", ""), "duracion": esc.get("duracion", planos[-1]["fin"] if planos else 10),
             "asientos_fijos": fijos, "lado_camara": -1, "personajes": pj, "set": set_,

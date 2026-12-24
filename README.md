@@ -166,12 +166,12 @@ de cine. Dices «edita mi video con la plantilla …» y funciona sin instalar n
 - `animacion-ascii-f100k` — Animación ASCII: Una escena 3D real hecha de caracteres verdes sobre negro, como un monitor antiguo: asistentes trabajando de noche y una pared de pantallas que se prenden. Los textos se teclean solos y la palabra clave aparece enorme armada con bloques; Blender por código, render local gratis
 - `isometrico-f100k` — Isométrico: Tu proceso en 4 pasos como una maqueta 3D vista en isométrico: cada módulo se arma en pantalla y un cable con un paquete de luz lleva lo que sale de un paso al siguiente. La cámara recorre las 4 estaciones y cierra sobre tu CTA pintado en el piso; Blender por código, render local gratis
 - `efecto-domino-f100k` — Efecto dominó: Cientos de fichas de dominó con física real caen en cadena por una serpentina sobre una mesa de madera, y tus frases aparecen justo cuando pasa la ola. Al final, las últimas fichas, al caer, escriben tu palabra de CTA; Blender por código, render local gratis
-- `biblia-de-mi-serie` — Tu primera serie (1/6): entrevista de una pregunta a la vez y arma la biblia de tu serie (mundo, personajes, tono y estilo animado o real)
-- `hojas-de-personaje` — Tu primera serie (2/6): una hoja de cara y una de vestuario por personaje, sin letras y con escala, más lugares y ancla de estilo, subidas a Higgsfield
-- `guion-de-episodio` — Tu primera serie (3/6): guion y escenas.json con planos, diálogos y tiempos; parte solo las escenas largas (≤110 palabras por clip de 45 s)
-- `block-in-blender` — Tu primera serie (4/6): Claude mueve Blender por ti y saca el previs de 3 planos por escena (no necesitas saber usar Blender, solo tenerlo instalado)
+- `biblia-de-mi-serie` — Tu primera serie (1/6): entrevista de una pregunta a la vez, tu regalo y tu palabra, y el look (moodboard, estética de cine, cámara y ritmo) en una ficha visual
+- `hojas-de-personaje` — Tu primera serie (2/6): hojas de personaje sin letras y con escala, lugares y prueba de look con el acabado de cine, subidas a Higgsfield
+- `guion-de-episodio` — Tu primera serie (3/6): guion y escenas.json con diálogos, tiempos y mínimo 3 planos cada 10 segundos; un personaje pide la palabra del regalo
+- `block-in-blender` — Tu primera serie (4/6): Claude mueve Blender por ti y saca el previs con todos los cortes (no necesitas saber usar Blender, solo tenerlo instalado)
 - `happy-wan-480p` — Tu primera serie (5/6): arma los prompts y el lote de Happy Wan en 480p con hojas, previs y voces como referencias, y revisa el ritmo de cada toma
-- `montaje-de-mi-serie` — Tu primera serie (6/6): monta el episodio final con cortes por voz, letras que esquivan caras, sonido a −16 LUFS y sin pitidos
+- `montaje-de-mi-serie` — Tu primera serie (6/6): monta el episodio con acabado de cine (grano, halo y bordes suaves), letras que esquivan caras, tu palabra en grande y sonido sin pitidos
 - `editor-video-formula100k` — Edita automáticamente reels desde manifest
 - `graficos-de-video-formula100k` — Genera gráficos scrapbook para reels
 - `recursos-de-video-formula100k` — Caza B-roll real + IA para reels

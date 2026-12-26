@@ -66,9 +66,12 @@ def main():
     for k in AJUSTES:
         p[k] = getattr(A, k) or previos.get(k) or e[k]
     p["camara"], p["ritmo"] = c["prompt"], r["prompt"]
-    ficha = {"estetica": est, "camara": cam, "ritmo": rit, "movimientos": c["movimientos"], "intensidad": c["intensidad"],
+    anime = e.get("tipo") == "anime"             # el dibujo va limpio: sin grano, halo ni bordes borrosos
+    if anime and A.acabado not in (None, "ninguno"):
+        print("El anime va sin acabado de cine: lo dejé en «ninguno».")
+    ficha = {"estetica": est, "tipo": e.get("tipo", "cine"), "camara": cam, "ritmo": rit, "movimientos": c["movimientos"], "intensidad": c["intensidad"],
              "planos_por_10s": r["planos_por_10s"], "palabras_por_segundo": r["palabras_por_segundo"], "lentes": e["lentes"],
-             "acabado": {"perfil": e["acabado"], "nivel": A.acabado or base.get("acabado", {}).get("nivel") or "normal"}, "prompt": p}
+             "acabado": {"perfil": e["acabado"], "nivel": "ninguno" if anime else A.acabado or base.get("acabado", {}).get("nivel") or "normal"}, "prompt": p}
     ruta.parent.mkdir(parents=True, exist_ok=True)
     if vieja:
         guarda = ruta.parent / "_anteriores"; guarda.mkdir(exist_ok=True)

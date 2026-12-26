@@ -47,7 +47,7 @@ Lo mismo que el 3A, un personaje a la vez. **Todo el que hable, se mueva o reacc
 ## Paso 3C · Lugares y prueba de look
 - **Una foto por lugar** de la biblia: el set completo, vacío de personajes, en el look de la serie, en 9:16, con la luz que dice la biblia y con `look`, `luz`, `paleta`, `texturas` y `optica` de la ficha visual (plantilla de lugar en `references/prompt-hoja.md`). Guárdala en `mi-serie/lugares/LUGAR.png`.
 - **Piensa el lugar en 3 capas**: algo que pueda quedar cerca del lente (una planta, un marco, una lámpara), el espacio donde actúan y algo vivo al fondo (una ventana con movimiento, vapor, gente lejos). Un personaje sobre un fondo vacío se ve barato.
-- **Prueba de look** (en todas las series): **una sola imagen** del protagonista dentro del lugar principal, con su hoja y la foto del lugar como referencias, y en el prompt el `look` de la biblia más `look`, `optica`, `composicion`, `luz`, `paleta` y `texturas` de la ficha. Di el costo antes. Guárdala en `mi-serie/estilo/ancla.png`. Luego ponle el acabado, que no gasta créditos:
+- **Prueba de look** (en todas las series): **una sola imagen** del protagonista dentro del lugar principal, con su hoja y la foto del lugar como referencias, y en el prompt el `look` de la biblia más `look`, `optica`, `composicion`, `luz`, `paleta` y `texturas` de la ficha. Di el costo antes. Guárdala en `mi-serie/estilo/ancla.png`. Luego ponle el acabado, que no gasta créditos (si la ficha dice `"tipo": "anime"`, sáltalo: el dibujo va limpio, y revisa que no parezca 3D):
   ```bash
   python3 ../montaje-de-mi-serie/scripts/acabado.py mi-serie/estilo/ancla.png --serie mi-serie --comparar
   ```

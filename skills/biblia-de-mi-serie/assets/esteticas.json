@@ -1,5 +1,19 @@
 {
   "esteticas": {
+    "combate": {
+      "nombre": "Anime de combate",
+      "se_siente": "Un problema de todos los días peleado como un duelo a muerte: músculos enormes, venas, miradas y silencios antes del golpe.",
+      "sirve_para": "comedia épica, negocios, objeciones de clientes, rivalidades",
+      "tipo": "anime",
+      "camara": "impacto", "ritmo": "rapido", "acabado": "anime",
+      "look": "hand-drawn 2D anime of a brutal martial-arts series, massively exaggerated anatomy with every muscle, tendon and vein drawn, thick black ink contours of varying width, dense fine ink hatching on faces and hands, two flat cel tones with hard-edged black shadow shapes, grotesquely intense expressions",
+      "optica": "extreme wide foreshortening on fists, hands and faces, everything drawn in sharp focus",
+      "composicion": "low heroic angles that make bodies tower over the set, huge faces filling the frame, two rivals facing each other on opposite sides",
+      "luz": "one hard side light that sculpts every muscle with solid black shadows, heat steam rising from the bodies",
+      "paleta": "blood red, ochre, deep teal, warm skin tones, solid black",
+      "texturas": "ink hatching, sweat drops, cracked floor tiles, taut cloth",
+      "lentes": {"general": 24, "medio": 35, "primer plano": 85, "inserto": 100, "plano-contraplano": 35, "cenital": 24}
+    },
     "sueno": {
       "nombre": "Sueño inquietante",
       "se_siente": "Calma rara, como si algo estuviera por pasar. Una sola luz y el resto casi negro. Va con el cine de David Lynch.",
@@ -67,6 +81,9 @@
     }
   },
   "camaras": {
+    "impacto": {"nombre": "Impacto de anime", "se_siente": "Se lanza hacia la cara o la mano y se queda clavada: da golpe.",
+                "movimientos": ["push-in", "dolly lateral", "push-in"], "intensidad": 0.9,
+                "prompt": "fast decisive push-ins that land on a face or a hand and then hold; speed lines only on the strongest line; never shaky"},
     "lenta": {"nombre": "Lenta que se acerca", "se_siente": "La cámara avanza casi sin que se note: da tensión.",
               "movimientos": ["push-in", "push-in", "pull-out"], "intensidad": 0.5,
               "prompt": "slow, deliberate, almost imperceptible camera moves on a heavy dolly; never shaky"},

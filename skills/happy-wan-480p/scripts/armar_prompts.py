@@ -53,6 +53,25 @@ def leer_refs(ruta):
     return refs
 
 
+def ubicar(e, faltan):
+    """[(línea, plano donde empieza, [planos donde sigue sonando])]. Manda el tiempo; «plano» solo si la línea no tiene ini."""
+    planos = sorted(e["planos"], key=lambda p: p["ini"])
+    res = []
+    for l in e["lineas"]:
+        if "ini" in l:
+            ini = l["ini"]
+            p0 = next((p for p in planos if p["ini"] <= ini < p["fin"]), None)
+        else:
+            p0 = next((p for p in planos if p["n"] == l.get("plano")), None)
+            ini = p0["ini"] if p0 else 0
+        if p0 is None:
+            faltan.append(f"{e['id']}: la línea de {l['quien']} «{l['texto'][:40]}» no cae en ningún plano; revisa ini y plano en escenas.json")
+            continue
+        fin = l.get("fin", p0["fin"])
+        res.append((l, p0, [p for p in planos if p["ini"] > ini and p["ini"] < fin - 0.2]))
+    return res
+
+
 def en(d, k):
     """Usa la versión en inglés del campo si existe (set_en, luz_en, accion_en, tono_en)."""
     return d.get(k + "_en") or d.get(k, "")
@@ -60,6 +79,7 @@ def en(d, k):
 
 def armar(d, e, refs, medias, faltan, ficha=None):
     v = (ficha or {}).get("prompt")
+    anime = (ficha or {}).get("tipo") == "anime"
     pers = e["personajes"]
     estados = e.get("estados", {})
     imgs, mapa = [], []
@@ -96,7 +116,9 @@ def armar(d, e, refs, medias, faltan, ficha=None):
     P = d["personajes"]
     bloques = []
     estilo = f"{d['look']}. {v['look']}" if v else d["look"]
-    bloques.append(f"{estilo}. Vertical 9:16 cinematic shot. Every frame keeps this exact look. "
+    toma = ("Vertical 9:16 hand-drawn 2D anime. Flat drawn animation only: no 3D render, no CGI, no photorealism, no film grain, no lens blur"
+            if anime else "Vertical 9:16 cinematic shot")
+    bloques.append(f"{estilo}. {toma}. Every frame keeps this exact look. "
                    "NO subtitles, NO burned-in text, NO logos, NO music.")
     bloques.append("CHARACTERS: " + " ".join(
         f"{n}: {P[n].get('descripcion', '')} {P[n]['altura_m']} m tall, real-world scale, same size relative to the set in every shot."
@@ -105,7 +127,7 @@ def armar(d, e, refs, medias, faltan, ficha=None):
                    "in every frame: same face, same body, same outfit, same side for bags and jewelry. Do not redesign or beautify them.")
     bloques.append(f"SET & SPATIAL CONTINUITY (strictly consistent for the whole clip): {en(e, 'set')} LIGHT: {en(e, 'luz')}")
     if v:
-        bloques.append(f"CINEMATOGRAPHY (same in every shot): OPTICS: {v['optica']}. LIGHTING STYLE: {v['luz']}. "
+        bloques.append(f"{'DRAWING STYLE' if anime else 'CINEMATOGRAPHY'} (same in every shot): {'PERSPECTIVE' if anime else 'OPTICS'}: {v['optica']}. LIGHTING STYLE: {v['luz']}. "
                        f"COMPOSITION: {v['composicion']}; always three layers of depth: something near the lens, the character, "
                        f"something alive in the background. COLOR PALETTE: {v['paleta']}. TEXTURES: {v['texturas']}.")
         bloques.append(f"CAMERA FEEL: {v['camara']}. EDITING RHYTHM: {v['ritmo']}. Exactly {len(e['planos'])} shots joined by hard cuts at the "
@@ -117,8 +139,10 @@ def armar(d, e, refs, medias, faltan, ficha=None):
     if e.get("asientos_fijos"):
         bloques.append("SEATING LOCK for the whole clip: " + ", ".join(
             f"{n} always at the same seat and side" for n in pers) + ". Nobody changes seats or swaps sides between shots.")
-    bloques.append("ACTING RULE: characters talk WHILE they act (hands busy, moving through the set); they never stop to stand still and talk. "
-                   "Natural expressive acting: eyebrows, small head moves, hand gestures; the listener reacts.")
+    bloques.append("ACTING RULE: characters talk WHILE they act (hands busy, moving through the set); they never stop to stand still and talk. " +
+                   ("Theatrical anime acting: poses snap into place and hold while cloth, hair and steam keep moving; everyday actions are played with "
+                    "deadly seriousness; the listener reacts. Tension only: nobody hits anybody, no blood." if anime else
+                    "Natural expressive acting: eyebrows, small head moves, hand gestures; the listener reacts."))
     if voces:
         bloques.append("VOICES: " + ", ".join(f"AUDIO {i+1} = {n}" for i, (n, _) in enumerate(voces)) +
                        ". Each character speaks only with their own audio reference voice.")
@@ -130,12 +154,19 @@ def armar(d, e, refs, medias, faltan, ficha=None):
         n, m = e["parte"].split(" de ")
         bloques.append(f"PART {n} OF {m}: this clip continues the same scene: same set, same positions, props in the state they were left.")
 
-    planos = {p["n"]: p for p in e["planos"]}
+    donde = ubicar(e, faltan)
+    if any(sigue for _, _, sigue in donde):
+        bloques.append("DIALOGUE OVER CUTS: some lines continue across hard cuts. The picture cuts, the voice does NOT: same speaker, "
+                       "same sentence, no pause, no restart and no repeated words at the cut. A line is spoken once, only by its speaker.")
     lineas = []
     for p in sorted(e["planos"], key=lambda p: p["ini"]):
         lineas.append(f"[{ts(p['ini'])}-{ts(p['fin'])}] Shot {p['n']}: {ENC.get(p['encuadre'], p['encuadre'])}, {p['lente_mm']} mm lens, {MOV.get(p['movimiento'], p['movimiento'])}. {en(p, 'accion')}")
-        for l in e["lineas"]:
-            if l.get("plano") == p["n"]:
+        for l, _, sigue in donde:
+            if any(q is p for q in sigue):
+                ve = "on screen, lips in sync" if l["quien"] in p.get("en_cuadro", pers) else "OFF SCREEN, voice only; nobody visible moves their lips to it"
+                lineas.append(f"    [{ts(p['ini'])}-{ts(min(l['fin'], p['fin']))}] {l['quien']} keeps speaking the same line without a break ({ve}).")
+        for l, p0, _ in donde:
+            if p0 is p:
                 v = P[l["quien"]]["voz"]
                 tono = en(l, "tono")
                 lineas.append(f"    [{ts(l.get('ini', p['ini']))}-{ts(l.get('fin', p['fin']) + 0.5)}] {l['quien']} ({tono + ', ' if tono else ''}{v}): \"{l['texto']}\"")

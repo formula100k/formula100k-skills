@@ -69,8 +69,9 @@ Luego muestra las estéticas de cine (`python3 scripts/ficha.py opciones`) en pa
 | `pasion` | Color apasionado | Rojos, mostazas y azules, luz cálida en la cara |
 | `espia` | Oficina espía | Documental torpe y chistoso, cámara escondida |
 | `cuento` | Animada cálida | Luz de tarde, colores limpios, poco grano |
+| `combate` | Anime de combate | Dibujo 2D a tinta, músculos exagerados, miradas y silencios de duelo. No es cine |
 
-Todas sirven para series animadas y reales. Con su elección, crea la ficha y pásale lo que salió del moodboard, en inglés y **sin nombres de películas, directores ni artistas** (se describe cómo se ve):
+Todas sirven para series animadas y reales, menos `combate`, que es solo animada: su `look:` empieza con `hand-drawn 2D anime`, sus personajes se inventan (nunca los de un anime que ya existe) y va sin grano ni halo. Con su elección, crea la ficha y pásale lo que salió del moodboard, en inglés y **sin nombres de películas, directores ni artistas** (se describe cómo se ve):
 ```bash
 python3 scripts/ficha.py crear mi-serie --estetica sueno --paleta "deep blue, rust, cream" --texturas "wet tiles, chrome, wool" --luz "one bare bulb over the table"
 ```
@@ -78,7 +79,7 @@ Si el moodboard contradice la estética (muchas imágenes claras y eligió sueñ
 
 ## Paso 2C · Elegir la cámara y el ritmo
 La ficha ya trae la cámara y el ritmo que mejor van con su estética. Muéstrale la recomendación y las otras opciones, y que acepte o cambie:
-- **Cámara:** `lenta` (se acerca casi sin que se note: tensión) · `mano` (respira como documental: realidad) · `fluida` (acompaña a los personajes: elegancia).
+- **Cámara:** `impacto` (se lanza y se queda clavada: anime) · `lenta` (se acerca casi sin que se note: tensión) · `mano` (respira como documental: realidad) · `fluida` (acompaña a los personajes: elegancia).
 - **Ritmo:** `pausado` (3 planos cada 10 segundos) · `conversado` (4) · `rapido` (5). **Nunca menos de 3 planos cada 10 segundos.**
 ```bash
 python3 scripts/ficha.py crear mi-serie --camara lenta --ritmo pausado

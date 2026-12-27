@@ -20,7 +20,8 @@ Convierte un personaje en un cuadro que se lee como anime de un estilo concreto,
    - `combate`: mandíbula más ancha que la frente, un ojo más grande que el otro, brillo de piedra mojada y un halo rosado que invade el borde de la cara.
    - `pose`: más de media cara en una sola sombra dura, con cuñas de negro puro bajo los ojos, la nariz y la mandíbula.
    - `silueta`: cara estirada como goma, líquido que vuela y dibujo crudo, no bonito.
-   - `pincel` y `linea-viva`: la imperfección del trazo es lo que lo hace natural. Línea que se corta, se repasa y no calza con el color.
+   - `linea-viva`: tiembla la LÍNEA, no el color. El trazo se corta, se repasa y cambia de grosor, pero cada color llena exacto hasta su línea, sin huecos ni derrames.
+   - `pincel`: aquí sí, la acuarela no llena la forma y la línea de carboncillo se corta.
 
 ## Qué vigilar en cada receta
 | Estilo | Lo que suele salir mal | Qué corregir |

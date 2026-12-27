@@ -8,7 +8,7 @@ argument-hint: "[estilo] [personaje, escena o video a revisar]"
 
 Convierte un personaje en un cuadro que se lee como anime de un estilo concreto, y mide si lo logró antes de gastar en video.
 
-> **Qué está probado (27-dic-2026).** Las 8 recetas de `CUADRO`, generadas con Nano Banana 3 en 1k. La hoja desde el cuadro, en `pose` y `combate`. Siete de las 8 pasan la compuerta; `combate` se lee del estilo pero suele salir con más línea de la cuenta. **Sin probar todavía:** los bloques `LOOK` dentro de un prompt de video. La primera toma de video siempre es una prueba.
+> **Qué está probado (27-dic-2026, segunda ronda).** Recetas generadas con Nano Banana 3 en 1k y puestas al lado de cuadros reales. Pasan la compuerta: `combate`, `pose`, `deporte`, `tierno`, `linea-viva`, `cel90` y las variantes `CUADRO_SOMBRA` (silueta) y `CUADRO_SUAVE` (pincel). El `CUADRO` principal de `silueta` y el de `pincel` están aprobados a ojo, pero NO pasan la compuerta: ver «Qué vigilar». **Sin probar:** `CUADRO_EXAGERADO_SIN_PROBAR` de `linea-viva` y los bloques `LOOK` dentro de un prompt de video. La primera toma de video siempre es una prueba.
 
 ## Lo que aprendimos generando
 1. **El orden decide el estilo.** Foto de la persona + hoja en fondo blanco dio el MISMO webtoon genérico en tres estilos distintos, aunque el texto de cada uno era otro. Primero va **un cuadro del estilo, sin foto**; la hoja sale de ese cuadro.
@@ -16,11 +16,23 @@ Convierte un personaje en un cuadro que se lee como anime de un estilo concreto,
 3. **Cerca y con pocos objetos.** Un plano medio lleno de cosas sale a ilustración de cuento. Primer plano y fondo de 1 a 3 formas grandes sale a anime.
 4. **Las arrugas dibujadas con línea lo vuelven cómic.** El volumen se pide con formas de sombra.
 5. **El video copia lo que le das.** Una hoja que parece cómic da un video que parece cómic; ningún acabado cambia el dibujo.
+6. **Pasar el medidor no basta: hay que exagerar.** La primera ronda pasaba y se veía tibia. Lo que la acercó al estilo real fue pedir la deformación y la sombra como protagonistas:
+   - `combate`: mandíbula más ancha que la frente, un ojo más grande que el otro, brillo de piedra mojada y un halo rosado que invade el borde de la cara.
+   - `pose`: más de media cara en una sola sombra dura, con cuñas de negro puro bajo los ojos, la nariz y la mandíbula.
+   - `silueta`: cara estirada como goma, líquido que vuela y dibujo crudo, no bonito.
+   - `pincel` y `linea-viva`: la imperfección del trazo es lo que lo hace natural. Línea que se corta, se repasa y no calza con el color.
+
+## Qué vigilar en cada receta
+| Estilo | Lo que suele salir mal | Qué corregir |
+|---|---|---|
+| `pose` | la piel entera queda oscura | pide más «islas» de piel clara |
+| `silueta` | dientes uno por uno y boca roja | la boca va en gris azulado y los dientes son una sola tira |
+| `pincel` | se va a boceto con textura de papel | pide cara de pocos trazos y piel lisa, o usa `CUADRO_SUAVE` |
 
 ## Flujo
 Antes de cada imagen o video, di cuántos créditos cuesta y espera el OK. Una imagen por vez.
 1. **Elegir UN estilo** con la tabla y las imágenes de `ejemplos/`. No se mezclan dos en un corto.
-2. **Cuadro de estilo.** Toma `CUADRO` de `plantillas/estilos.json` y reemplaza lo que va entre llaves, en inglés. **Sin foto adjunta**: si el personaje es una persona real, describe sus rasgos con palabras (cejas, nariz, labios, lunares, pelo). El resto del texto no se toca.
+2. **Cuadro de estilo.** Toma `CUADRO` (o su variante) de `plantillas/estilos.json` y reemplaza lo que va entre llaves, en inglés. **Sin foto adjunta**: si el personaje es una persona real, describe sus rasgos con palabras (cejas, nariz, labios, lunares, pelo). El resto del texto no se toca.
 3. **Compuerta:** `python scripts/medir_look.py cuadro.png --estilo X`. Ponlo al lado de `ejemplos/X.jpg`. Si no pasa, lee qué falló, corrige ESO en el prompt y repite. No muevas los límites para que pase.
 4. **Hoja de personaje.** Con el cuadro aprobado como única referencia, usa `_hoja` y copia dentro 4 o 5 rasgos del cuadro. Revisa: misma cara y ropa en las 4 vistas, y que no se haya vuelto webtoon.
 5. **Referencias del video:** el cuadro de estilo primero (manda la cara y el dibujo) y la hoja después (manda el cuerpo y la ropa).
@@ -37,7 +49,7 @@ Los scripts necesitan `ffmpeg` y corren así: `uv run --with opencv-python-headl
 |---|---|---|---|---|---|---|
 | **combate** | fino, café, solo en el contorno | masas cafés: un borde duro y otro aerografiado + brillo claro | natural, luz de lado | pintado, desenfocado, sin línea | mirada larga, golpe con barrido | duelos, objeciones |
 | **pose** | negro, grueso en párpado y mandíbula | triángulos de negro puro + 1 tono plano | paleta irreal que cambia entera en la frase clave | con línea negra | pose que se congela | revelaciones, moda |
-| **silueta** | ninguno | todo es una sola forma negra | 3 colores: negro, rojo, rosa | vacío | cuerpo que se estira | miedo, transformación |
+| **silueta** | finísimo y torpe; ninguno en `CUADRO_SOMBRA` | ninguna, o todo una sola forma negra | 3 o 4 colores planos | vacío | cara y cuerpo que se estiran | miedo, transformación |
 | **deporte** | café, puntas afinadas | 1 tono cálido, poca | luz de día, un color contra su opuesto | pintado, limpio | la línea se engrosa en el clímax | metas, equipo |
 | **tierno** | finísimo, café | 1 tono rosado | pastel luminoso, turquesa | cielo y una mancha verde | cara que se simplifica en el chiste | casa, mascotas |
 | **linea-viva** | tiembla, pocas líneas | ninguna en la piel | mate, ocres, mucho blanco | 3 o 4 formas grandes | pantalla partida | historia personal |

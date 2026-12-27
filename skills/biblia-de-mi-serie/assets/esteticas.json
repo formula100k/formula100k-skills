@@ -2,16 +2,16 @@
   "esteticas": {
     "combate": {
       "nombre": "Anime de combate",
-      "se_siente": "Un problema de todos los días peleado como un duelo a muerte: músculos enormes, venas, miradas y silencios antes del golpe.",
+      "se_siente": "Un problema de todos los días vivido como un duelo a muerte: caras esculpidas por la sombra, miradas enormes y silencios antes del golpe.",
       "sirve_para": "comedia épica, negocios, objeciones de clientes, rivalidades",
       "tipo": "anime",
       "camara": "impacto", "ritmo": "rapido", "acabado": "anime",
-      "look": "hand-drawn 2D anime of a brutal martial-arts series, massively exaggerated anatomy with every muscle, tendon and vein drawn, thick black ink contours of varying width, dense fine ink hatching on faces and hands, two flat cel tones with hard-edged black shadow shapes, grotesquely intense expressions",
-      "optica": "extreme wide foreshortening on fists, hands and faces, everything drawn in sharp focus",
+      "look": "hand-drawn 2D anime, clean modern TV anime of heavyweight fighters, very few thin smooth dark-brown lines, faces and muscles sculpted like stone by large flowing brown shadow shapes that are hard-edged on one side and airbrushed on the other, pale glossy highlight shapes, large calm areas of flat skin colour, wide-open eyes with tiny irises, thick solid black eyebrows, no hatching and no wrinkle lines",
+      "optica": "extreme wide foreshortening on fists, hands and faces, characters drawn sharp against a smooth painted background without outlines",
       "composicion": "low heroic angles that make bodies tower over the set, huge faces filling the frame, two rivals facing each other on opposite sides",
-      "luz": "one hard side light that sculpts every muscle with solid black shadows, heat steam rising from the bodies",
-      "paleta": "blood red, ochre, deep teal, warm skin tones, solid black",
-      "texturas": "ink hatching, sweat drops, cracked floor tiles, taut cloth",
+      "luz": "one strong side light, half of every face falls into flowing brown shadow, pale bloom leaking over the lit side",
+      "paleta": "warm skin tones, deep brown, ochre, pale pink light, muted teal",
+      "texturas": "clean flat colour, two or three clear sweat drops, taut cloth, smooth painted walls",
       "lentes": {"general": 24, "medio": 35, "primer plano": 85, "inserto": 100, "plano-contraplano": 35, "cenital": 24}
     },
     "sueno": {

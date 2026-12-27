@@ -69,7 +69,7 @@ Luego muestra las estéticas de cine (`python3 scripts/ficha.py opciones`) en pa
 | `pasion` | Color apasionado | Rojos, mostazas y azules, luz cálida en la cara |
 | `espia` | Oficina espía | Documental torpe y chistoso, cámara escondida |
 | `cuento` | Animada cálida | Luz de tarde, colores limpios, poco grano |
-| `combate` | Anime de combate | Dibujo 2D a tinta, músculos exagerados, miradas y silencios de duelo. No es cine |
+| `combate` | Anime de combate | Dibujo 2D limpio, caras esculpidas por la sombra, miradas y silencios de duelo. No es cine |
 
 Todas sirven para series animadas y reales, menos `combate`, que es solo animada: su `look:` empieza con `hand-drawn 2D anime`, sus personajes se inventan (nunca los de un anime que ya existe) y va sin grano ni halo. Con su elección, crea la ficha y pásale lo que salió del moodboard, en inglés y **sin nombres de películas, directores ni artistas** (se describe cómo se ve):
 ```bash

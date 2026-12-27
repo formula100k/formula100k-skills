@@ -38,6 +38,18 @@ Nano Banana 3, 1k, sin foto adjunta. Una imagen por estilo (la última versión 
 - En una imagen quieta la compuerta solo revisa plano, textura y tinta; negro, luz y cuadros sostenidos se revisan en video.
 - Es una sola imagen por receta: puede variar con otro personaje u otro modelo.
 
+## Segunda ronda · 27-dic-2026
+Recetas reescritas mirando los cuadros reales. Una imagen por receta.
+
+| Receta | plano | textura | tinta | Compuerta |
+|---|---|---|---|---|
+| combate `CUADRO` | 49,3 | 28,5 | 2,9 | pasa (la anterior daba 5,3 de tinta y no pasaba) |
+| pose `CUADRO` | 76,1 | 6,6 | 1,6 | pasa |
+| silueta `CUADRO` | 76,6 | 3,7 | 4,8 | **no pasa: tinta** (límite 3) |
+| pincel `CUADRO` | 7,9 | 55,8 | 12,2 | **no pasa: plano, textura y tinta** |
+
+`CUADRO_SOMBRA` (silueta) y `CUADRO_SUAVE` (pincel) son las recetas de la primera ronda: sus medidas están en la tabla de arriba. La fila `combate` de esa tabla es de la receta anterior, ya reemplazada, y la de `pose` también.
+
 ## Lo que dicen las fuentes
 - JoJo: un esquema de color base y «special scene coloring» en los picos de emoción; cara oscurecida con solo los ojos iluminados; humo hecho a mano. https://jojo-portal.com/special/production-note/en/02/
 - JoJo: cambios de paleta fuertes en la parte 4, menos en la 5. https://blog.sakugabooru.com/2021/08/29/road-to-stone-ocean-jojos-bizarre-adventure-directorial-retrospective/

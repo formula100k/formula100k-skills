@@ -172,6 +172,7 @@ de cine. Dices «edita mi video con la plantilla …» y funciona sin instalar n
 - `block-in-blender` — Tu primera serie (4/6): Claude mueve Blender por ti y saca el previs con todos los cortes (no necesitas saber usar Blender, solo tenerlo instalado)
 - `happy-wan-480p` — Tu primera serie (5/6): arma los prompts y el lote de Happy Wan en 480p con hojas, previs y voces como referencias, y revisa el ritmo de cada toma
 - `montaje-de-mi-serie` — Tu primera serie (6/6): monta el episodio con acabado de cine (grano, halo y bordes suaves), letras que esquivan caras, tu palabra en grande y sonido sin pitidos
+- `estetica-anime-f100k` — Estética anime: 8 estilos de anime (combate, pose, silueta, deporte, tierno, línea viva, años 90 y pincel) con su receta, un ejemplo de cada uno y un medidor que te dice si tu imagen o video se ve como ese estilo
 - `editor-video-formula100k` — Edita automáticamente reels desde manifest
 - `graficos-de-video-formula100k` — Genera gráficos scrapbook para reels
 - `recursos-de-video-formula100k` — Caza B-roll real + IA para reels

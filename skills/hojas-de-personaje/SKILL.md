@@ -26,6 +26,7 @@ Carpeta: `mi-serie/personajes/NOMBRE/`.
 - **Si es real** (su propia cara o alguien con permiso): pídele 1 selfie de frente con luz pareja y 1 foto de cuerpo entero con la ropa del personaje, de frente y con luz de día. Usa la **plantilla A** de `references/prompt-hoja.md`.
 - **Si es animado o inventado**: usa la **plantilla B** con la ficha de la biblia y el look. Si tiene fotos que le gustan (de ropa, de un estilo), pídeselas como referencia; nunca copies la cara de una persona real ni de un personaje que ya existe.
 - Llena la plantilla con los datos de la biblia: **altura en metros y cuántas cabezas mide** (una persona adulta ≈ 7,5 cabezas), complexión, y la ropa **prenda por prenda con su lado** («bolso siempre en el hombro izquierdo»).
+- **Si la serie es anime** (`"tipo": "anime"` en la ficha): antes de la hoja haz **un cuadro de estilo**, una sola imagen del personaje en primer plano, con el `look`, la `luz` y la `paleta` de la ficha y un fondo de pocas formas, **sin fotos adjuntas** (los rasgos se describen con palabras). Con su OK, ese cuadro es la única referencia de la hoja, y en el prompt pides «the exact same character and the same rendering as the reference frame». Si la hoja sale directo de una foto con fondo blanco, se vuelve un webtoon genérico. Son dos imágenes: di el costo de las dos.
 - Guarda la imagen como `hoja.png` y el prompt usado como `hoja_prompt.txt`.
 
 **Revisión en voz alta** antes de mostrarla (si un punto falla, dilo, di el costo y regenera con el arreglo):

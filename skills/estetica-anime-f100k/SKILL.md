@@ -1,0 +1,54 @@
+---
+name: estetica-anime-f100k
+description: Estética de anime REAL para cortos y series con IA, medida sobre cuadros de anime y no con «anime style» en el prompt. Trae 8 estilos con su receta probada - combate (tipo Baki), pose (tipo JoJo), silueta (tipo Devilman), deporte (tipo Haikyuu), tierno (vida diaria), linea-viva (dibujado a mano), cel90 (anime de los 90) y pincel (carboncillo y acuarela) - más una compuerta que mide si la imagen o el video se ven como ese estilo y un acabado sin créditos que limpia la textura y anima «en doses». Usar SIEMPRE que se genere un personaje, lugar, toma o serie en anime, y cuando digan «estilo Baki», «tipo JoJo», «como Devilman», «estilo Haikyuu», «dibujado a mano», «que parezca anime de verdad», «se ve a cómic», «se ve a webtoon», «se ve a IA», «mejora el trazo del anime». Solo decide el LOOK - NO decide guion, cámara ni montaje.
+argument-hint: "[estilo] [personaje, escena o video a revisar]"
+---
+
+# Estética anime · FÓRMULA 100K
+
+Convierte un personaje en un cuadro que se lee como anime de un estilo concreto, y mide si lo logró antes de gastar en video.
+
+> **Qué está probado (27-dic-2026).** Las 8 recetas de `CUADRO`, generadas con Nano Banana 3 en 1k. La hoja desde el cuadro, en `pose` y `combate`. Siete de las 8 pasan la compuerta; `combate` se lee del estilo pero suele salir con más línea de la cuenta. **Sin probar todavía:** los bloques `LOOK` dentro de un prompt de video. La primera toma de video siempre es una prueba.
+
+## Lo que aprendimos generando
+1. **El orden decide el estilo.** Foto de la persona + hoja en fondo blanco dio el MISMO webtoon genérico en tres estilos distintos, aunque el texto de cada uno era otro. Primero va **un cuadro del estilo, sin foto**; la hoja sale de ese cuadro.
+2. **El estilo vive en la luz.** Con luz pareja y de frente no hay sombras, y sin sombras no hay estilo. En `combate` la hoja pierde fuerza por eso: el cuadro manda.
+3. **Cerca y con pocos objetos.** Un plano medio lleno de cosas sale a ilustración de cuento. Primer plano y fondo de 1 a 3 formas grandes sale a anime.
+4. **Las arrugas dibujadas con línea lo vuelven cómic.** El volumen se pide con formas de sombra.
+5. **El video copia lo que le das.** Una hoja que parece cómic da un video que parece cómic; ningún acabado cambia el dibujo.
+
+## Flujo
+Antes de cada imagen o video, di cuántos créditos cuesta y espera el OK. Una imagen por vez.
+1. **Elegir UN estilo** con la tabla y las imágenes de `ejemplos/`. No se mezclan dos en un corto.
+2. **Cuadro de estilo.** Toma `CUADRO` de `plantillas/estilos.json` y reemplaza lo que va entre llaves, en inglés. **Sin foto adjunta**: si el personaje es una persona real, describe sus rasgos con palabras (cejas, nariz, labios, lunares, pelo). El resto del texto no se toca.
+3. **Compuerta:** `python scripts/medir_look.py cuadro.png --estilo X`. Ponlo al lado de `ejemplos/X.jpg`. Si no pasa, lee qué falló, corrige ESO en el prompt y repite. No muevas los límites para que pase.
+4. **Hoja de personaje.** Con el cuadro aprobado como única referencia, usa `_hoja` y copia dentro 4 o 5 rasgos del cuadro. Revisa: misma cara y ropa en las 4 vistas, y que no se haya vuelto webtoon.
+5. **Referencias del video:** el cuadro de estilo primero (manda la cara y el dibujo) y la hoja después (manda el cuerpo y la ropa).
+6. **Prompt del video:** `LOOK` + `NO` + `_comun_no`, sin cambiar palabras entre clips, más este bloque de ritmo:
+   `Limited TV animation: each drawing is held for 2 or 3 frames, poses snap from one key drawing to the next, the body stays still while only mouth, hair or cloth moves. Long still holds before each strong line.`
+7. **Una toma de prueba en borrador** y OK antes de lanzar el resto.
+8. **Acabado, sin créditos,** toma por toma y antes de montar: `python scripts/acabado_anime.py toma.mp4 toma-anime.mp4 --estilo X`. Los planos con cámara móvil quedan a 24 para que no salten. Revisa la boca de quien habla.
+9. **Compuerta del video:** `medir_look.py toma-anime.mp4 --estilo X` y comparación lado a lado.
+
+Los scripts necesitan `ffmpeg` y corren así: `uv run --with opencv-python-headless --with numpy python scripts/...`
+
+## Los 8 estilos
+| Estilo | Trazo | Sombra | Color y luz | Fondo | Movimiento | Para |
+|---|---|---|---|---|---|---|
+| **combate** | fino, café, solo en el contorno | masas cafés: un borde duro y otro aerografiado + brillo claro | natural, luz de lado | pintado, desenfocado, sin línea | mirada larga, golpe con barrido | duelos, objeciones |
+| **pose** | negro, grueso en párpado y mandíbula | triángulos de negro puro + 1 tono plano | paleta irreal que cambia entera en la frase clave | con línea negra | pose que se congela | revelaciones, moda |
+| **silueta** | ninguno | todo es una sola forma negra | 3 colores: negro, rojo, rosa | vacío | cuerpo que se estira | miedo, transformación |
+| **deporte** | café, puntas afinadas | 1 tono cálido, poca | luz de día, un color contra su opuesto | pintado, limpio | la línea se engrosa en el clímax | metas, equipo |
+| **tierno** | finísimo, café | 1 tono rosado | pastel luminoso, turquesa | cielo y una mancha verde | cara que se simplifica en el chiste | casa, mascotas |
+| **linea-viva** | tiembla, pocas líneas | ninguna en la piel | mate, ocres, mucho blanco | 3 o 4 formas grandes | pantalla partida | historia personal |
+| **cel90** | negro fino calcado | tapa media cara, borde duro | apagado + 1 acento | oscuro, casi vacío | cámara quieta, paneos | noche, nostalgia |
+| **pincel** | carboncillo que se corta | ninguna | acuarela que no llena | se pierde en blanco | línea que se vuelve garabato | memoria, cuentos |
+
+## Reglas
+- **Nunca** escribas en el prompt el nombre de una serie, un estudio o un autor, ni subas sus cuadros como referencia. Se describe la técnica y los personajes son inventados o eres tú.
+- **El rayado no es sinónimo de anime.** Solo `pose` lo usa, en tres lugares: nariz, pómulo y cuello.
+- «Dibujado a mano» se dice con la línea (tiembla, se corta, cambia de grosor), no con textura de papel.
+- La compuerta es **necesaria, no suficiente**: mide manchas y líneas, no si el dibujo gusta. Decide la comparación lado a lado.
+- El fondo blanco de una hoja infla «zonas lisas». Para juzgar el estilo se mide el cuadro, no la hoja.
+
+Medidas, fuentes y resultados: `references/mediciones.md`.

@@ -1,8 +1,8 @@
 # CATÁLOGO DE FORMATOS DE CARRUSEL · FÓRMULA 100K
 
-> El catálogo que lee la skill `carrusel-formatos-f100k`. **94 fichas**: F01–F20 (referencias miradas slide por slide)
-> y G01–G74 (los carruseles del Grimorio, dos mecánicas de la guía maestra de 25 estilos y las fichas sumadas después;
-> G41–G74, el 3-nov-2026, desde outliers de Instagram). Cada ficha tiene una categoría (listas, tutoriales,
+> El catálogo que lee la skill `carrusel-formatos-f100k`. **106 fichas**: F01–F20 (referencias miradas slide por slide)
+> y G01–G86 (los carruseles del Grimorio, dos mecánicas de la guía maestra de 25 estilos y las fichas sumadas después;
+> G41–G74, el 3-nov-2026, y G75–G86, el 28-dic-2026, desde outliers de Instagram). Cada ficha tiene una categoría (listas, tutoriales,
 > opinión, historias, casos, comparaciones, noticias, interactivos, estéticos).
 > Las métricas de las referencias son las que se leyeron al revisarlas; son de esas cuentas, no un resultado prometido.
 > Los prompts de imagen NO están probados con generación real todavía: son v1 razonados desde las referencias.
@@ -119,6 +119,18 @@ chuleta o una frase. Lo que retiene es la mecánica; el soporte solo frena el sc
 | M81 | La frase que se completa abajo (arriba lo que crees o pides, terminado en coma; abajo el giro que la completa; variante: el giro siempre igual) | Guardado + comentario |
 | M82 | Lo mejor y lo peor de cada categoría (una categoría por slide: la mejor opción en foto grande + la peor en un círculo + una frase que nombra a las dos) | Guardado + comentario |
 | M83 | Se arma capa por capa (mismo encuadre cenital en todas las slides; cada una suma un elemento rotulado hasta la pieza terminada) | Guardado + compartido |
+| M84 | Tema al centro, objetos alrededor (una categoría por slide: su nombre al centro y 7 u 8 objetos reales con una acción de 2 a 5 palabras) | Guardado + comentario |
+| M85 | Diálogo en una sola escena (dos personas, el escenario no cambia; cada slide es una frase de ella y una respuesta tuya que abre la siguiente) | Compartido + conexión |
+| M86 | Una metáfora dibujada que avanza (el problema es un objeto; el mismo personaje choca, lo desarma y termina cruzándolo) | Guardado + compartido |
+| M87 | Un día por horas (cada lámina es una hora: arriba tu vida, abajo el trabajo que quedó hecho) | Compartido + venta |
+| M88 | El alegato por comparaciones (un límite, situaciones cotidianas donde la misma regla no se discute y el remate «conmigo es igual») | Compartido + comentario |
+| M89 | «Si se ve así, el problema es…» (una señal visible por lámina, su causa y una acción; cierra con cómo se ve bien) | Guardado + comentario |
+| M90 | El mismo objeto en N estilos (el objeto no cambia; cambia solo el estilo y ninguno gana) | Comentario + guardado |
+| M91 | De menor a mayor (una opción por lámina, cada una más potente que la anterior; la mejor promesa queda al final) | Guardado + comentario |
+| M92 | Lo que le pedirías a tu rubro (un deseo que aún no existe y, al deslizar, cómo se vería) | Comentario + compartido |
+| M93 | Mira lo que otros hicieron con esto (una pieza real de la comunidad por slide, con nombre, @ y sus palabras) | Comentario + compartido |
+| M94 | El cementerio (lo que desapareció por un cambio: qué era, qué lo reemplazó y la ironía final) | Compartido + comentario |
+| M95 | Todo lo que hizo por mí en 24 horas (un ayudante aparece haciendo cada tarea; titular en pasado y con exclamación) | Comentario + guardado |
 
 ### Soportes (dónde vive)
 
@@ -208,6 +220,18 @@ chuleta o una frase. Lo que retiene es la mecánica; el soporte solo frena el sc
 | S82 | Lámina partida en dos fotos a sangre: la primera mitad de la frase en una etiqueta clara sobre el corte, el giro en una etiqueta del acento justo debajo | A |
 | S83 | Foto real a sangre de la mejor opción + círculo con aro de color con la peor + franja plana abajo con la frase «la mejor es X, la peor Y» en condensada | A |
 | S84 | Base cenital fija al centro + un elemento nuevo por slide con rótulo chico en letra de máquina (lo nuevo resaltado, lo anterior en gris) + número de capa arriba y consejo abajo | A |
+| S85 | Fondo liso + nombre de la categoría grande al centro + rejilla de objetos reales recortados (3 arriba, 1 a cada lado, 3 abajo) con su acción debajo | A |
+| S86 | Misma escena fija en todas las slides + una persona a cada lado + frase de ella arriba a la izquierda y respuesta abajo a la derecha, un color por persona y línea hacia quien habla | A |
+| S87 | Fondo liso + título e idea corta arriba + dibujo a línea con color sobre una línea de piso: mismo personaje y mismo objeto que cambia de estado en cada slide | A |
+| S88 | Foto arriba y fondo liso abajo con la hora sobre el corte + una tarjeta que prueba la tarea + una cinta de un solo trazo que cruza todas las láminas | A |
+| S89 | Cartel tipográfico a color plano que cambia por lámina: título condensado enorme + respuesta en serif itálica + foto real de la comparación abajo | A |
+| S90 | Ficha de diagnóstico repetida: frase fija + foto con la señal rotulada + problema en grande + caja «Qué hacer», con fondo alternado | A |
+| S91 | El mismo objeto recortado, en la misma posición, con el fondo, la letra y el color del estilo de esa lámina | A |
+| S92 | Portada con barras que suben y la foto de cada opción encima; dentro, una opción por lámina con la escalerita del escalón y la misma medida en todas | A |
+| S93 | Parejas de láminas: el pedido en letra enorme y luego la maqueta sobre una foto real, rotulada «idea, no existe» | A |
+| S94 | Tarjeta de publicación: persona y @ arriba, su frase, la foto grande de lo que hizo y dos datos; portada con las piezas inclinadas alrededor del título | A |
+| S95 | Lápida ilustrada por slide con nombre, foto y dos frases + un personaje chico que pasea por todo el cementerio; portada con todas las lápidas | A |
+| S96 | Ayudante ilustrado con el mismo diseño en todas las slides y el objeto de la tarea en la mano + titular grande + frase corta; fondos lisos que se alternan y foto real en la portada | A |
 
 Los estilos 06 (gradiente), 08 (scrapbook), 11 (full bleed) y 22 (data-viz) ya eran soportes de la v1:
 S12, S14, S7 y S16/S15. Los **prompts de cada estilo** viven en la guía maestra
@@ -2224,6 +2248,278 @@ Cierre: la pieza terminada + «comenta [PALABRA] y te mando [REGALO]».
 Tutea.
 ```
 - **Fabrica:** `carrusel-formatos-f100k` (HTML libre S84: fondo liso con textura suave, la base cenital al centro en la misma posición en todas las láminas, cada elemento como foto real rotulada con letra de máquina; lo nuevo en píldora del acento y lo anterior en gris; título serif arriba con el número de capa y el consejo abajo).
+
+---
+
+## LAS FICHAS DE DICIEMBRE (G75–G86, sumadas el 28-dic-2026)
+
+Salieron de carruseles virales de noviembre y diciembre de 2026. Las vistas en una sola cuenta lo dicen en su ficha.
+
+### G75 · Tema al centro, objetos alrededor (una categoría por lámina, con 7 u 8 objetos reales y su acción)
+- **Mecánica:** M84 · **Soporte:** S85 fondo liso con el nombre de la categoría grande al centro y 7 u 8 objetos reales recortados en rejilla alrededor, cada uno con su acción debajo · **Motor:** A
+- **Origen:** sumada el 28-dic-2026 desde las referencias de noviembre y diciembre · **Referencias:** @artem.novitckii · **8.796 likes** · 4.348 comentarios · 7 slides · https://www.instagram.com/p/De4AwvFlFga/ — @ashharrisprod · **2.226 likes** · 2.459 comentarios · 8 slides · https://www.instagram.com/p/DhFfS0OkpKN/ — @growithalex · **2,8 mil likes** · 1,4 mil comentarios · 7 slides
+- **Anatomía:** 1) portada: el tema en una frase corta al centro («Ordena tu casa un rincón a la vez») y 8 objetos grandes alrededor, algunos saliéndose del borde · 2-N) UNA categoría por lámina: su nombre grande al centro («La cocina») y 7 u 8 objetos reales alrededor (tres arriba, uno a cada lado del título, tres abajo), cada uno con una acción de 2 a 5 palabras debajo («Tablas de pie, no apiladas») · cierre: «Comenta [PALABRA]» enorme y los mismos objetos ya reunidos en un solo lugar (una caja, una mesa, una bolsa).
+- **Por qué funciona:** se entiende de un vistazo: el ojo cae en el nombre del centro y después recorre los objetos como si fuera una vitrina. Cada objeto recuerda su consejo sin leer mucho, y como cada lámina trae 7 u 8, la gente guarda el carrusel para volver cuando le toque esa categoría. La palabra del cierre pide algo concreto y por eso junta comentarios.
+- **Error típico:** poner objetos de adorno que no tienen que ver con su acción, o acciones largas que ya no caben debajo. Mezclar categorías en una misma lámina. Usar íconos o emojis en lugar de objetos reales: se pierde la vitrina. Diferencia con F20: F20 apila 20 o más señales sueltas; aquí van 7 u 8 ordenadas por categoría, con el nombre al centro.
+- **Prompt de guion:**
+```
+Arma un carrusel «tema al centro, objetos alrededor» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN].
+Divide el tema en [N] categorías que mi clienta ya reconoce (lugares, momentos o etapas). El nombre de cada una va al centro en máximo 2 palabras.
+Por categoría dame 8 cosas que ella puede hacer hoy. Cada una: un objeto real que se pueda fotografiar + una acción de 2 a 5 palabras que se entienda sola.
+Portada: el tema en una sola frase de máximo 8 palabras (dame 3 opciones) + 8 objetos sacados de las láminas de adentro.
+Dime qué foto necesito de cada objeto: solo, con luz pareja y fondo liso, para recortarlo.
+No repitas objetos entre categorías. Sin cifras que yo no te dé.
+Cierre: «comenta [PALABRA] y te mando [REGALO]» con los objetos reunidos en un solo lugar.
+Tutea.
+```
+- **Fabrica:** `carrusel-formatos-f100k` (HTML libre S85: fondo liso cálido, título serif de dos líneas al centro con la categoría en el color de acento, rejilla de 3 + 2 + 3 objetos recortados en PNG con sombra suave y su acción en negrita debajo; portada y cierre en un fondo más vivo).
+
+---
+
+### G76 · Diálogo en una sola escena (dos personas, el mismo escenario y un intercambio por lámina)
+- **Mecánica:** M85 · **Soporte:** S86 la misma escena en todas las láminas, con una persona a cada lado; la frase de quien pregunta arriba a la izquierda y la respuesta más abajo a la derecha, cada una en su color y unida por una línea a quien habla · **Motor:** A
+- **Origen:** sumada el 28-dic-2026 desde las referencias de noviembre y diciembre · **Referencias:** @hormozi · **48.558 likes** · 4.972 comentarios · 11 slides · https://www.instagram.com/p/DgeAajJCD24/ — @garyvee · **80.186 likes** · 217 comentarios · 4 slides · https://www.instagram.com/p/DfOFS1sjBaW/
+- **Anatomía:** 1) portada: ya es el primer intercambio, con la queja que tu clienta repite («Tengo el clóset lleno y nada que ponerme») y una respuesta que no espera («Porque compras prendas, no looks») · 2-N) el MISMO escenario y las mismas dos personas: ella dice una frase, tú le respondes con otra; solo cambian el gesto y el objeto del que hablan · cierre: la última duda y el remate que la resuelve + comenta la palabra. Se lee de izquierda a derecha y de arriba abajo.
+- **Por qué funciona:** se lee como una conversación ajena que uno escucha de paso: cada respuesta deja abierta la siguiente pregunta y por eso se desliza. La clienta se reconoce en la primera frase y recibe el consejo sin sentir que la regañan. Como la escena no cambia, toda la atención se va a las frases, y quien conoce a alguien así se lo manda.
+- **Error típico:** dar un párrafo a cada persona: es una frase por lado. Cambiar de escenario o de ropa entre láminas: parece otra conversación. Poner la respuesta más arriba que la pregunta. Usar la cara o las palabras de una persona real sin su permiso. Diferencia con G65: allá una sola persona reflexiona en fotogramas; aquí son dos que se responden.
+- **Prompt de guion:**
+```
+Arma un carrusel «diálogo en una sola escena» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. La queja que más me repiten, con sus palabras: [FRASE REAL].
+Son dos personas: ella (mi clienta) y yo. Están en un solo lugar de mi trabajo: [LUGAR]. El lugar no cambia nunca.
+Por slide: una frase de ella y una respuesta mía, de máximo 10 palabras cada una, como se habla de verdad.
+Cada respuesta tiene que provocar la siguiente pregunta. Nada de discursos ni de regaños.
+Portada: su queja + la respuesta que menos espera (dame 3 opciones). Tiene que entenderse sin ver el resto.
+Dime en cada slide qué gesto hace cada una y qué objeto tienen en la mano.
+Cierre: su última duda, mi remate y «comenta [PALABRA] y te mando [REGALO]».
+Tutea. Si basas la charla en una clienta real, avísame que necesito su permiso.
+```
+- **Fabrica:** `carrusel-formatos-f100k` (HTML libre S86: una escena ilustrada a color que se repite idéntica, dos personajes de cuerpo entero uno frente al otro, frases grandes sobre la pared lisa, un color de letra por persona y una línea corta hacia quien habla).
+
+---
+
+### G77 · Una metáfora dibujada que avanza (el problema es un objeto que cambia de estado hasta que se puede cruzar)
+- **Mecánica:** M86 · **Soporte:** S87 dibujo a línea con color sobre fondo liso: el mismo personaje y el mismo objeto-problema en todas las láminas, con un título y una idea corta arriba · **Motor:** A
+- **Origen:** sumada el 28-dic-2026 desde las referencias de noviembre y diciembre (vista en una sola cuenta) · **Referencias:** @hormozi · **5.206 likes** · 800 comentarios · 10 slides · https://www.instagram.com/p/DgTmcIHiMF9/
+- **Anatomía:** 1) portada: el problema convertido en un objeto que estorba, con nombre propio («La torre de pedidos que frena tu pastelería»), y tu personaje frente a él · 2) choca: lo que casi todas intentan y por qué no alcanza · 3-N) lo rompe o lo desarma: una causa y su solución por lámina, y en cada una el objeto cambia · cierre: el MISMO objeto ya sirve para pasar (la torre es escalera) + el remate en una frase + comenta la palabra.
+- **Por qué funciona:** un problema de negocio es difícil de imaginar; una torre que se te cae encima, no. El dibujo explica antes que el texto, y como el objeto quedó a medias en cada lámina, se desliza para ver qué pasa con él. Con el personaje repetido la clienta se ve a sí misma, y la imagen final le queda como resumen para guardar o mandar.
+- **Error típico:** cambiar de metáfora a mitad de camino (una torre, luego un río, luego una balanza): se pierde el hilo. Usar el dibujo de adorno, sin que el objeto cambie. Personaje distinto en cada lámina. Copiar mascotas o memes ajenos. Diferencia con F16 y G62: G62 cuenta una anécdota en viñetas; aquí el mismo objeto-problema cambia de estado y sostiene toda la explicación.
+- **Prompt de guion:**
+```
+Arma un carrusel «metáfora dibujada que avanza» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. El problema que frena a mi clienta: [PROBLEMA]. La causa real, según mi experiencia: [CAUSA]. Lo que le recomiendo: [SOLUCIÓN].
+Primero dame 3 objetos que podrían SER ese problema. Cada uno tiene que poder estorbar, romperse o desarmarse, y al final servir para pasar. Elige el mejor y dime por qué.
+Con ese objeto escribe: portada (nombre del objeto + a quién frena, máximo 9 palabras), choque (lo que intenta y no alcanza), desarme (una causa y su solución por slide) y cruce (el mismo objeto ya le sirve).
+Por slide: título de máximo 7 palabras + una idea de 1 o 2 frases + qué se ve en el dibujo: dónde está el personaje, qué hace y en qué estado está el objeto.
+El personaje es siempre el mismo: [CÓMO ES, QUÉ ROPA O HERRAMIENTA LO IDENTIFICA].
+Sin cifras que yo no te dé.
+Cierre: el remate en una frase + «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+- **Fabrica:** `carrusel-formatos-f100k` (HTML libre S87: fondo liso de color, título redondo y grande arriba con la parte clave en acento, idea corta debajo y, sobre una línea de piso, el personaje y el objeto dibujados en SVG con contorno oscuro y color plano).
+
+---
+
+### G78 · Un día por horas (tu vida arriba, el trabajo hecho abajo)
+- **Mecánica:** M87 · **Soporte:** S88 lámina partida: arriba la foto de lo que haces a esa hora, en el corte un reloj, abajo el trabajo que avanzó; una cinta de un solo trazo pasa de una lámina a la siguiente · **Motor:** A
+- **Origen:** sumada el 28-dic-2026 desde las referencias de noviembre y diciembre (vista en una sola cuenta) · **Referencias:** @claudeai · **9.716 likes** · 233 comentarios · 7 slides · https://www.instagram.com/p/Dg-l1zVGoBM/
+- **Anatomía:** 1) portada: foto a sangre con el título («Un día de [LO QUE CUIDAS] sin que tú lo atiendas»), dos avisos cortos de tareas ya hechas y la cinta que sale por el borde derecho · 2-N) UNA hora por lámina: arriba la foto y «Mientras [haces algo de tu vida]…»; en el corte, la hora; abajo, «[lo que ya quedó hecho]» en una frase y una tarjeta que lo prueba (un aviso, una lista marcada, un chat). La cinta entra por la izquierda a la misma altura por la que salió · cierre: la última hora del día con la misma estructura, más baja, y comenta la palabra.
+- **Por qué funciona:** vende el resultado sin hablar del servicio: quien lee se ve desayunando o cenando mientras algo se resuelve. La hora ordena la historia y hace que quiera llegar a la noche. La cinta cortada en el borde pide deslizar, y la tarjeta baja la promesa a una tarea concreta.
+- **Error típico:** confundirla con G21: allá es la semana contada en papel; aquí cada lámina enfrenta tu vida y el trabajo que avanza a esa misma hora. Poner arriba también trabajo (se pierde el contraste). Una tarjeta vaga como «todo listo» en vez de la tarea exacta. Horas desordenadas. Una cinta que no coincide entre láminas o que pasa encima del texto. Prometer tareas que no haces.
+- **Prompt de guion:**
+```
+Arma un carrusel «un día por horas» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. Lo que hago por mi clienta en un día normal: [LISTA DE TAREAS REALES].
+Elige [N] horas en orden, de la mañana a la noche. Por cada hora dame:
+- arriba: «Mientras [algo agradable de su vida]…» (máximo 6 palabras) y qué foto poner;
+- abajo: el trabajo que quedó hecho a esa hora, en una frase de máximo 9 palabras;
+- la tarjeta que lo prueba: un aviso, una lista de 3 cosas marcadas o un chat de 2 mensajes, con detalles concretos.
+Portada: «Un día de [LO QUE CUIDO] sin que tú lo atiendas» (dame 3 opciones de máximo 9 palabras) + dos avisos cortos de tareas hechas.
+Usa solo tareas que yo te di. Sin cifras que yo no te dé.
+Cierre: la última hora del día + «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+- **Fabrica:** `carrusel-formatos-f100k` (HTML libre S88: foto de 680 px arriba con un velo parejo y la frase en serif blanca; la hora en una placa sobre el corte; abajo, la frase del trabajo y una tarjeta plana. La cinta es UN solo trazo SVG de 4320 px de ancho: cada lámina muestra su tramo con el `viewBox` corrido 1080 px, por detrás de los textos y las tarjetas).
+
+---
+
+### G79 · El alegato por comparaciones (un límite en portada, ejemplos cotidianos y el remate)
+- **Mecánica:** M88 · **Soporte:** S89 cartel tipográfico: título enorme en mayúsculas + respuesta en serif itálica, un color de fondo distinto por lámina y la foto real de la comparación abajo · **Motor:** A
+- **Origen:** sumada el 28-dic-2026 desde las referencias de noviembre y diciembre (vista en una sola cuenta) · **Referencias:** @prclarity.co · **2.195 likes** · 78 comentarios · 12 slides · https://www.instagram.com/p/DgFp0ZVFbIk/ — misma cuenta y mismo molde: https://www.instagram.com/p/DgK1C3zFUoS/ (1.602 likes · 43 comentarios · 12 slides)
+- **Anatomía:** 1) portada: tu límite en UNA frase («Sin anticipo no aparto tu fecha.»), con la palabra que pesa enorme · 2-N) una comparación por lámina: un lugar cotidiano donde esa misma regla existe y nadie la discute («El avión no te guarda el asiento.») + una o dos frases que muestran qué pasa ahí · en versiones largas, entre las comparaciones y el final van 2 o 3 láminas con la razón de fondo (qué pagan de verdad, qué dejas de hacer) · cierre: «Conmigo es igual» + el remate en una frase + la razón humana + comenta la palabra.
+- **Por qué funciona:** nadie se siente regañado: primero dice que sí al avión y al salón, y cuando llega tu caso ya aceptó la regla. Convierte una incomodidad de cobrar en una frase que otras colegas comparten porque la querían decir y no sabían cómo.
+- **Error típico:** confundirla con G10 o G35: no son frases sueltas que se puedan cambiar de orden; cada comparación empuja al mismo remate. Mezclar dos límites en un carrusel. Comparaciones que no tienen la misma regla (si el ejemplo se puede discutir, se cae el alegato). Tono de pelea contra la clienta: el límite es firme, la voz es tranquila. Nombrar marcas reales.
+- **Prompt de guion:**
+```
+Arma un carrusel «alegato por comparaciones» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. El límite que me cuesta sostener: [MI LÍMITE]. La razón real: [POR QUÉ LO NECESITO].
+Portada: mi límite en UNA frase de máximo 7 palabras (dame 3 opciones y marca qué palabra va enorme).
+Luego busca [N] situaciones cotidianas donde esa MISMA regla existe y nadie la discute (un pasaje, un salón, un hotel, un cine). Por cada una:
+- título: qué no hace ese lugar por ti (máximo 8 palabras);
+- respuesta: qué pasa ahí, en 1 o 2 frases cortas.
+Descarta las comparaciones que alguien podría discutir y ordénalas de la más obvia a la más parecida a mi negocio.
+Remate: «Conmigo es igual: [LA REGLA DICHA A FAVOR DE LA CLIENTA]» + una frase con mi razón real.
+Tono firme y tranquilo, sin regañar. Sin nombrar marcas ni cifras que yo no te dé.
+Cierre: «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+- **Fabrica:** `carrusel-formatos-f100k` (HTML libre S89: un color plano por lámina; título en grotesca condensada de 124 px en mayúsculas y respuesta en serif de 76 px con la parte clave en itálica; foto real de la comparación en los 680 px de abajo y una franja fija con el @ y el número. En la versión de solo texto se quita la foto y se agranda el título).
+
+---
+
+### G80 · «Si se ve así, el problema es…» (la señal a la vista, el diagnóstico y qué hacer)
+- **Mecánica:** M89 · **Soporte:** S90 ficha de diagnóstico repetida: la misma frase arriba, la foto de la señal con un rótulo, el problema en grande y una caja «Qué hacer»; el color de fondo cambia por lámina · **Motor:** A
+- **Origen:** sumada el 28-dic-2026 desde las referencias de noviembre y diciembre (vista en una sola cuenta) · **Referencias:** cuenta de estadística · **2.618 likes** · 20 comentarios · 7 slides · https://www.instagram.com/p/DaJJ30fDe-l/
+- **Anatomía:** 1) portada: la promesa de aprender a leer una señal («Tu miga te dice qué salió mal») con la foto de lo que se va a revisar · 2) opcional: dónde mirar o cómo sacar la foto para comparar · 3-N) UNA señal por lámina, siempre igual: «Si tu [COSA] se ve así…» + la foto con la señal marcada + «El problema es que [causa]» + una línea que explica por qué + «Qué hacer:» con una acción · cierre: cómo se ve cuando está bien («no le cambies nada») + «¿Cuál se parece más a la tuya?» + comenta la palabra.
+- **Por qué funciona:** quien lee no tiene que saber el nombre de su problema: mira la foto, la compara con la suya y se reconoce. Como cada lámina trae causa y arreglo, se guarda para la próxima vez, y la pregunta final se responde con una palabra.
+- **Error típico:** confundirla con F01: F01 parte de una consecuencia contada; aquí la señal SE VE y la lectora la compara con la suya. Fotos que no se distinguen entre sí. Diagnosticar algo que la foto no muestra. Dar tres causas posibles y ninguna acción. Cambiar el orden de los bloques entre láminas: la repetición es lo que permite comparar. No usarla para salud ni para nada que necesite a un profesional que revise en persona.
+- **Prompt de guion:**
+```
+Arma un carrusel «si se ve así, el problema es…» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. Lo que mi clienta puede mirar o fotografiar: [LA COSA QUE DA SEÑALES].
+Las fallas que más veo: [LISTA DE FALLAS REALES Y SU CAUSA].
+Por cada falla dame, siempre en este orden:
+- «Si tu [COSA] se ve así…»;
+- qué se tiene que ver en la foto y un rótulo de máximo 5 palabras que nombre la señal;
+- «El problema es que [CAUSA]» (máximo 5 palabras) + 1 frase que explique por qué pasa;
+- «Qué hacer:» una sola acción que pueda hacer la próxima vez.
+Usa solo causas que yo te di; si una señal puede tener varias, dime cuál es la más común y márcalo.
+Portada: «Tu [COSA] te dice [QUÉ]» (dame 3 opciones de máximo 8 palabras).
+Cierre: cómo se ve cuando está bien + «¿Cuál se parece más a la tuya?» + «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+- **Fabrica:** `carrusel-formatos-f100k` (HTML libre S90: título fijo de 92 px, foto de 940 × 510 px con esquinas redondeadas, rótulo de la señal en una placa y, si hace falta, un círculo a mano sobre el detalle; el problema en 88 px, una explicación de 43 px y la caja «Qué hacer» anclada abajo. La misma posición en todas las láminas; solo cambian la foto, el texto y el color de fondo).
+
+---
+
+### G81 · El mismo objeto en N estilos (cambia solo el estilo; cada lámina es su propia muestra)
+- **Mecánica:** M90 · **Soporte:** S91 el mismo objeto, en la misma posición, vestido con un estilo distinto en cada lámina; el fondo, la letra y el color también son de ese estilo · **Motor:** A
+- **Origen:** sumada el 28-dic-2026 desde las referencias de noviembre y diciembre · **Referencias:** @marvelloux.academy · **775 likes** · 9 comentarios · 12 slides · https://www.instagram.com/marvelloux.academy/ (enlace a la cuenta: no se guardó el de la publicación) — en video: @theaigeekk · **18.578 likes** · **14.872 comentarios** · https://www.instagram.com/p/DfVYSrSxCJp/
+- **Anatomía:** 1) portada: el objeto repetido con sus estilos lado a lado + una frase que dice qué es lo mismo y qué cambia («La misma mermelada con tres etiquetas distintas») · 2-N) un estilo por lámina: número + nombre del estilo escrito con la letra de ese estilo, el MISMO objeto grande al centro, y una frase con sus rasgos y para quién va («Una palabra y un color. Para vender en tiendas de diseño.») · cierre: el último estilo + «¿Cuál te llevas? 1, 2 o 3» + comenta la palabra.
+- **Por qué funciona:** al dejar quieto el objeto, el ojo ve solo el estilo y lo entiende sin que se lo expliquen. Cada lámina sorprende porque parece de otro carrusel, y se desliza para ver el siguiente. Votar por un número es el comentario más fácil que existe, y quien está por encargar algo parecido lo guarda como muestrario.
+- **Error típico:** cambiar también el objeto, el ángulo o el texto: si se mueve todo, ya no se compara nada. Confundirla con G38: en G38 cada nivel mejora al anterior; aquí ningún estilo es mejor, cada uno sirve para algo distinto, y por eso no se dice cuál gana. Nombrar el estilo y dejar la lámina con el diseño de siempre: el fondo y la letra también tienen que ser la muestra. Poner diez estilos que se parecen (mejor pocos y bien distintos).
+- **Prompt de guion:**
+```
+Arma un carrusel «el mismo objeto en [N] estilos» para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. El objeto que se repite en todas las láminas: [UN PRODUCTO, PIEZA O ESPACIO MÍO, CON SU FOTO].
+Elige [N] estilos de mi rubro que se vean MUY distintos entre sí. Ninguno es mejor que otro: cada uno sirve para algo.
+Por cada estilo dame: el nombre en 1 a 3 palabras, los 2 rasgos que lo definen, para quién o para qué sirve (todo en una frase de máximo 12 palabras), los colores en hex, el tipo de letra y cómo queda el fondo.
+Lo que NO cambia en ninguna lámina: el objeto, su posición, su tamaño y el texto que lleva.
+Portada: el objeto con los [N] estilos lado a lado + una frase de máximo 8 palabras que diga qué es lo mismo y qué cambia (dame 3 opciones).
+Sin cifras que yo no te dé.
+Cierre: «¿Cuál te llevas?» para que respondan con un número + «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+- **Fabrica:** `carrusel-formatos-f100k` (HTML libre S91: una sola foto del objeto recortada sin fondo, usada en todas las láminas; el estilo va encima como una capa de código —etiqueta, color, letra— con una sombra suave para que siga la forma; cada lámina tiene su fondo y su tipografía).
+
+---
+
+### G82 · De menor a mayor (portada con barras que suben y una opción por lámina, cada una más potente que la anterior)
+- **Mecánica:** M91 · **Soporte:** S92 portada con barras que suben y la foto de cada opción encima; dentro, una opción por lámina con una escalerita que marca en qué escalón vas · **Motor:** A
+- **Origen:** sumada el 28-dic-2026 desde las referencias de noviembre y diciembre (vista en una sola cuenta) · **Referencia:** @artem.novitckii · **8.149 likes** · **3.144 comentarios** · 12 slides · https://www.instagram.com/p/DgmdTsOFsTP/
+- **Anatomía:** 1) portada: título con el orden dicho («Tres cafés, del más suave al más intenso») + una barra por opción, cada una más alta, con su foto arriba · 2-N) una opción por lámina, de la menor a la mayor: el nombre enorme, una frase de qué la hace distinta, una foto o prueba de cómo se ve, LA MISMA medida en todas (aquí, cuánta agua lleva por cada gramo de café) y la escalerita con el escalón encendido · cierre: la más potente + comenta la palabra. Con más de 5 opciones, el CTA puede ir en su propia lámina con todas las fotos juntas.
+- **Por qué funciona:** la portada promete que lo mejor está al final, y la única forma de verlo es deslizar. La escalerita dice cuánto falta y nadie quiere quedarse a mitad de la subida. Como todas se miden con la misma vara, la lectora se ubica («yo voy por la segunda») y lo comenta.
+- **Error típico:** que las barras suban y las opciones no: si la 4 no es más potente que la 3, se rompe la promesa; elige UNA medida y ordena por esa. Mostrar en la portada cuál es la última con su nombre y su explicación completa (basta con la foto y el nombre). Confundirla con F17 o G18: esas clasifican todo de una vez, en una sola tabla; aquí hay que deslizar para llegar al más potente. «Mayor» no es «mejor»: di para quién va cada escalón. Inventar puntajes («9 de 10»): la medida tiene que poder comprobarse.
+- **Prompt de guion:**
+```
+Arma un carrusel «de menor a mayor» con [N] opciones para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. Las opciones que manejo: [LISTA DE PRODUCTOS, MÉTODOS, TÉCNICAS O HERRAMIENTAS].
+Primero elige UNA sola vara para ordenarlas (más suave a más intenso, más fácil a más difícil, más barato a más caro…) y dime por qué esa. Tiene que ser algo que se pueda medir o comprobar.
+Ordénalas de menor a mayor con esa vara. Si dos empatan, deja solo una.
+Por cada opción: el nombre (máximo 3 palabras), una frase de qué la hace distinta (máximo 12 palabras), el dato de la vara (la MISMA medida en todas) y qué foto o captura mía la demuestra.
+Portada: un título de máximo 9 palabras que diga el orden («[N] [COSAS], de la más [X] a la más [Y]»). Dame 3 opciones.
+Si no te di un dato, pregúntamelo: no inventes puntajes ni cifras.
+Cierre: la opción más potente + «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+- **Fabrica:** `carrusel-formatos-f100k` (HTML libre S92: portada con barras planas de alto creciente y la foto redondeada de cada opción sobre su barra; en las internas el color de fondo se vuelve más fuerte en cada escalón, con la escalerita arriba a la derecha y la medida dibujada con íconos repetidos).
+
+---
+
+### G83 · Lo que le pedirías a tu rubro (deseos que aún no existen: el pedido y, al deslizar, cómo se vería)
+- **Mecánica:** M92 · **Soporte:** S93 parejas de láminas: en una el pedido con letra enorme, en la siguiente la maqueta de cómo se vería, rotulada «idea, no existe» · **Motor:** A
+- **Origen:** sumada el 28-dic-2026 desde las referencias de noviembre y diciembre (vista en una sola cuenta) · **Referencia:** @guille.colladomk · **2.400 likes** · 101 comentarios · 14 slides · https://www.instagram.com/p/DhOKF2RCKeU/
+- **Anatomía:** 1) portada: a quién se lo pides y que todavía no existe («Lo que le pido a mi maleta y todavía no existe») · 2) el pedido número 1, en letra enorme, con la molestia real que lo provoca en una frase · 3) «Se vería así»: la maqueta de esa idea sobre una foto real, con la etiqueta «IDEA · NO EXISTE» y dos notas de cómo funcionaría · se repite la pareja pedido + maqueta de 3 a 6 veces · cierre: «¿Qué le pides tú?» + comenta la palabra.
+- **Por qué funciona:** el pedido dice en voz alta una molestia que tu clienta vive y nadie nombra, y ella piensa «¡por fin!». La maqueta va en la lámina siguiente, así que hay que deslizar para verla. Demuestra que conoces el rubro por dentro, sin presumir. Y todos tienen un deseo propio para sumar en los comentarios, que de paso te dicen qué les duele.
+- **Error típico:** confundirla con G02: esto NO es una noticia; si alguien cree que ya salió, pierdes su confianza. Lo imaginado va rotulado SIEMPRE, dentro de la imagen y no solo en el texto de la publicación. Pedir algo que ya existe (búscalo antes). Pedidos vagos («que sea mejor»): tiene que ser una función que se pueda dibujar. Quedarse en la queja sin enseñar cómo se vería. Usar el logo o la pantalla de una marca real de forma que parezca un anuncio suyo.
+- **Prompt de guion:**
+```
+Arma un carrusel «lo que le pedirías a [MI RUBRO, PRODUCTO O HERRAMIENTA]» para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. Las molestias que más escucho de mis clientas: [LISTA].
+Dame [N] deseos (de 3 a 6) que TODAVÍA NO EXISTAN. Antes de proponer cada uno, busca si ya existe algo así; si existe, cámbialo.
+Por cada deseo: el pedido en máximo 6 palabras («Que lave mi ropa mientras vuelo»), la molestia real que lo provoca en una frase con un poco de humor, y cómo se vería: qué foto uso, qué le agrego encima y 2 notas cortas de cómo funcionaría.
+Escribe «IDEA · NO EXISTE» en cada lámina donde se vea lo imaginado.
+Portada: a quién se lo pido + que todavía no existe, en máximo 10 palabras (dame 3 opciones).
+Sin cifras que yo no te dé y sin fechas de lanzamiento.
+Cierre: «¿Qué le pides tú?» + «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+- **Fabrica:** `carrusel-formatos-f100k` (HTML libre S93: fondo plano de color, el objeto recortado sin fondo, el pedido en mayúsculas muy gruesas con el remate en letra manuscrita; la maqueta se arma montando dos fotos reales o una pantalla dibujada, con la etiqueta roja «IDEA · NO EXISTE» y notas blancas unidas por una línea).
+
+---
+
+### G84 · Mira lo que otros hicieron con esto (una pieza real de tu comunidad por lámina, con crédito)
+- **Mecánica:** M93 · **Soporte:** S94 tarjeta de publicación con el nombre, el @ y las palabras de quien lo hizo + la foto grande de su pieza; portada con las piezas inclinadas alrededor del título · **Motor:** A
+- **Origen:** sumada el 28-dic-2026 desde las referencias de noviembre y diciembre · **Referencias:** @openai · **20.991 likes** · 286 comentarios · 16 slides · https://www.instagram.com/p/Dg-L5bdG2z8/ — @technology · **7.777 likes** · 82 comentarios · 14 slides · https://www.instagram.com/p/Dgv5SkpjfM2/
+- **Anatomía:** 1) portada: 5 o 6 fotos de piezas asomando arriba y abajo + una frase al centro («Mira lo que tejieron con nuestra lana») · 2-N) una tarjeta por lámina: quién la hizo (nombre y @), lo que esa persona cuenta en 1 o 2 frases, la foto grande de lo que hizo y dos datos para repetirlo (qué es y con qué lo hizo) · cierre: la pieza más fácil de imitar + comenta la palabra y te mando cómo se hace.
+- **Por qué funciona:** la prueba no la das tú: la dan personas con nombre que ya lo hicieron. Cada lámina abre una curiosidad nueva («¿y la siguiente qué hizo?»), quien aparece la comparte con su gente, y quien mira piensa «eso lo puedo hacer yo».
+- **Error típico:** confundirla con G70: allá son respuestas a una pregunta; aquí son cosas hechas, así que la foto de la pieza manda. Publicar sin permiso o sin crédito: pide permiso por mensaje, escribe el @ y etiqueta. Corregir las palabras de la persona hasta que suenen a anuncio. Fotos chicas o de catálogo: tienen que ser las que esa persona te mandó.
+- **Prompt de guion:**
+```
+Arma un carrusel «mira lo que otros hicieron con esto» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. Lo que usaron: [MI PRODUCTO, CLASE, RECETA O MÉTODO].
+Las piezas que me dieron permiso de mostrar: [POR CADA UNA: NOMBRE, @, QUÉ HIZO, QUÉ ME ESCRIBIÓ, FOTO].
+Usa SOLO esas personas y sus palabras. Puedes acortarlas, pero no inventes frases, nombres ni resultados. Si me falta alguna, dime qué pedirle.
+Portada: una frase de máximo 8 palabras que empiece con «Mira lo que…» y diga con qué lo hicieron (dame 3 opciones).
+Por slide: nombre y @, su frase (máximo 18 palabras), qué pieza es y con qué la hizo (máximo 6 palabras cada dato).
+Ordena de la más llamativa a la más fácil de imitar.
+Cierre: la más fácil + «comenta [PALABRA] y te mando [REGALO: CÓMO SE HACE ESA PIEZA]».
+Escríbeme también el mensaje corto para pedir permiso a cada persona. Tutea.
+```
+- **Fabrica:** `carrusel-formatos-f100k` (HTML libre S94: tarjeta clara de 952 px con esquinas de 44 px sobre un color liso distinto en cada lámina; círculo con la inicial o la foto de la persona, nombre y @, su frase en serif de 50 px, foto de 600 px de alto y dos datos abajo; portada con seis fotos inclinadas y el título al centro).
+
+---
+
+### G85 · El cementerio (lo que desapareció por un cambio: qué era, qué lo reemplazó y la ironía final)
+- **Mecánica:** M94 · **Soporte:** S95 cada lámina es una lápida con el nombre de lo que se fue, su foto y dos frases; un personaje chico pasea por el cementerio de la portada al cierre · **Motor:** A
+- **Origen:** sumada el 28-dic-2026 desde las referencias de noviembre y diciembre (vista en una sola cuenta) · **Referencias:** @okaashish · **17.289 likes** · 233 comentarios · 11 slides · https://www.instagram.com/p/DemPt4GD_N8/
+- **Anatomía:** 1) portada: «El cementerio de [tu rubro]» + una línea que dice qué cambio lo causó («Lo que el celular dejó sin trabajo») + las lápidas con el dibujo de cada cosa · 2-N) una lápida por lámina: el nombre, su foto, qué era en 1 o 2 frases con un recuerdo que se sienta, y «lo reemplazó…»; si aún queda algo vivo, se dice abajo («Todavía respira: en talleres y escuelas») · penúltima o última) «La ironía»: lo que el cambio no pudo reemplazar o lo que se perdió por el camino · cierre: comenta la palabra (puede ir en la misma lámina de la ironía).
+- **Por qué funciona:** la nostalgia hace comentar («yo todavía tengo uno») y enviar a quien vivió esa época. El cementerio convierte una lista de datos en un paseo: ya ves las lápidas en la portada y quieres saber de quién es cada una. La ironía del final te deja a ti como quien entiende el cambio.
+- **Error típico:** confundirla con G02 o G25: no es una noticia ni una opinión sobre lo que viene; solo entran cosas que de verdad desaparecieron o casi. Un año, una cifra o un cierre que no puedas comprobar no va. Dar por muerto algo que se sigue usando: dilo con «todavía respira». Burlarte de quien aún lo usa. Terminar sin la ironía: queda una lista de cosas viejas.
+- **Prompt de guion:**
+```
+Arma un carrusel «el cementerio» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. El cambio que transformó mi rubro: [QUÉ CAMBIÓ].
+Propón 8 objetos, oficios o costumbres de mi rubro que desaparecieron o casi por ese cambio. Marca cuáles siguen vivos en algún lugar y no los des por muertos. Yo elijo [N].
+Por cada uno: nombre (máximo 4 palabras), qué era con un detalle que se pueda recordar (máximo 18 palabras) y qué lo reemplazó (máximo 15 palabras).
+Pon un año o una cifra solo si me das el enlace de la fuente. Si no, escríbelo sin número.
+Portada: «El cementerio de [MI RUBRO]» + una línea de máximo 8 palabras con el cambio que lo causó.
+La ironía: 2 frases sobre lo que el cambio no pudo reemplazar, conectadas con lo que yo hago.
+Cierre: «comenta [PALABRA] y te mando [REGALO]». Dime qué foto o dibujo va en cada lápida. Tutea.
+```
+- **Fabrica:** `carrusel-formatos-f100k` (HTML libre S95: noche lisa, pasto dibujado en SVG y una lápida de 900 px con la foto enmarcada; nombre en letra gótica legible, textos en sans humanista de 45 px, un letrero de madera clara para lo que sigue vivo y un fantasma chico que acompaña todo el recorrido).
+
+---
+
+### G86 · Todo lo que hizo por mí en 24 horas (un ayudante que aparece HACIENDO cada tarea)
+- **Mecánica:** M95 · **Soporte:** S96 un ayudante con cara, brazos y siempre el mismo diseño, dibujado en plena tarea + titular en pasado con exclamación + una frase de cómo pasó; fondos lisos de dos colores que se alternan · **Motor:** A
+- **Origen:** sumada el 28-dic-2026 desde las referencias de noviembre y diciembre (vista en una sola cuenta) · **Referencias:** @juliaanasantos · **20.302 likes** · 34.267 comentarios · 7 slides · https://www.instagram.com/p/DgkY-76FTLw/
+- **Anatomía:** 1) portada: foto real de ti o de tu lugar con el ayudante metido en la escena + «Todo lo que [mi ayudante] hizo por mí en 24 horas» · 2-N) una tarea por lámina: el titular en pasado y con exclamación («¡Cubrió el turno de la tarde!»), una o dos frases que cuentan qué pasó, y el ayudante HACIENDO esa tarea con el objeto en la mano y la prueba a la vista (la hoja, la lista, el pedido) · cierre: lo que ganaste tú («¡Y me dejó salir a las 6!»), el ayudante en grande saludando + comenta la palabra para recibir lo mismo que usaste.
+- **Por qué funciona:** una herramienta aburrida se vuelve alguien que trabaja para ti, y a ese alguien se le toma cariño. El pasado con exclamación suena a chisme feliz, no a lista de funciones, y cada tarea hace pensar «yo también necesito uno». Como el regalo es justo lo que hizo el trabajo, pedirlo es el paso natural: la referencia tuvo más comentarios que likes.
+- **Error típico:** confundirla con G16: allá enseñas lo que TÚ construiste con pantallas; aquí el protagonista es el ayudante y sus tareas. Poner al ayudante parado y sonriendo: tiene que estar haciendo la tarea. Cambiarle la cara, el color o las proporciones entre láminas. Contar tareas que no pasaron o que no cabían en ese tiempo. Usar la mascota de una marca ajena: dibuja la tuya a partir de tu herramienta.
+- **Prompt de guion:**
+```
+Arma un carrusel «todo lo que hizo por mí en 24 horas» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. Mi ayudante es: [UNA PLANTILLA, LIBRETA, APARATO, SISTEMA O PRODUCTO QUE DE VERDAD USO].
+Lo que hizo en un día real: [LISTA DE TAREAS QUE SÍ PASARON]. Usa solo esas y no inventes resultados ni cifras.
+Por tarea: un titular en pasado con exclamación (máximo 7 palabras, empieza con el verbo), 1 o 2 frases de qué pasó (máximo 20 palabras) y qué está haciendo el ayudante en el dibujo, con qué objeto en la mano y qué prueba se ve al lado.
+Diseña al ayudante una sola vez: forma, colores, cara, brazos y zapatos. Repite esa descripción igual en todas las láminas.
+Portada: «Todo lo que [MI AYUDANTE] hizo por mí en 24 horas» + qué foto mía va de fondo.
+Ordena las tareas según la hora en que pasaron.
+Cierre: lo que gané yo ese día + «comenta [PALABRA] y te mando [REGALO: LO MISMO QUE USÉ]». Tutea.
+```
+- **Fabrica:** `carrusel-formatos-f100k` (HTML libre S96: el ayudante es un solo dibujo SVG hecho por código que se reutiliza cambiando brazos, boca y objetos; titular de 112 px arriba, frase de 46 px, fondo liso que alterna dos colores y una foto real solo en la portada con el título en cintas planas).
 
 ---
 

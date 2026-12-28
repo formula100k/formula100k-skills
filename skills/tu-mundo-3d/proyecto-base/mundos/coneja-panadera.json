@@ -1,0 +1,6 @@
+{
+  "nombre": "La coneja panadera",
+  "personaje": { "cuerpo": "gota", "color": "#f3e4d3", "color2": "#fffaf2", "acento": "#d9584a", "acento2": "#fff3dc", "orejas": "conejo", "cola": "pompon", "nariz": "punto", "ropa": "delantal", "sombrero": "mono", "en_la_mano": "bolso", "patas": 2 },
+  "lugar": { "tipo": "calle", "letreros": ["PAN", "CAFÉ", "FLORES", "LIBROS", "TÉ"], "acento": "#c8473d" },
+  "hora": "atardecer"
+}

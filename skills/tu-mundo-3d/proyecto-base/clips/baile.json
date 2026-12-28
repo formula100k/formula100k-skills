@@ -1,0 +1,45 @@
+{
+  "empieza": -2.4,
+  "acciones": [
+    {
+      "hace": "camina",
+      "dura": 2.6,
+      "hasta": 0.2
+    },
+    {
+      "hace": "mira",
+      "dura": 1.8
+    },
+    {
+      "hace": "baila",
+      "dura": 3.2
+    },
+    {
+      "hace": "saluda",
+      "dura": 1.8
+    },
+    {
+      "hace": "espera",
+      "dura": 0.6
+    }
+  ],
+  "planos": [
+    {
+      "desde": 0,
+      "plano": "sigue"
+    },
+    {
+      "desde": 2.6,
+      "plano": "cerca"
+    },
+    {
+      "desde": 4.4,
+      "plano": "medio"
+    },
+    {
+      "desde": 7.6,
+      "plano": "medio",
+      "distancia": 4.6
+    }
+  ]
+}

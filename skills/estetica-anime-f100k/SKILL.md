@@ -1,6 +1,6 @@
 ---
 name: estetica-anime-f100k
-description: Estética de anime REAL para cortos y series con IA, medida sobre cuadros de anime y no con «anime style» en el prompt. Trae 8 estilos con su receta probada - combate (tipo Baki), pose (tipo JoJo), silueta (tipo Devilman), deporte (tipo Haikyuu), tierno (vida diaria), linea-viva (dibujado a mano), cel90 (anime de los 90) y pincel (carboncillo y acuarela) - más una compuerta que mide si la imagen o el video se ven como ese estilo y un acabado sin créditos que limpia la textura y anima «en doses», y un método para dibujar un personaje propio POR CÓDIGO, sin créditos (rostro, emoción y pelo al viento). Usar SIEMPRE que se genere un personaje, lugar, toma o serie en anime, y cuando digan «estilo Baki», «tipo JoJo», «como Devilman», «estilo Haikyuu», «dibujado a mano», «que parezca anime de verdad», «se ve a cómic», «se ve a webtoon», «se ve a IA», «mejora el trazo del anime», «anime por código», «anime sin créditos», «como Vendaval». Solo decide el LOOK - NO decide guion, cámara ni montaje.
+description: Estética de anime REAL para cortos y series con IA, medida sobre cuadros de anime y no con «anime style» en el prompt. Trae 8 estilos con su receta probada - combate (tipo Baki), pose (tipo JoJo), silueta (tipo Devilman), deporte (tipo Haikyuu), tierno (vida diaria), linea-viva (dibujado a mano), cel90 (anime de los 90) y pincel (carboncillo y acuarela) - más una compuerta que mide si la imagen o el video se ven como ese estilo y un acabado sin créditos que limpia la textura y anima «en doses», y un método para dibujar un personaje propio POR CÓDIGO, sin créditos (rostro con pelo al viento, o cuerpo y manos calcados de un humano 3D). Usar SIEMPRE que se genere un personaje, lugar, toma o serie en anime, y cuando digan «estilo Baki», «tipo JoJo», «como Devilman», «estilo Haikyuu», «dibujado a mano», «que parezca anime de verdad», «se ve a cómic», «se ve a webtoon», «se ve a IA», «mejora el trazo del anime», «anime por código», «anime sin créditos», «como Vendaval», «color exacto a la línea». Solo decide el LOOK - NO decide guion, cámara ni montaje.
 argument-hint: "[estilo] [personaje, escena o video a revisar]"
 ---
 
@@ -59,6 +59,11 @@ Los scripts necesitan `ffmpeg` y corren así: `uv run --with opencv-python-headl
 
 ## Por código, sin créditos: «Vendaval»
 Para un personaje propio que pasa de la calma al grito en 7 s. Plantilla: `por-codigo/vendaval.html`, con un personaje de muestra que se cambia en `por-codigo/personaje.js` y sonido propio con `por-codigo/sonido.py`; método: `references/por-codigo.md`. Muestra: `ejemplos/vendaval.jpg`. No usa la compuerta: se revisa a ojo.
+
+## Por código, sin créditos: «Calco»
+Para planos con cuerpo, manos o algo que viene hacia la cámara. Un humano 3D pone la anatomía y el código pone la línea y el color. Aprobado el 27-dic-2026. Plantilla: `por-codigo/calco.html`; método: `references/por-codigo-calco.md`. Muestra: `ejemplos/calco.jpg`. La pose incluida se recolorea sin Blender; una pose nueva sí lo pide, con un humano 3D propio. Se revisa con su prueba de fugas y a ojo.
+
+**¿Cuál uso?** Rostro, emoción y pelo al viento → Vendaval. Cuerpo, manos y escorzo → Calco.
 
 ## Reglas
 - **Nunca** escribas en el prompt el nombre de una serie, un estudio o un autor, ni subas sus cuadros como referencia. Se describe la técnica y los personajes son inventados o eres tú.

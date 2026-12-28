@@ -1,0 +1,22 @@
+{
+  "nombre": "La zorrita de las velas",
+  "personaje": {
+    "cuerpo": "redondo",
+    "color": "#e8792f",
+    "color2": "#fff3e2",
+    "acento": "#3f8f5f",
+    "acento2": "#e9f3dc",
+    "orejas": "zorro",
+    "nariz": "zorro",
+    "cola": "esponjosa",
+    "ropa": "bufanda",
+    "en_la_mano": "farol"
+  },
+  "lugar": {
+    "tipo": "naturaleza",
+    "fondo": "nevados",
+    "suelo": "pasto",
+    "arboles": "pinos"
+  },
+  "hora": "noche"
+}

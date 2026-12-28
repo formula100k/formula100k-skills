@@ -1,0 +1,6 @@
+{
+  "nombre": "El pollito explorador",
+  "personaje": { "cuerpo": "redondo", "color": "#f6c744", "color2": "#fff0b8", "acento": "#3f7fbf", "acento2": "#ffffff", "nariz": "pico", "orejas": "ninguna", "sombrero": "gorro", "ropa": "bufanda", "en_la_mano": "ninguno", "zapatos": "#e5862e", "patas": 2 },
+  "lugar": { "tipo": "naturaleza", "fondo": "nevados", "suelo": "pasto", "arboles": "pinos", "casa": true },
+  "hora": "dia"
+}

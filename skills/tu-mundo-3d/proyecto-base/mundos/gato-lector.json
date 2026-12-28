@@ -1,0 +1,6 @@
+{
+  "nombre": "El gato que lee de noche",
+  "personaje": { "cuerpo": "redondo", "color": "#6f7fa8", "color2": "#e9ecf6", "acento": "#e9b44c", "acento2": "#fdf1d0", "orejas": "gato", "cola": "larga", "hocico": true, "ropa": "bufanda", "en_la_mano": "libro", "patas": 2 },
+  "lugar": { "tipo": "cuarto", "tipo_cuarto": "dormitorio", "acento": "#d9705a", "acento2": "#7ba58f" },
+  "hora": "noche"
+}

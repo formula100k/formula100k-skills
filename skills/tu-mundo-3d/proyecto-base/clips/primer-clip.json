@@ -1,0 +1,15 @@
+{
+  "empieza": -2.5,
+  "acciones": [
+    { "hace": "camina", "dura": 3.6, "hasta": 0.95 },
+    { "hace": "asoma", "dura": 1.2 },
+    { "hace": "salta", "dura": 2.3 },
+    { "hace": "saluda", "dura": 2.3 },
+    { "hace": "espera", "dura": 0.6 }
+  ],
+  "planos": [
+    { "desde": 0, "plano": "sigue" },
+    { "desde": 3.7, "plano": "fijo" },
+    { "desde": 7.1, "plano": "medio" }
+  ]
+}

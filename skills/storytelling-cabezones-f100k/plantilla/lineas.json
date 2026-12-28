@@ -1,0 +1,10 @@
+[
+ {"quien":"a","texto":"Nadie compra la foto de tu pan, compran la historia que trae adentro."},
+ {"quien":"b","texto":"¿Cuál historia? Es pan. Lleva harina, agua y sal."},
+ {"quien":"a","texto":"Y una masa madre que tu abuela empezó hace cuarenta años, y que tú alimentas cada noche como si fuera una mascota."},
+ {"quien":"b","texto":"Bueno, eso sí. Una vez me la llevé de vacaciones en taxi, con el cinturón puesto.","aire":0.4},
+ {"quien":"a","texto":"Eso es lo que quiero saber antes de comprarte, porque ahora tu pan ya no se parece a ninguno."},
+ {"quien":"b","texto":"¿Y qué hago, lo escribo debajo de la foto?"},
+ {"quien":"a","texto":"Grábate contándolo esta noche, mientras le das de comer, y termina diciendo a qué hora sale el pan."},
+ {"quien":"b","texto":"Escribe PAN y te guardo uno.","aire":0.5}
+]

@@ -1,0 +1,72 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;background:#222}canvas{width:100vw}</style><canvas width=1920 height=1080></canvas><script src="lib.js"></script><script src="lib2.js"></script><script src="calca/ejemplo/lineas.js"></script><script>
+// ANATOMIA: estilizada — cuerpo calcado de un humano 3D, línea plana
+window.FPS=24;window.FRAMES=52;
+// ---------- LO QUE SE CAMBIA
+const MOLDE='ejemplo';                                       // carpeta dentro de calca/
+const LUZ=['#f2b48c','#c8553d','#5a2a3c','#3a1d3a'];         // piel, camiseta, pantalón, pelo
+const SOMBRA=['#c97f66','#93382f','#3f1c2c','#5e3158'];      // los mismos cuatro, en sombra (el pelo: su brillo)
+const LINEA='#2c1426',GOTAS='#f7c06a';
+const RASGOS={labio:'#b5483f',osc:'#24101f',iris:'#6a3a2c',bl:'#fff8ec',cej:'#2c1426',leng:'#d9705f',int:'#3a1220'};
+const LUNARES=[];                                            // [x,y,radio] en la cuadrícula de la cara
+const FONDO=['#fffaf0','#fff1d8','#ffd9a0','#f5a95e','#d9693f','#8f3440','#4a1c3a']; // del centro de luz al borde
+// ---------- carga
+const IM={};window.LISTO=(async()=>{pinceles();for(const n in CALCO[MOLDE]){const c=String(n).padStart(3,'0');for(const q of['','s'])IM[MOLDE+q+n]=await carga(`calca/${MOLDE}/${q}${c}.png`)}})();
+const HEX=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const FON={};function fon(n,f){if(!FON[n]){const v=x;FON[n]=tela(W+160,H+90);x=FON[n].getContext('2d');f();x=v}return FON[n]}
+const papelF=(a)=>{x.save();x.globalCompositeOperation='multiply';x.globalAlpha=a;for(let i=0;i<2080;i+=1024)for(let j=0;j<1170;j+=1024)x.drawImage(TR.papel,i,j,1024,1024);x.restore()};
+const fondo=()=>{const cx=1080,cy=530,PA=[0,.24,.38,.52,.70,.88,1.1].map((t,i)=>[t,FONDO[i]]).map(([t,c])=>[t,HEX(c)]),
+    en=t=>{t=Math.max(0,Math.min(1.09,t));let i=1;while(PA[i][0]<t)i++;const[a,A]=PA[i-1],[b,B]=PA[i],k=(t-a)/(b-a);return'#'+A.map((v,q)=>Math.round(v+(B[q]-v)*k).toString(16).padStart(2,'0')).join('')};
+  x.save();x.translate(cx,cy);x.scale(1.5,1);const g=x.createRadialGradient(0,0,0,0,0,900);for(let i=0;i<=20;i++)g.addColorStop(i/20,en(i/20*1.02));x.fillStyle=g;x.fillRect(-1200,-1200,2600,2600);x.restore();
+  // cada pincelada toma el color de otro punto del degradado: textura sin formar anillo
+  for(const[n,bl,al,L,G]of[[260,16,.34,460,150],[300,5,.24,380,70],[150,0,.16,300,34]]){x.filter=bl?`blur(${bl}px)`:'none';for(let i=0;i<n;i++){const s=i+n*3,an=h1(s)*6.283,t=.26+.84*h1(s+71),X=cx+Math.cos(an)*t*900*1.5,Y=cy+Math.sin(an)*t*900;brocha(i%3?'gordo':'seco',X,Y,L*(.6+.8*h1(s+5)),G*(.6+.8*h1(s+6)),an+1.57+rui(i,4)*.9,en(Math.round((t+(h1(s+9)-.5)*.17)*40)/40),al,s)}}x.filter='none';papelF(.35)};
+const poneF=(im,dx=0,dy=0,e=1)=>{if(MODO!=='todo'){x.fillStyle=MODO==='tinta'?'#fff':'#00ff00';x.fillRect(0,0,W,H);return}x.drawImage(im,-80-80*(e-1)+dx,-45-45*(e-1)+dy,(W+160)*e,(H+90)*e)};
+// ---------- rasgos. m: cuadrícula de la cara → lienzo
+function rasgosCara(m,K,{boca=0,ojo=1,mir=0,w=3,det=1,rasgos=0}={}){
+  const fb=rasgos?0:[0,150,40][boca],j=(X,Y)=>m(X,Y+fb*Math.max(0,Math.min(1,(Y-1048)/104)));
+  const cara=[borde('204,600! 200,760 216,900 244,1020 320,1160!',j),borde('320,1160! 420,1240 500,1272 580,1280 660,1262 750,1200!',j),borde('750,1200! 840,1080 884,930 900,760 884,560!',j)];
+  if(!rasgos){pinta(K.piel,...cara,borde('884,560! 800,280! 560,240! 300,340! 204,600!',m));
+  tinta(cara[0],w);tinta(cara[1],w*1.05);tinta(cara[2],w)}
+  // cejas
+  for(const p of ojo==2?['300,540! 350,504 410,494 500,528! 412,514 350,522','846,544! 800,508 736,498 652,530! 738,518 798,526']:['300,604! 350,584 410,580 500,598! 412,598 350,602','846,606! 800,586 736,582 652,600! 738,600 798,604'])suelto(K.cej,cerrado(p,m,.35));
+  // ojos: blanco, iris y línea salen del mismo borde
+  const g=ojo==2?26:0;
+  for(const[a,c,ix,s]of[['320,694! 350,'+(668-g)+' 400,'+(656-g*1.3)+' 446,'+(670-g)+' 484,706!','484,706! 440,'+(724+g*.6)+' 396,'+(728+g*.8)+' 350,'+(716+g*.4)+' 320,694!',403,1],['664,710! 690,'+(682-g)+' 734,'+(670-g*1.3)+' 780,'+(680-g)+' 816,706!','816,706! 784,'+(730+g*.4)+' 736,'+(736+g*.8)+' 692,'+(728+g*.6)+' 664,710!',738,-1]]){
+    const A=borde(a,m),C=borde(c,m);
+    if(ojo){pinta(K.bl,A,C);dentro([A,C],()=>{if(MODO!=='todo')return;const X=ix+mir*22,Y=696;x.fillStyle=K.iris;ruta(cerrado(elip(X,Y,g?27:32,g?29:34),m));x.fill();x.fillStyle=K.osc;ruta(cerrado(elip(X,Y,g?11:15,g?12:16),m));x.fill();x.fillStyle=K.bl;ruta(cerrado(elip(X+9,Y-13,6,8),m));x.fill()});
+      tinta(A,w*1.75,{afina:0});tinta(C,w*.6)}
+    else tinta(C,w*1.6);
+    if(det)tinta(borde(s>0?`346,${652-g*1.4} 400,${636-g*1.5} 462,${658-g}`:`684,${668-g} 738,${650-g*1.5} 800,${664-g*1.4}`,m),w*.55)}
+  // nariz: fosas y una aleta
+  cuna('510,886! 524,875 544,882 546,894 526,896',m);cuna('604,892 610,880 630,875 642,886! 628,897',m);tinta(borde('504,834 480,866 484,900 512,914',m),w*.75);tinta(borde('642,836 664,870 660,900 634,914',m),w*.75);if(det)tinta(borde('548,914 574,926 600,914',m),w*.6);
+  // boca
+  const A=borde('432,1038! 490,1002 540,990 574,998 610,990 650,1006 700,1046!',m);
+  if(!boca){const C=borde('432,1038! 500,1046 574,1052 640,1046 700,1046!',m),B=borde('700,1046! 660,1096 610,1116 570,1118 510,1108 466,1078 432,1038!',m);pinta(K.labio,A,inv(borde('700,1046! 700,1046!',m)),B);tinta([...A],w*.6,{afina:0});tinta(B,w*.7,{afina:0});tinta(C,w*1.15)}
+  else{const B=borde('700,1046! 672,1110 620,1146 570,1152 510,1140 460,1100 432,1038!',j),Ai=borde('452,1040! 510,1026 574,1030 630,1026 682,1046!',m),Bi=borde('682,1046! 650,1080 610,1112 570,1118 516,1108 474,1076 452,1040!',j);
+    pinta(K.labio,A,B);pinta(K.int||'#4a1719',Ai,Bi);dentro([Ai,Bi],()=>{if(MODO!=='todo')return;x.fillStyle=K.leng||'#c4524f';ruta(cerrado('490,1090! 560,1060 650,1080! 640,1130 500,1130!',j));x.fill();x.fillStyle=K.bl;ruta(cerrado('440,1010! 700,1010! 676,1054 574,1064 466,1052!',m));x.fill()});
+    if(MODO!=='relleno')dentro([Ai,Bi],()=>{tinta(borde('440,1050 500,1062 574,1066 650,1060 700,1046',m),w*.7);if(det)[510,548,574,604,640].forEach(a=>tinta(borde([{x:a,y:1024},{x:a,y:1062}],m),w*.4))});
+    tinta(A,w*.7,{afina:0});tinta(B,w*.8,{afina:0});tinta(Ai,w*.6,{afina:0});tinta(Bi,w*.6,{afina:0});
+    if(det){tinta(borde([{x:404,y:980},{x:392,y:1040},{x:410,y:1090}],j),w*.8);tinta(borde([{x:726,y:984},{x:738,y:1046},{x:722,y:1092}],j),w*.8)}}
+  if(MODO!=='relleno')for(const[a,b,r]of LUNARES)pinta(K.osc,cerrado(elip(a,b,r,r),m))}
+// ---------- calco 3D → color por zona + tinta
+const TIN2=new Map();function zona(p,n,pal){const k=p+n+JSON.stringify(pal);if(!TIN2.has(k)){const t=tela(W,H),g=t.getContext('2d',{willReadFrequently:true});g.drawImage(IM[p+n],0,0);const d=g.getImageData(0,0,W,H),q=d.data;for(let i=0;i<q.length;i+=4)if(q[i+3]){const c=pal[(q[i]>99?1:0)|(q[i+1]>99?2:0)|(q[i+2]>99?4:0)];q[i]=c[0];q[i+1]=c[1];q[i+2]=c[2]}g.putImageData(d,0,0);TIN2.set(k,t)}return TIN2.get(k)}
+const calcoTinta=(p,n,w,f=()=>1)=>CALCO[p][n].arcos.forEach(a=>f(a)&&tinta(a.p,a.i?w*.72:w,{afina:a.c?0:1}));
+function gotas(f,n,col){for(let i=0;i<n;i++){const a=h1(i*3.3)*6.283,v=3+h1(i+7)*13,r=230+f*v+h1(i+3)*240,X=1060+Math.cos(a)*r*1.15,Y=520+Math.sin(a)*r*.75,R=(10+h1(i+50)*30)*(1+f*.012);DIB=30+Math.floor(f/2)%3;pinta(col,cerrado(Array.from({length:7},(_,k)=>{const b=k/7*6.283;return{x:X+Math.cos(b)*R*(1+.6*Math.abs(Math.cos(b-a)))*(.7+.5*h1(i*9+k)),y:Y+Math.sin(b)*R*(.7+.5*h1(i*9+k+4))}})))}}
+// rejilla: cada punto de la hoja pegado a la superficie de la cabeza 3D
+function rejilla(p){const[x0,dx,nx]=p.gx,[y0,dy,ny]=p.gy,L=p.lat,g=(i,k)=>L[k*nx+i];return(X,Y)=>{const u=Math.max(0,Math.min(nx-1.001,(X-x0)/dx)),v=Math.max(0,Math.min(ny-1.001,(Y-y0)/dy)),i=Math.floor(u),k=Math.floor(v),a=u-i,b=v-k,A=g(i,k),B=g(i+1,k),C=g(i,k+1),D=g(i+1,k+1),o=[A,B,C,D].find(q=>q)||[0,0],e=q=>q||o;return[0,1].map(z=>(e(A)[z]*(1-a)+e(B)[z]*a)*(1-b)+(e(C)[z]*(1-a)+e(D)[z]*a)*b)}}
+const soloZona=(n,bit,f)=>{const t=tela(W,H),v=x;x=t.getContext('2d');f();x.globalCompositeOperation='destination-in';const k='z'+n+bit;if(!TIN2.has(k)){const q=tela(W,H),g=q.getContext('2d',{willReadFrequently:true});g.drawImage(IM[MOLDE+n],0,0);const d=g.getImageData(0,0,W,H),r=d.data;for(let i=0;i<r.length;i+=4)if(((r[i]>99?1:0)|(r[i+1]>99?2:0)|(r[i+2]>99?4:0))!==bit)r[i+3]=0;g.putImageData(d,0,0);TIN2.set(k,q)}x.drawImage(TIN2.get(k),0,0);x=v;x.drawImage(t,0,0)};
+function plano(f){const n=Math.min(16,f<12?Math.floor(f/3):f<22?4+Math.floor((f-12)/2):8+Math.floor((f-22)/3)%9);poneF(fon('luz',fondo),0,0,1+f/52*.05);
+  if(MODO==='todo'&&f>=14)gotas(f-14,22,GOTAS);DIB=40+n;const T0=TINTA;TINTA=LINEA;
+  const pal=(a,b,c,d)=>({1:HEX(a),2:HEX(b),4:HEX(c),6:HEX(d)}),p=CALCO[MOLDE][n].pt,ab=n>=5,m=rejilla(p);
+  if(MODO!=='tinta')x.drawImage(zona(MOLDE,n,pal(...LUZ)),0,0);
+  if(MODO==='todo'){x.drawImage(zona(MOLDE+'s',n,pal(...SOMBRA)),0,0);}
+  const K={piel:LUZ[0],pelo:LUZ[3],...RASGOS};
+  if(MODO!=='relleno')soloZona(n,1,()=>rasgosCara(m,K,{boca:ab?1:0,ojo:ab?2:1,w:2.5,det:0,rasgos:1}));
+  {const h=k=>p[k],L=(...v)=>borde(v.map(([a,b,t])=>({x:a[0]+(b[0]-a[0])*t,y:a[1]+(b[1]-a[1])*t}))),I=h('f_index.01.R_a'),R1=h('f_ring.01.R_a'),PK=h('f_pinky.01.R_a'),MU=h('hand.R_a'),TH=h('thumb.02.R_a');
+    if(n>=7&&MODO!=='relleno')soloZona(n,1,()=>{tinta(L([I,MU,.2],[TH,MU,.32],[MU,TH,.42],[MU,TH,.08]),2.8);tinta(L([I,PK,.05],[R1,MU,.34],[PK,MU,.42]),2.6);tinta(L([PK,MU,.16],[R1,MU,.2],[I,R1,.55]),2.6);for(const d of['index','middle','ring','pinky'])for(const j of[2,3]){const q=h(`f_${d}.0${j}.R_a`),z=h('f_index.02.R_a'),w=h('f_pinky.02.R_a'),l=Math.hypot(w[0]-z[0],w[1]-z[1])||1,u=[(w[0]-z[0])/l*15,(w[1]-z[1])/l*15];tinta(borde([{x:q[0]-u[0],y:q[1]-u[1]},{x:q[0],y:q[1]+3},{x:q[0]+u[0],y:q[1]+u[1]}]),2)}})}
+  if(MODO!=='relleno')for(const q of CALCO[MOLDE][n].pl)tinta(borde(q.p.map(v=>({x:v[0],y:v[1]}))),2.4+Math.min(5,q.f*34),{var:.5});
+  // los rasgos los pone la hoja: fuera párpados y labios del molde, y puntos sueltos
+  {const zs=[[403,692,105],[738,702,105],[570,1070,185],[570,880,110]].map(([a,b,q])=>{const A=m(a,b),B=m(a,b+q);return[...A,Math.hypot(A[0]-B[0],A[1]-B[1])]});
+    calcoTinta(MOLDE,n,3.6,a=>{const X=a.p.map(q=>q[0]),Y=a.p.map(q=>q[1]),w=Math.max(...X)-Math.min(...X),h=Math.max(...Y)-Math.min(...Y);if(a.c&&w<30&&h<30)return false;if(!a.i)return true;const q=a.p[a.p.length>>1];return!zs.some(z=>Math.hypot(q[0]-z[0],q[1]-z[1])<z[2])})}TINTA=T0}
+window.draw=(f,modo='todo')=>{MODO=modo;x=c.getContext('2d');x.globalAlpha=1;x.globalCompositeOperation='source-over';AMP=1;plano(f)};
+if(!location.search.includes('render'))LISTO.then(()=>{let f=0;setInterval(()=>draw(f++%FRAMES),1000/FPS)});
+</script>

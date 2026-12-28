@@ -1,4 +1,4 @@
-# Prompts por plataforma · 94 fichas de carrusel
+# Prompts por plataforma · 106 fichas de carrusel
 > Sale del catálogo (`catalogo.md`). Las capturas de las referencias no vienen en este paquete: usa el visual detallado y, si la ficha lo trae, el enlace público del ejemplo.
 
 > GENERADO por el equipo de FÓRMULA 100K. No lo edites: edita la fuente y vuelve a correrlo.
@@ -16027,6 +16027,2140 @@ Composición: el mismo encuadre: se suma un elemento con su rótulo resaltado, l
 TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
 TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
 Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+Edita la imagen anterior: cambia únicamente "[palabra mal escrita]" por "[palabra correcta]", con la misma letra y el mismo tamaño. Todo lo demás igual.
+```
+
+---
+
+## G75 · Tema al centro, objetos alrededor (una categoría por lámina, con 7 u 8 objetos reales y su acción)
+
+**Ejemplo:** @artem.novitckii · https://www.instagram.com/p/De4AwvFlFga/ · 8.796 likes · 4.348 comentarios · 7 slides (es de una herramienta digital: fondo blanco, el nombre de cada nivel en serif grande al centro y alrededor 7 objetos o ventanitas con su acción en negrita; cierra con la palabra entre comillas enormes)
+
+**Visual detallado**
+```
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 24 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: fondo liso crema en las láminas de adentro y amarillo mantequilla en portada y cierre; sin texturas, para que los objetos recortados resalten con su sombra.
+PALETA (usa SOLO estos colores): #FFF6DC = crema: fondo de las láminas de adentro · #FFDF80 = mantequilla: fondo de portada y cierre · #1D3FA8 = azul cobalto: títulos y acciones · #E8482C = coral: nombre de la categoría y palabra del CTA
+TIPOGRAFÍA:
+- título de portada: Young Serif 400, 136 px; tres líneas; la parte clave en coral
+- nombre de la categoría: Young Serif 400, 112 px; dos líneas al centro, la segunda en coral
+- acciones: Schibsted Grotesk 800, 38 px; 2 a 5 palabras, máximo dos líneas, debajo de su objeto
+- palabra del CTA: Young Serif 400, mayúsculas, 176 px; entre comillas, en coral
+PORTADA: la frase del tema grande al centro en tres líneas; 8 objetos recortados alrededor, algunos cortados por el borde; el @ debajo del título.
+SLIDES DEL MEDIO: nombre de la categoría al centro; tres objetos arriba, uno a cada lado y tres abajo, cada uno con su acción debajo; el @ bajo el título.
+CIERRE: «Comenta» + [PALABRA] enorme entre comillas + el regalo en dos líneas; abajo, los objetos reunidos en una caja y el @.
+ELEMENTOS GRÁFICOS: una categoría por lámina · 7 u 8 objetos reales recortados · acción de 2 a 5 palabras · nombre de la categoría al centro · objetos repetidos en portada y cierre
+EVITA: objetos de adorno sin relación con su acción; acciones largas; íconos o emojis; marcas visibles; confundirla con F20 (allí son 20 o más señales sueltas sin orden).
+```
+
+> OJO: esta ficha lleva más de ~25 palabras por slide. Los modelos de imagen fallan tildes y listas largas: usa la VARIANTE C (fondo sin texto) y pon el texto con la opción HTML.
+
+### 1 · Guion (cualquier chat)
+```
+Arma un carrusel «tema al centro, objetos alrededor» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN].
+Divide el tema en [N] categorías que mi clienta ya reconoce (lugares, momentos o etapas). El nombre de cada una va al centro en máximo 2 palabras.
+Por categoría dame 8 cosas que ella puede hacer hoy. Cada una: un objeto real que se pueda fotografiar + una acción de 2 a 5 palabras que se entienda sola.
+Portada: el tema en una sola frase de máximo 8 palabras (dame 3 opciones) + 8 objetos sacados de las láminas de adentro.
+Dime qué foto necesito de cada objeto: solo, con luz pareja y fondo liso, para recortarlo.
+No repitas objetos entre categorías. Sin cifras que yo no te dé.
+Cierre: «comenta [PALABRA] y te mando [REGALO]» con los objetos reunidos en un solo lugar.
+Tutea.
+```
+
+### 2 · Claude Code
+```
+hazme un carrusel tipo G75 (Tema al centro, objetos alrededor (una categoría por lámina, con 7 u 8 objetos reales y su acción)) sobre [TEMA] para [MI NICHO]
+```
+
+### 3 · HTML en Claude, ChatGPT o Gemini (texto perfecto)
+```
+Actúa como diseñadora de carruseles de Instagram. Vas a construir el carrusel en HTML para que el texto salga perfecto (tildes, eñes y listas).
+
+GUION:
+[PEGA AQUÍ EL GUION APROBADO, SLIDE POR SLIDE, con el texto exacto de cada una]
+
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 24 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: fondo liso crema en las láminas de adentro y amarillo mantequilla en portada y cierre; sin texturas, para que los objetos recortados resalten con su sombra.
+PALETA (usa SOLO estos colores): #FFF6DC = crema: fondo de las láminas de adentro · #FFDF80 = mantequilla: fondo de portada y cierre · #1D3FA8 = azul cobalto: títulos y acciones · #E8482C = coral: nombre de la categoría y palabra del CTA
+TIPOGRAFÍA:
+- título de portada: Young Serif 400, 136 px; tres líneas; la parte clave en coral
+- nombre de la categoría: Young Serif 400, 112 px; dos líneas al centro, la segunda en coral
+- acciones: Schibsted Grotesk 800, 38 px; 2 a 5 palabras, máximo dos líneas, debajo de su objeto
+- palabra del CTA: Young Serif 400, mayúsculas, 176 px; entre comillas, en coral
+PORTADA: la frase del tema grande al centro en tres líneas; 8 objetos recortados alrededor, algunos cortados por el borde; el @ debajo del título.
+SLIDES DEL MEDIO: nombre de la categoría al centro; tres objetos arriba, uno a cada lado y tres abajo, cada uno con su acción debajo; el @ bajo el título.
+CIERRE: «Comenta» + [PALABRA] enorme entre comillas + el regalo en dos líneas; abajo, los objetos reunidos en una caja y el @.
+ELEMENTOS GRÁFICOS: una categoría por lámina · 7 u 8 objetos reales recortados · acción de 2 a 5 palabras · nombre de la categoría al centro · objetos repetidos en portada y cierre
+EVITA: objetos de adorno sin relación con su acción; acciones largas; íconos o emojis; marcas visibles; confundirla con F20 (allí son 20 o más señales sueltas sin orden).
+TUS FOTOS: en el HTML pon una <img src="fotos/foto-1.jpg">, fotos/foto-2.jpg… por slide, en orden. Guarda tus fotos con esos nombres, en una carpeta fotos/ junto al archivo.
+TU PRODUCTO: pon la foto real de tu producto como <img src="fotos/producto.jpg"> y las variaciones como fotos/idea-1.jpg, fotos/idea-2.jpg… No las redibujes con CSS.
+
+CÓMO LO ENTREGAS:
+- UN solo archivo HTML. Cada slide es un <section class="slide"> de exactamente 1080×1350 px, uno debajo del otro, overflow hidden.
+- Fuentes de Google Fonts con <link>; nunca -apple-system ni fuentes del sistema.
+- Ningún texto puede salirse del slide ni quedar a menos de 24 px del borde. Si no cabe, acorta el texto: no bajes la letra por debajo de 36 px.
+- Arriba de todo, un botón "Descargar PNG" que use html2canvas (https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js) con scale: 2 y baje cada slide como slide-01.png, slide-02.png…
+- Tutea en todo el texto.
+Muéstrame el resultado en la vista previa (Canvas/Artifacts) y dime qué slide te costó más encajar.
+(Para bajar los PNG: descarga el archivo .html y ábrelo con doble clic en tu navegador; dentro de la vista previa del chat el botón puede no descargar.)
+```
+
+### 4 · Gemini (Nano Banana)
+**A · Con tus fotos (las adjuntas en el mismo mensaje)**
+```
+Genera la PORTADA de un carrusel de Instagram.
+Texto exacto, tal cual, con sus tildes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~2% a los lados y nada importante en el 9% de abajo.
+FONDO: fondo liso crema en las láminas de adentro y amarillo mantequilla en portada y cierre; sin texturas, para que los objetos recortados resalten con su sombra.
+PALETA (usa SOLO estos colores): #FFF6DC = crema: fondo de las láminas de adentro · #FFDF80 = mantequilla: fondo de portada y cierre · #1D3FA8 = azul cobalto: títulos y acciones · #E8482C = coral: nombre de la categoría y palabra del CTA
+TIPOGRAFÍA:
+- título de portada: estilo Young Serif (400), letra de ~10% del alto; tres líneas; la parte clave en coral
+- nombre de la categoría: estilo Young Serif (400), letra de ~8% del alto; dos líneas al centro, la segunda en coral
+- acciones: estilo Schibsted Grotesk (800), letra de ~3% del alto; 2 a 5 palabras, máximo dos líneas, debajo de su objeto
+- palabra del CTA: estilo Young Serif (400), mayúsculas, letra de ~13% del alto; entre comillas, en coral
+COMPOSICIÓN DE ESTA SLIDE: la frase del tema grande al centro en tres líneas; 8 objetos recortados alrededor, algunos cortados por el borde; el @ debajo del título.
+ELEMENTOS GRÁFICOS: una categoría por lámina · 7 u 8 objetos reales recortados · acción de 2 a 5 palabras · nombre de la categoría al centro · objetos repetidos en portada y cierre
+EVITA: objetos de adorno sin relación con su acción; acciones largas; íconos o emojis; marcas visibles; confundirla con F20 (allí son 20 o más señales sueltas sin orden).
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+El texto debe verse nítido, sin letras inventadas ni palabras extra. Nada de marcas de agua.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**B · Con tu marca**
+```
+Genera la PORTADA de un carrusel de Instagram, imagen vertical 4:5, con MI marca en lugar de esta paleta.
+Mis colores: [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex]. Mi tipografía: [nombre o "sans ultra bold" / "serif elegante" / "manuscrita"].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+Mantén esta composición y cambia solo colores y letra:
+FONDO: fondo liso crema en las láminas de adentro y amarillo mantequilla en portada y cierre; sin texturas, para que los objetos recortados resalten con su sombra.
+COMPOSICIÓN: la frase del tema grande al centro en tres líneas; 8 objetos recortados alrededor, algunos cortados por el borde; el @ debajo del título.
+ELEMENTOS: una categoría por lámina · 7 u 8 objetos reales recortados · acción de 2 a 5 palabras · nombre de la categoría al centro · objetos repetidos en portada y cierre
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (fondo liso crema en las láminas de adentro y amarillo mantequilla en portada y cierre; sin texturas, para que los objetos recortados resalten con su sombra.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Perfecto. Ahora la slide [N] con EXACTAMENTE el mismo estilo, paleta, tipografía y márgenes que la imagen anterior. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición de esta slide: nombre de la categoría al centro; tres objetos arriba, uno a cada lado y tres abajo, cada uno con su acción debajo; el @ bajo el título.
+(Si es la última slide, la composición es: «Comenta» + [PALABRA] enorme entre comillas + el regalo en dos líneas; abajo, los objetos reunidos en una caja y el @.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+En la última imagen, corrige SOLO esta palabra: "[palabra mal escrita]" → "[palabra correcta]". No cambies nada más.
+```
+
+### 5 · ChatGPT (Imágenes)
+**A · Con tus fotos (las adjuntas en el mismo mensaje)**
+```
+Crea la imagen de la PORTADA de un carrusel de Instagram.
+Escribe este texto EXACTO, respetando tildes y eñes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~2% a los lados y nada importante en el 9% de abajo.
+FONDO: fondo liso crema en las láminas de adentro y amarillo mantequilla en portada y cierre; sin texturas, para que los objetos recortados resalten con su sombra.
+PALETA (usa SOLO estos colores): #FFF6DC = crema: fondo de las láminas de adentro · #FFDF80 = mantequilla: fondo de portada y cierre · #1D3FA8 = azul cobalto: títulos y acciones · #E8482C = coral: nombre de la categoría y palabra del CTA
+TIPOGRAFÍA:
+- título de portada: estilo Young Serif (400), letra de ~10% del alto; tres líneas; la parte clave en coral
+- nombre de la categoría: estilo Young Serif (400), letra de ~8% del alto; dos líneas al centro, la segunda en coral
+- acciones: estilo Schibsted Grotesk (800), letra de ~3% del alto; 2 a 5 palabras, máximo dos líneas, debajo de su objeto
+- palabra del CTA: estilo Young Serif (400), mayúsculas, letra de ~13% del alto; entre comillas, en coral
+COMPOSICIÓN DE ESTA SLIDE: la frase del tema grande al centro en tres líneas; 8 objetos recortados alrededor, algunos cortados por el borde; el @ debajo del título.
+ELEMENTOS GRÁFICOS: una categoría por lámina · 7 u 8 objetos reales recortados · acción de 2 a 5 palabras · nombre de la categoría al centro · objetos repetidos en portada y cierre
+EVITA: objetos de adorno sin relación con su acción; acciones largas; íconos o emojis; marcas visibles; confundirla con F20 (allí son 20 o más señales sueltas sin orden).
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Antes de generar, repíteme en una línea el texto que vas a escribir para confirmar que está bien.
+```
+**B · Con tu marca**
+```
+Crea la PORTADA de un carrusel de Instagram, vertical 4:5, con esta composición pero con MI identidad:
+colores [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex] y tipografía [descripción].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+FONDO: fondo liso crema en las láminas de adentro y amarillo mantequilla en portada y cierre; sin texturas, para que los objetos recortados resalten con su sombra.
+COMPOSICIÓN: la frase del tema grande al centro en tres líneas; 8 objetos recortados alrededor, algunos cortados por el borde; el @ debajo del título.
+ELEMENTOS: una categoría por lámina · 7 u 8 objetos reales recortados · acción de 2 a 5 palabras · nombre de la categoría al centro · objetos repetidos en portada y cierre
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (fondo liso crema en las láminas de adentro y amarillo mantequilla en portada y cierre; sin texturas, para que los objetos recortados resalten con su sombra.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Ahora la slide [N]. Mismo estilo, misma paleta, misma tipografía y mismo encuadre que la imagen anterior: es una serie. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición: nombre de la categoría al centro; tres objetos arriba, uno a cada lado y tres abajo, cada uno con su acción debajo; el @ bajo el título.
+(Si es la última slide, la composición es: «Comenta» + [PALABRA] enorme entre comillas + el regalo en dos líneas; abajo, los objetos reunidos en una caja y el @.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+Edita la imagen anterior: cambia únicamente "[palabra mal escrita]" por "[palabra correcta]", con la misma letra y el mismo tamaño. Todo lo demás igual.
+```
+
+---
+
+## G76 · Diálogo en una sola escena (dos personas, el mismo escenario y un intercambio por lámina)
+
+**Ejemplo:** @hormozi · https://www.instagram.com/p/DgeAajJCD24/ · 48.558 likes · 4.972 comentarios · 11 slides (es de negocios: dos fotogramas por lámina sobre negro, uno por persona, con la frase de ella en amarillo y la de él en blanco; en la última salen los dos juntos)
+
+**Visual detallado**
+```
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 72 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: escena ilustrada fija: un estudio de imagen con pared verde petróleo lisa (ahí van las frases), perchero con ropa al centro, espejo, planta, piso de madera y alfombra rosa.
+PALETA (usa SOLO estos colores): #1F5450 = verde petróleo: pared donde van las frases · #FFF6E6 = crema: frases de la clienta · #FFC94F = amarillo: respuestas de la asesora y palabra del CTA · #8E2440 = vino: saco de la asesora y detalles · #C7B3E5 = lila: suéter de la clienta · #F2B8AE = rosa: alfombra · #3A1420 = tinta: caja del CTA
+TIPOGRAFÍA:
+- frases de portada: Gabarito 700, 70 px; entre comillas, dos líneas por persona
+- frases: Gabarito 700, 62 px; una por persona, máximo dos líneas
+- CTA: Gabarito 700 / 800, 42 px; caja oscura al pie con la palabra en amarillo
+- @: Gabarito 700, 30 px; centrado al pie
+PORTADA: la queja de ella arriba a la izquierda y la respuesta a la derecha, más grandes que en el resto; las dos de pie en la escena; el @ al pie.
+SLIDES DEL MEDIO: misma escena y mismas personas; cambian las dos frases, los gestos y el objeto del que hablan.
+CIERRE: última duda y remate; la caja del CTA «comenta [PALABRA]» ocupa el pie, sin tapar a las personas.
+ELEMENTOS GRÁFICOS: escenario idéntico en todas · dos personas fijas, cada una de su lado · un color de letra por persona · línea corta hacia quien habla · un objeto que acompaña la charla
+EVITA: párrafos; cambiar de escenario o de ropa; respuesta más arriba que la pregunta; personas reales sin permiso; confundirla con G65 (allí habla una sola persona).
+```
+
+> Cada slide lleva poco texto (máx. ~20 palabras): el modelo lo puede escribir, pero revisa tildes y eñes letra por letra antes de publicar.
+
+### 1 · Guion (cualquier chat)
+```
+Arma un carrusel «diálogo en una sola escena» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. La queja que más me repiten, con sus palabras: [FRASE REAL].
+Son dos personas: ella (mi clienta) y yo. Están en un solo lugar de mi trabajo: [LUGAR]. El lugar no cambia nunca.
+Por slide: una frase de ella y una respuesta mía, de máximo 10 palabras cada una, como se habla de verdad.
+Cada respuesta tiene que provocar la siguiente pregunta. Nada de discursos ni de regaños.
+Portada: su queja + la respuesta que menos espera (dame 3 opciones). Tiene que entenderse sin ver el resto.
+Dime en cada slide qué gesto hace cada una y qué objeto tienen en la mano.
+Cierre: su última duda, mi remate y «comenta [PALABRA] y te mando [REGALO]».
+Tutea. Si basas la charla en una clienta real, avísame que necesito su permiso.
+```
+
+### 2 · Claude Code
+```
+hazme un carrusel tipo G76 (Diálogo en una sola escena (dos personas, el mismo escenario y un intercambio por lámina)) sobre [TEMA] para [MI NICHO]
+```
+
+### 3 · HTML en Claude, ChatGPT o Gemini (texto perfecto)
+```
+Actúa como diseñadora de carruseles de Instagram. Vas a construir el carrusel en HTML para que el texto salga perfecto (tildes, eñes y listas).
+
+GUION:
+[PEGA AQUÍ EL GUION APROBADO, SLIDE POR SLIDE, con el texto exacto de cada una]
+
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 72 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: escena ilustrada fija: un estudio de imagen con pared verde petróleo lisa (ahí van las frases), perchero con ropa al centro, espejo, planta, piso de madera y alfombra rosa.
+PALETA (usa SOLO estos colores): #1F5450 = verde petróleo: pared donde van las frases · #FFF6E6 = crema: frases de la clienta · #FFC94F = amarillo: respuestas de la asesora y palabra del CTA · #8E2440 = vino: saco de la asesora y detalles · #C7B3E5 = lila: suéter de la clienta · #F2B8AE = rosa: alfombra · #3A1420 = tinta: caja del CTA
+TIPOGRAFÍA:
+- frases de portada: Gabarito 700, 70 px; entre comillas, dos líneas por persona
+- frases: Gabarito 700, 62 px; una por persona, máximo dos líneas
+- CTA: Gabarito 700 / 800, 42 px; caja oscura al pie con la palabra en amarillo
+- @: Gabarito 700, 30 px; centrado al pie
+PORTADA: la queja de ella arriba a la izquierda y la respuesta a la derecha, más grandes que en el resto; las dos de pie en la escena; el @ al pie.
+SLIDES DEL MEDIO: misma escena y mismas personas; cambian las dos frases, los gestos y el objeto del que hablan.
+CIERRE: última duda y remate; la caja del CTA «comenta [PALABRA]» ocupa el pie, sin tapar a las personas.
+ELEMENTOS GRÁFICOS: escenario idéntico en todas · dos personas fijas, cada una de su lado · un color de letra por persona · línea corta hacia quien habla · un objeto que acompaña la charla
+EVITA: párrafos; cambiar de escenario o de ropa; respuesta más arriba que la pregunta; personas reales sin permiso; confundirla con G65 (allí habla una sola persona).
+
+CÓMO LO ENTREGAS:
+- UN solo archivo HTML. Cada slide es un <section class="slide"> de exactamente 1080×1350 px, uno debajo del otro, overflow hidden.
+- Fuentes de Google Fonts con <link>; nunca -apple-system ni fuentes del sistema.
+- Ningún texto puede salirse del slide ni quedar a menos de 72 px del borde. Si no cabe, acorta el texto: no bajes la letra por debajo de 36 px.
+- Arriba de todo, un botón "Descargar PNG" que use html2canvas (https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js) con scale: 2 y baje cada slide como slide-01.png, slide-02.png…
+- Tutea en todo el texto.
+Muéstrame el resultado en la vista previa (Canvas/Artifacts) y dime qué slide te costó más encajar.
+(Para bajar los PNG: descarga el archivo .html y ábrelo con doble clic en tu navegador; dentro de la vista previa del chat el botón puede no descargar.)
+```
+
+### 4 · Gemini (Nano Banana)
+**A · Desde la descripción (el prompt se sostiene solo: no adjuntas nada)**
+```
+Genera la PORTADA de un carrusel de Instagram.
+Texto exacto, tal cual, con sus tildes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~7% a los lados y nada importante en el 9% de abajo.
+FONDO: escena ilustrada fija: un estudio de imagen con pared verde petróleo lisa (ahí van las frases), perchero con ropa al centro, espejo, planta, piso de madera y alfombra rosa.
+PALETA (usa SOLO estos colores): #1F5450 = verde petróleo: pared donde van las frases · #FFF6E6 = crema: frases de la clienta · #FFC94F = amarillo: respuestas de la asesora y palabra del CTA · #8E2440 = vino: saco de la asesora y detalles · #C7B3E5 = lila: suéter de la clienta · #F2B8AE = rosa: alfombra · #3A1420 = tinta: caja del CTA
+TIPOGRAFÍA:
+- frases de portada: estilo Gabarito (700), letra de ~5% del alto; entre comillas, dos líneas por persona
+- frases: estilo Gabarito (700), letra de ~5% del alto; una por persona, máximo dos líneas
+- CTA: estilo Gabarito (700 / 800), letra de ~3% del alto; caja oscura al pie con la palabra en amarillo
+- @: estilo Gabarito (700), letra de ~2% del alto; centrado al pie
+COMPOSICIÓN DE ESTA SLIDE: la queja de ella arriba a la izquierda y la respuesta a la derecha, más grandes que en el resto; las dos de pie en la escena; el @ al pie.
+ELEMENTOS GRÁFICOS: escenario idéntico en todas · dos personas fijas, cada una de su lado · un color de letra por persona · línea corta hacia quien habla · un objeto que acompaña la charla
+EVITA: párrafos; cambiar de escenario o de ropa; respuesta más arriba que la pregunta; personas reales sin permiso; confundirla con G65 (allí habla una sola persona).
+El texto debe verse nítido, sin letras inventadas ni palabras extra. Nada de marcas de agua.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**B · Con tu marca**
+```
+Genera la PORTADA de un carrusel de Instagram, imagen vertical 4:5, con MI marca en lugar de esta paleta.
+Mis colores: [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex]. Mi tipografía: [nombre o "sans ultra bold" / "serif elegante" / "manuscrita"].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+Mantén esta composición y cambia solo colores y letra:
+FONDO: escena ilustrada fija: un estudio de imagen con pared verde petróleo lisa (ahí van las frases), perchero con ropa al centro, espejo, planta, piso de madera y alfombra rosa.
+COMPOSICIÓN: la queja de ella arriba a la izquierda y la respuesta a la derecha, más grandes que en el resto; las dos de pie en la escena; el @ al pie.
+ELEMENTOS: escenario idéntico en todas · dos personas fijas, cada una de su lado · un color de letra por persona · línea corta hacia quien habla · un objeto que acompaña la charla
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (escena ilustrada fija: un estudio de imagen con pared verde petróleo lisa (ahí van las frases), perchero con ropa al centro, espejo, planta, piso de madera y alfombra rosa.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Perfecto. Ahora la slide [N] con EXACTAMENTE el mismo estilo, paleta, tipografía y márgenes que la imagen anterior. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición de esta slide: misma escena y mismas personas; cambian las dos frases, los gestos y el objeto del que hablan.
+(Si es la última slide, la composición es: última duda y remate; la caja del CTA «comenta [PALABRA]» ocupa el pie, sin tapar a las personas.)
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+En la última imagen, corrige SOLO esta palabra: "[palabra mal escrita]" → "[palabra correcta]". No cambies nada más.
+```
+
+### 5 · ChatGPT (Imágenes)
+**A · Desde la descripción (el prompt se sostiene solo: no adjuntas nada)**
+```
+Crea la imagen de la PORTADA de un carrusel de Instagram.
+Escribe este texto EXACTO, respetando tildes y eñes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~7% a los lados y nada importante en el 9% de abajo.
+FONDO: escena ilustrada fija: un estudio de imagen con pared verde petróleo lisa (ahí van las frases), perchero con ropa al centro, espejo, planta, piso de madera y alfombra rosa.
+PALETA (usa SOLO estos colores): #1F5450 = verde petróleo: pared donde van las frases · #FFF6E6 = crema: frases de la clienta · #FFC94F = amarillo: respuestas de la asesora y palabra del CTA · #8E2440 = vino: saco de la asesora y detalles · #C7B3E5 = lila: suéter de la clienta · #F2B8AE = rosa: alfombra · #3A1420 = tinta: caja del CTA
+TIPOGRAFÍA:
+- frases de portada: estilo Gabarito (700), letra de ~5% del alto; entre comillas, dos líneas por persona
+- frases: estilo Gabarito (700), letra de ~5% del alto; una por persona, máximo dos líneas
+- CTA: estilo Gabarito (700 / 800), letra de ~3% del alto; caja oscura al pie con la palabra en amarillo
+- @: estilo Gabarito (700), letra de ~2% del alto; centrado al pie
+COMPOSICIÓN DE ESTA SLIDE: la queja de ella arriba a la izquierda y la respuesta a la derecha, más grandes que en el resto; las dos de pie en la escena; el @ al pie.
+ELEMENTOS GRÁFICOS: escenario idéntico en todas · dos personas fijas, cada una de su lado · un color de letra por persona · línea corta hacia quien habla · un objeto que acompaña la charla
+EVITA: párrafos; cambiar de escenario o de ropa; respuesta más arriba que la pregunta; personas reales sin permiso; confundirla con G65 (allí habla una sola persona).
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Antes de generar, repíteme en una línea el texto que vas a escribir para confirmar que está bien.
+```
+**B · Con tu marca**
+```
+Crea la PORTADA de un carrusel de Instagram, vertical 4:5, con esta composición pero con MI identidad:
+colores [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex] y tipografía [descripción].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+FONDO: escena ilustrada fija: un estudio de imagen con pared verde petróleo lisa (ahí van las frases), perchero con ropa al centro, espejo, planta, piso de madera y alfombra rosa.
+COMPOSICIÓN: la queja de ella arriba a la izquierda y la respuesta a la derecha, más grandes que en el resto; las dos de pie en la escena; el @ al pie.
+ELEMENTOS: escenario idéntico en todas · dos personas fijas, cada una de su lado · un color de letra por persona · línea corta hacia quien habla · un objeto que acompaña la charla
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (escena ilustrada fija: un estudio de imagen con pared verde petróleo lisa (ahí van las frases), perchero con ropa al centro, espejo, planta, piso de madera y alfombra rosa.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Ahora la slide [N]. Mismo estilo, misma paleta, misma tipografía y mismo encuadre que la imagen anterior: es una serie. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición: misma escena y mismas personas; cambian las dos frases, los gestos y el objeto del que hablan.
+(Si es la última slide, la composición es: última duda y remate; la caja del CTA «comenta [PALABRA]» ocupa el pie, sin tapar a las personas.)
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+Edita la imagen anterior: cambia únicamente "[palabra mal escrita]" por "[palabra correcta]", con la misma letra y el mismo tamaño. Todo lo demás igual.
+```
+
+---
+
+## G77 · Una metáfora dibujada que avanza (el problema es un objeto que cambia de estado hasta que se puede cruzar)
+
+**Ejemplo:** @hormozi · https://www.instagram.com/p/DgTmcIHiMF9/ · 5.206 likes · 800 comentarios · 10 slides (es de anuncios: un muñeco de palitos frente a un muro de ladrillos; choca, lo rompe y sigue con las tres causas; texto negro con palabras en morado sobre blanco)
+
+**Visual detallado**
+```
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 76 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: fondo liso rosa claro con lunares muy suaves y una franja de piso más oscura; una línea de piso recta une todas las láminas.
+PALETA (usa SOLO estos colores): #FFD9DC = rosa claro: fondo · #F9B7BE = rosa: piso · #3B1A1E = chocolate: texto, contornos y caja del CTA · #C9203F = cereza: parte clave del título y pañuelo del personaje · #7CC6B5 = pistacho: blusa y cajas · #FFC857 = vainilla: cajas y palabra del CTA · #E8456B = frambuesa: cajas
+TIPOGRAFÍA:
+- título de portada: Baloo 2 800, 104 px; cuatro líneas; el nombre del objeto en cereza
+- título: Baloo 2 800, 80 px; dos líneas; la segunda en cereza
+- idea: Nunito 700 / 900, 42 px; 1 o 2 frases; la clave en cereza
+- CTA: Nunito 800 / 900, 42 px; caja chocolate con la palabra en vainilla
+PORTADA: título a la izquierda en cuatro líneas; el objeto-problema a la derecha, más alto que el personaje, que lo mira preocupado; el @ al pie.
+SLIDES DEL MEDIO: título y una idea arriba; abajo el personaje en acción y el objeto en su nuevo estado (se cae, se desarma).
+CIERRE: el objeto ya sirve para pasar y el personaje lo cruza; remate en dos líneas y caja del CTA «comenta [PALABRA]».
+ELEMENTOS GRÁFICOS: una sola metáfora · el objeto cambia de estado en cada lámina · personaje idéntico (misma ropa y peinado) · línea de piso continua · contorno oscuro y color plano
+EVITA: cambiar de metáfora a mitad de camino; dibujo de adorno; personaje distinto en cada lámina; memes o mascotas ajenas; confundirla con G62 (allí es una anécdota en viñetas).
+```
+
+> OJO: esta ficha lleva más de ~25 palabras por slide. Los modelos de imagen fallan tildes y listas largas: usa la VARIANTE C (fondo sin texto) y pon el texto con la opción HTML.
+
+### 1 · Guion (cualquier chat)
+```
+Arma un carrusel «metáfora dibujada que avanza» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. El problema que frena a mi clienta: [PROBLEMA]. La causa real, según mi experiencia: [CAUSA]. Lo que le recomiendo: [SOLUCIÓN].
+Primero dame 3 objetos que podrían SER ese problema. Cada uno tiene que poder estorbar, romperse o desarmarse, y al final servir para pasar. Elige el mejor y dime por qué.
+Con ese objeto escribe: portada (nombre del objeto + a quién frena, máximo 9 palabras), choque (lo que intenta y no alcanza), desarme (una causa y su solución por slide) y cruce (el mismo objeto ya le sirve).
+Por slide: título de máximo 7 palabras + una idea de 1 o 2 frases + qué se ve en el dibujo: dónde está el personaje, qué hace y en qué estado está el objeto.
+El personaje es siempre el mismo: [CÓMO ES, QUÉ ROPA O HERRAMIENTA LO IDENTIFICA].
+Sin cifras que yo no te dé.
+Cierre: el remate en una frase + «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+
+### 2 · Claude Code
+```
+hazme un carrusel tipo G77 (Una metáfora dibujada que avanza (el problema es un objeto que cambia de estado hasta que se puede cruzar)) sobre [TEMA] para [MI NICHO]
+```
+
+### 3 · HTML en Claude, ChatGPT o Gemini (texto perfecto)
+```
+Actúa como diseñadora de carruseles de Instagram. Vas a construir el carrusel en HTML para que el texto salga perfecto (tildes, eñes y listas).
+
+GUION:
+[PEGA AQUÍ EL GUION APROBADO, SLIDE POR SLIDE, con el texto exacto de cada una]
+
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 76 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: fondo liso rosa claro con lunares muy suaves y una franja de piso más oscura; una línea de piso recta une todas las láminas.
+PALETA (usa SOLO estos colores): #FFD9DC = rosa claro: fondo · #F9B7BE = rosa: piso · #3B1A1E = chocolate: texto, contornos y caja del CTA · #C9203F = cereza: parte clave del título y pañuelo del personaje · #7CC6B5 = pistacho: blusa y cajas · #FFC857 = vainilla: cajas y palabra del CTA · #E8456B = frambuesa: cajas
+TIPOGRAFÍA:
+- título de portada: Baloo 2 800, 104 px; cuatro líneas; el nombre del objeto en cereza
+- título: Baloo 2 800, 80 px; dos líneas; la segunda en cereza
+- idea: Nunito 700 / 900, 42 px; 1 o 2 frases; la clave en cereza
+- CTA: Nunito 800 / 900, 42 px; caja chocolate con la palabra en vainilla
+PORTADA: título a la izquierda en cuatro líneas; el objeto-problema a la derecha, más alto que el personaje, que lo mira preocupado; el @ al pie.
+SLIDES DEL MEDIO: título y una idea arriba; abajo el personaje en acción y el objeto en su nuevo estado (se cae, se desarma).
+CIERRE: el objeto ya sirve para pasar y el personaje lo cruza; remate en dos líneas y caja del CTA «comenta [PALABRA]».
+ELEMENTOS GRÁFICOS: una sola metáfora · el objeto cambia de estado en cada lámina · personaje idéntico (misma ropa y peinado) · línea de piso continua · contorno oscuro y color plano
+EVITA: cambiar de metáfora a mitad de camino; dibujo de adorno; personaje distinto en cada lámina; memes o mascotas ajenas; confundirla con G62 (allí es una anécdota en viñetas).
+
+CÓMO LO ENTREGAS:
+- UN solo archivo HTML. Cada slide es un <section class="slide"> de exactamente 1080×1350 px, uno debajo del otro, overflow hidden.
+- Fuentes de Google Fonts con <link>; nunca -apple-system ni fuentes del sistema.
+- Ningún texto puede salirse del slide ni quedar a menos de 76 px del borde. Si no cabe, acorta el texto: no bajes la letra por debajo de 36 px.
+- Arriba de todo, un botón "Descargar PNG" que use html2canvas (https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js) con scale: 2 y baje cada slide como slide-01.png, slide-02.png…
+- Tutea en todo el texto.
+Muéstrame el resultado en la vista previa (Canvas/Artifacts) y dime qué slide te costó más encajar.
+(Para bajar los PNG: descarga el archivo .html y ábrelo con doble clic en tu navegador; dentro de la vista previa del chat el botón puede no descargar.)
+```
+
+### 4 · Gemini (Nano Banana)
+**A · Desde la descripción (el prompt se sostiene solo: no adjuntas nada)**
+```
+Genera la PORTADA de un carrusel de Instagram.
+Texto exacto, tal cual, con sus tildes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~7% a los lados y nada importante en el 9% de abajo.
+FONDO: fondo liso rosa claro con lunares muy suaves y una franja de piso más oscura; una línea de piso recta une todas las láminas.
+PALETA (usa SOLO estos colores): #FFD9DC = rosa claro: fondo · #F9B7BE = rosa: piso · #3B1A1E = chocolate: texto, contornos y caja del CTA · #C9203F = cereza: parte clave del título y pañuelo del personaje · #7CC6B5 = pistacho: blusa y cajas · #FFC857 = vainilla: cajas y palabra del CTA · #E8456B = frambuesa: cajas
+TIPOGRAFÍA:
+- título de portada: estilo Baloo 2 (800), letra de ~8% del alto; cuatro líneas; el nombre del objeto en cereza
+- título: estilo Baloo 2 (800), letra de ~6% del alto; dos líneas; la segunda en cereza
+- idea: estilo Nunito (700 / 900), letra de ~3% del alto; 1 o 2 frases; la clave en cereza
+- CTA: estilo Nunito (800 / 900), letra de ~3% del alto; caja chocolate con la palabra en vainilla
+COMPOSICIÓN DE ESTA SLIDE: título a la izquierda en cuatro líneas; el objeto-problema a la derecha, más alto que el personaje, que lo mira preocupado; el @ al pie.
+ELEMENTOS GRÁFICOS: una sola metáfora · el objeto cambia de estado en cada lámina · personaje idéntico (misma ropa y peinado) · línea de piso continua · contorno oscuro y color plano
+EVITA: cambiar de metáfora a mitad de camino; dibujo de adorno; personaje distinto en cada lámina; memes o mascotas ajenas; confundirla con G62 (allí es una anécdota en viñetas).
+El texto debe verse nítido, sin letras inventadas ni palabras extra. Nada de marcas de agua.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**B · Con tu marca**
+```
+Genera la PORTADA de un carrusel de Instagram, imagen vertical 4:5, con MI marca en lugar de esta paleta.
+Mis colores: [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex]. Mi tipografía: [nombre o "sans ultra bold" / "serif elegante" / "manuscrita"].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+Mantén esta composición y cambia solo colores y letra:
+FONDO: fondo liso rosa claro con lunares muy suaves y una franja de piso más oscura; una línea de piso recta une todas las láminas.
+COMPOSICIÓN: título a la izquierda en cuatro líneas; el objeto-problema a la derecha, más alto que el personaje, que lo mira preocupado; el @ al pie.
+ELEMENTOS: una sola metáfora · el objeto cambia de estado en cada lámina · personaje idéntico (misma ropa y peinado) · línea de piso continua · contorno oscuro y color plano
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (fondo liso rosa claro con lunares muy suaves y una franja de piso más oscura; una línea de piso recta une todas las láminas.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Perfecto. Ahora la slide [N] con EXACTAMENTE el mismo estilo, paleta, tipografía y márgenes que la imagen anterior. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición de esta slide: título y una idea arriba; abajo el personaje en acción y el objeto en su nuevo estado (se cae, se desarma).
+(Si es la última slide, la composición es: el objeto ya sirve para pasar y el personaje lo cruza; remate en dos líneas y caja del CTA «comenta [PALABRA]».)
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+En la última imagen, corrige SOLO esta palabra: "[palabra mal escrita]" → "[palabra correcta]". No cambies nada más.
+```
+
+### 5 · ChatGPT (Imágenes)
+**A · Desde la descripción (el prompt se sostiene solo: no adjuntas nada)**
+```
+Crea la imagen de la PORTADA de un carrusel de Instagram.
+Escribe este texto EXACTO, respetando tildes y eñes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~7% a los lados y nada importante en el 9% de abajo.
+FONDO: fondo liso rosa claro con lunares muy suaves y una franja de piso más oscura; una línea de piso recta une todas las láminas.
+PALETA (usa SOLO estos colores): #FFD9DC = rosa claro: fondo · #F9B7BE = rosa: piso · #3B1A1E = chocolate: texto, contornos y caja del CTA · #C9203F = cereza: parte clave del título y pañuelo del personaje · #7CC6B5 = pistacho: blusa y cajas · #FFC857 = vainilla: cajas y palabra del CTA · #E8456B = frambuesa: cajas
+TIPOGRAFÍA:
+- título de portada: estilo Baloo 2 (800), letra de ~8% del alto; cuatro líneas; el nombre del objeto en cereza
+- título: estilo Baloo 2 (800), letra de ~6% del alto; dos líneas; la segunda en cereza
+- idea: estilo Nunito (700 / 900), letra de ~3% del alto; 1 o 2 frases; la clave en cereza
+- CTA: estilo Nunito (800 / 900), letra de ~3% del alto; caja chocolate con la palabra en vainilla
+COMPOSICIÓN DE ESTA SLIDE: título a la izquierda en cuatro líneas; el objeto-problema a la derecha, más alto que el personaje, que lo mira preocupado; el @ al pie.
+ELEMENTOS GRÁFICOS: una sola metáfora · el objeto cambia de estado en cada lámina · personaje idéntico (misma ropa y peinado) · línea de piso continua · contorno oscuro y color plano
+EVITA: cambiar de metáfora a mitad de camino; dibujo de adorno; personaje distinto en cada lámina; memes o mascotas ajenas; confundirla con G62 (allí es una anécdota en viñetas).
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Antes de generar, repíteme en una línea el texto que vas a escribir para confirmar que está bien.
+```
+**B · Con tu marca**
+```
+Crea la PORTADA de un carrusel de Instagram, vertical 4:5, con esta composición pero con MI identidad:
+colores [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex] y tipografía [descripción].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+FONDO: fondo liso rosa claro con lunares muy suaves y una franja de piso más oscura; una línea de piso recta une todas las láminas.
+COMPOSICIÓN: título a la izquierda en cuatro líneas; el objeto-problema a la derecha, más alto que el personaje, que lo mira preocupado; el @ al pie.
+ELEMENTOS: una sola metáfora · el objeto cambia de estado en cada lámina · personaje idéntico (misma ropa y peinado) · línea de piso continua · contorno oscuro y color plano
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (fondo liso rosa claro con lunares muy suaves y una franja de piso más oscura; una línea de piso recta une todas las láminas.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Ahora la slide [N]. Mismo estilo, misma paleta, misma tipografía y mismo encuadre que la imagen anterior: es una serie. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición: título y una idea arriba; abajo el personaje en acción y el objeto en su nuevo estado (se cae, se desarma).
+(Si es la última slide, la composición es: el objeto ya sirve para pasar y el personaje lo cruza; remate en dos líneas y caja del CTA «comenta [PALABRA]».)
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+Edita la imagen anterior: cambia únicamente "[palabra mal escrita]" por "[palabra correcta]", con la misma letra y el mismo tamaño. Todo lo demás igual.
+```
+
+---
+
+## G78 · Un día por horas (tu vida arriba, el trabajo hecho abajo)
+
+**Ejemplo:** @claudeai · https://www.instagram.com/p/Dg-l1zVGoBM/ · 9.716 likes · 233 comentarios · 7 slides (es de una aplicación: cada lámina parte en dos una hora del día, arriba una foto cotidiana («mientras paseas al perro…») y abajo lo que la herramienta dejó hecho, con un aviso en pantalla; una cinta naranja une todas las láminas)
+
+**Visual detallado**
+```
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 90 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: portada con foto a sangre; en las demás, foto cotidiana en la mitad de arriba (680 px; 470 en el cierre) y un color liso claro abajo. La hora va en una placa justo sobre el corte y una cinta gruesa del color de tu marca cruza de lámina a lámina.
+PALETA (usa SOLO estos colores): #D9EDE4 = menta: fondo de la mitad de abajo · #12383B = pino: tinta, placa de la hora y globo de respuesta · #F2B21B = sol: la cinta y los números de la hora · #E4573D = coral: caja del CTA · #FFFDF7 = blanco cálido: tarjetas y frase sobre la foto
+TIPOGRAFÍA:
+- tu vida (sobre la foto): Gloock 400, 88 px; «Mientras…» con puntos suspensivos; 124 px en la portada
+- el trabajo hecho: Gloock 400, 66 px; una frase, máximo 9 palabras
+- la hora: Figtree 900, 58 px; en una placa sobre el corte
+- tarjeta y CTA: Figtree 500 / 800, 38 px; título de 42 px y texto de 37 px o más; el CTA va a 43 px
+PORTADA: foto a sangre con velo, título grande al centro, dos avisos de tareas hechas arriba, la cinta abajo saliendo por la derecha y un rótulo con el rango de horas.
+SLIDES DEL MEDIO: mitad de arriba: foto + «Mientras…»; en el corte, la hora; abajo: la frase del trabajo hecho y una tarjeta de prueba. La cinta entra y sale a la misma altura que en la lámina vecina.
+CIERRE: la última hora con la foto más baja (470 px), la frase, un chat de dos mensajes y la caja del CTA.
+ELEMENTOS GRÁFICOS: una hora por lámina, en orden · arriba tu vida, abajo el trabajo · una tarjeta que prueba cada tarea · una cinta continua entre láminas
+EVITA: poner trabajo en las dos mitades; tarjetas vagas; la cinta encima del texto o que no empalma; confundirla con G21 (la semana en papel).
+```
+
+> OJO: esta ficha lleva más de ~25 palabras por slide. Los modelos de imagen fallan tildes y listas largas: usa la VARIANTE C (fondo sin texto) y pon el texto con la opción HTML.
+
+### 1 · Guion (cualquier chat)
+```
+Arma un carrusel «un día por horas» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. Lo que hago por mi clienta en un día normal: [LISTA DE TAREAS REALES].
+Elige [N] horas en orden, de la mañana a la noche. Por cada hora dame:
+- arriba: «Mientras [algo agradable de su vida]…» (máximo 6 palabras) y qué foto poner;
+- abajo: el trabajo que quedó hecho a esa hora, en una frase de máximo 9 palabras;
+- la tarjeta que lo prueba: un aviso, una lista de 3 cosas marcadas o un chat de 2 mensajes, con detalles concretos.
+Portada: «Un día de [LO QUE CUIDO] sin que tú lo atiendas» (dame 3 opciones de máximo 9 palabras) + dos avisos cortos de tareas hechas.
+Usa solo tareas que yo te di. Sin cifras que yo no te dé.
+Cierre: la última hora del día + «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+
+### 2 · Claude Code
+```
+hazme un carrusel tipo G78 (Un día por horas (tu vida arriba, el trabajo hecho abajo)) sobre [TEMA] para [MI NICHO]
+```
+
+### 3 · HTML en Claude, ChatGPT o Gemini (texto perfecto)
+```
+Actúa como diseñadora de carruseles de Instagram. Vas a construir el carrusel en HTML para que el texto salga perfecto (tildes, eñes y listas).
+
+GUION:
+[PEGA AQUÍ EL GUION APROBADO, SLIDE POR SLIDE, con el texto exacto de cada una]
+
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 90 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: portada con foto a sangre; en las demás, foto cotidiana en la mitad de arriba (680 px; 470 en el cierre) y un color liso claro abajo. La hora va en una placa justo sobre el corte y una cinta gruesa del color de tu marca cruza de lámina a lámina.
+PALETA (usa SOLO estos colores): #D9EDE4 = menta: fondo de la mitad de abajo · #12383B = pino: tinta, placa de la hora y globo de respuesta · #F2B21B = sol: la cinta y los números de la hora · #E4573D = coral: caja del CTA · #FFFDF7 = blanco cálido: tarjetas y frase sobre la foto
+TIPOGRAFÍA:
+- tu vida (sobre la foto): Gloock 400, 88 px; «Mientras…» con puntos suspensivos; 124 px en la portada
+- el trabajo hecho: Gloock 400, 66 px; una frase, máximo 9 palabras
+- la hora: Figtree 900, 58 px; en una placa sobre el corte
+- tarjeta y CTA: Figtree 500 / 800, 38 px; título de 42 px y texto de 37 px o más; el CTA va a 43 px
+PORTADA: foto a sangre con velo, título grande al centro, dos avisos de tareas hechas arriba, la cinta abajo saliendo por la derecha y un rótulo con el rango de horas.
+SLIDES DEL MEDIO: mitad de arriba: foto + «Mientras…»; en el corte, la hora; abajo: la frase del trabajo hecho y una tarjeta de prueba. La cinta entra y sale a la misma altura que en la lámina vecina.
+CIERRE: la última hora con la foto más baja (470 px), la frase, un chat de dos mensajes y la caja del CTA.
+ELEMENTOS GRÁFICOS: una hora por lámina, en orden · arriba tu vida, abajo el trabajo · una tarjeta que prueba cada tarea · una cinta continua entre láminas
+EVITA: poner trabajo en las dos mitades; tarjetas vagas; la cinta encima del texto o que no empalma; confundirla con G21 (la semana en papel).
+TUS FOTOS: en el HTML pon una <img src="fotos/foto-1.jpg">, fotos/foto-2.jpg… por slide, en orden. Guarda tus fotos con esos nombres, en una carpeta fotos/ junto al archivo.
+TU CAPTURA: deja un <img> para tu captura real y cópiala tal cual; no la redibujes con CSS.
+
+CÓMO LO ENTREGAS:
+- UN solo archivo HTML. Cada slide es un <section class="slide"> de exactamente 1080×1350 px, uno debajo del otro, overflow hidden.
+- Fuentes de Google Fonts con <link>; nunca -apple-system ni fuentes del sistema.
+- Ningún texto puede salirse del slide ni quedar a menos de 90 px del borde. Si no cabe, acorta el texto: no bajes la letra por debajo de 36 px.
+- Arriba de todo, un botón "Descargar PNG" que use html2canvas (https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js) con scale: 2 y baje cada slide como slide-01.png, slide-02.png…
+- Tutea en todo el texto.
+Muéstrame el resultado en la vista previa (Canvas/Artifacts) y dime qué slide te costó más encajar.
+(Para bajar los PNG: descarga el archivo .html y ábrelo con doble clic en tu navegador; dentro de la vista previa del chat el botón puede no descargar.)
+```
+
+### 4 · Gemini (Nano Banana)
+**A · Con tus fotos y tu captura (las adjuntas en el mismo mensaje)**
+```
+Genera la PORTADA de un carrusel de Instagram.
+Texto exacto, tal cual, con sus tildes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~8% a los lados y nada importante en el 9% de abajo.
+FONDO: portada con foto a sangre; en las demás, foto cotidiana en la mitad de arriba (680 px; 470 en el cierre) y un color liso claro abajo. La hora va en una placa justo sobre el corte y una cinta gruesa del color de tu marca cruza de lámina a lámina.
+PALETA (usa SOLO estos colores): #D9EDE4 = menta: fondo de la mitad de abajo · #12383B = pino: tinta, placa de la hora y globo de respuesta · #F2B21B = sol: la cinta y los números de la hora · #E4573D = coral: caja del CTA · #FFFDF7 = blanco cálido: tarjetas y frase sobre la foto
+TIPOGRAFÍA:
+- tu vida (sobre la foto): estilo Gloock (400), letra de ~7% del alto; «Mientras…» con puntos suspensivos; 124 px en la portada
+- el trabajo hecho: estilo Gloock (400), letra de ~5% del alto; una frase, máximo 9 palabras
+- la hora: estilo Figtree (900), letra de ~4% del alto; en una placa sobre el corte
+- tarjeta y CTA: estilo Figtree (500 / 800), letra de ~3% del alto; título de 42 px y texto de 37 px o más; el CTA va a 43 px
+COMPOSICIÓN DE ESTA SLIDE: foto a sangre con velo, título grande al centro, dos avisos de tareas hechas arriba, la cinta abajo saliendo por la derecha y un rótulo con el rango de horas.
+ELEMENTOS GRÁFICOS: una hora por lámina, en orden · arriba tu vida, abajo el trabajo · una tarjeta que prueba cada tarea · una cinta continua entre láminas
+EVITA: poner trabajo en las dos mitades; tarjetas vagas; la cinta encima del texto o que no empalma; confundirla con G21 (la semana en papel).
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU CAPTURA: adjunta también la captura real (tu pantalla, tu resultado o tu mensaje) y cópiala tal cual, sin reescribir los textos ni inventar números.
+El texto debe verse nítido, sin letras inventadas ni palabras extra. Nada de marcas de agua.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**B · Con tu marca**
+```
+Genera la PORTADA de un carrusel de Instagram, imagen vertical 4:5, con MI marca en lugar de esta paleta.
+Mis colores: [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex]. Mi tipografía: [nombre o "sans ultra bold" / "serif elegante" / "manuscrita"].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+Mantén esta composición y cambia solo colores y letra:
+FONDO: portada con foto a sangre; en las demás, foto cotidiana en la mitad de arriba (680 px; 470 en el cierre) y un color liso claro abajo. La hora va en una placa justo sobre el corte y una cinta gruesa del color de tu marca cruza de lámina a lámina.
+COMPOSICIÓN: foto a sangre con velo, título grande al centro, dos avisos de tareas hechas arriba, la cinta abajo saliendo por la derecha y un rótulo con el rango de horas.
+ELEMENTOS: una hora por lámina, en orden · arriba tu vida, abajo el trabajo · una tarjeta que prueba cada tarea · una cinta continua entre láminas
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: lleva tus fotos o capturas reales (portada con foto a sangre; en las demás, foto cotidiana en la mitad de arriba (680 px; 470 en el cierre) y un color liso claro abajo. La hora va en una placa justo sobre el corte y una cinta gruesa del color de tu marca cruza de lámina a lámina.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Perfecto. Ahora la slide [N] con EXACTAMENTE el mismo estilo, paleta, tipografía y márgenes que la imagen anterior. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición de esta slide: mitad de arriba: foto + «Mientras…»; en el corte, la hora; abajo: la frase del trabajo hecho y una tarjeta de prueba. La cinta entra y sale a la misma altura que en la lámina vecina.
+(Si es la última slide, la composición es: la última hora con la foto más baja (470 px), la frase, un chat de dos mensajes y la caja del CTA.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU CAPTURA: adjunta también la captura real (tu pantalla, tu resultado o tu mensaje) y cópiala tal cual, sin reescribir los textos ni inventar números.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**Arreglar una palabra**
+```
+En la última imagen, corrige SOLO esta palabra: "[palabra mal escrita]" → "[palabra correcta]". No cambies nada más.
+```
+
+### 5 · ChatGPT (Imágenes)
+**A · Con tus fotos y tu captura (las adjuntas en el mismo mensaje)**
+```
+Crea la imagen de la PORTADA de un carrusel de Instagram.
+Escribe este texto EXACTO, respetando tildes y eñes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~8% a los lados y nada importante en el 9% de abajo.
+FONDO: portada con foto a sangre; en las demás, foto cotidiana en la mitad de arriba (680 px; 470 en el cierre) y un color liso claro abajo. La hora va en una placa justo sobre el corte y una cinta gruesa del color de tu marca cruza de lámina a lámina.
+PALETA (usa SOLO estos colores): #D9EDE4 = menta: fondo de la mitad de abajo · #12383B = pino: tinta, placa de la hora y globo de respuesta · #F2B21B = sol: la cinta y los números de la hora · #E4573D = coral: caja del CTA · #FFFDF7 = blanco cálido: tarjetas y frase sobre la foto
+TIPOGRAFÍA:
+- tu vida (sobre la foto): estilo Gloock (400), letra de ~7% del alto; «Mientras…» con puntos suspensivos; 124 px en la portada
+- el trabajo hecho: estilo Gloock (400), letra de ~5% del alto; una frase, máximo 9 palabras
+- la hora: estilo Figtree (900), letra de ~4% del alto; en una placa sobre el corte
+- tarjeta y CTA: estilo Figtree (500 / 800), letra de ~3% del alto; título de 42 px y texto de 37 px o más; el CTA va a 43 px
+COMPOSICIÓN DE ESTA SLIDE: foto a sangre con velo, título grande al centro, dos avisos de tareas hechas arriba, la cinta abajo saliendo por la derecha y un rótulo con el rango de horas.
+ELEMENTOS GRÁFICOS: una hora por lámina, en orden · arriba tu vida, abajo el trabajo · una tarjeta que prueba cada tarea · una cinta continua entre láminas
+EVITA: poner trabajo en las dos mitades; tarjetas vagas; la cinta encima del texto o que no empalma; confundirla con G21 (la semana en papel).
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU CAPTURA: adjunta también la captura real (tu pantalla, tu resultado o tu mensaje) y cópiala tal cual, sin reescribir los textos ni inventar números.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+Antes de generar, repíteme en una línea el texto que vas a escribir para confirmar que está bien.
+```
+**B · Con tu marca**
+```
+Crea la PORTADA de un carrusel de Instagram, vertical 4:5, con esta composición pero con MI identidad:
+colores [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex] y tipografía [descripción].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+FONDO: portada con foto a sangre; en las demás, foto cotidiana en la mitad de arriba (680 px; 470 en el cierre) y un color liso claro abajo. La hora va en una placa justo sobre el corte y una cinta gruesa del color de tu marca cruza de lámina a lámina.
+COMPOSICIÓN: foto a sangre con velo, título grande al centro, dos avisos de tareas hechas arriba, la cinta abajo saliendo por la derecha y un rótulo con el rango de horas.
+ELEMENTOS: una hora por lámina, en orden · arriba tu vida, abajo el trabajo · una tarjeta que prueba cada tarea · una cinta continua entre láminas
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: lleva tus fotos o capturas reales (portada con foto a sangre; en las demás, foto cotidiana en la mitad de arriba (680 px; 470 en el cierre) y un color liso claro abajo. La hora va en una placa justo sobre el corte y una cinta gruesa del color de tu marca cruza de lámina a lámina.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Ahora la slide [N]. Mismo estilo, misma paleta, misma tipografía y mismo encuadre que la imagen anterior: es una serie. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición: mitad de arriba: foto + «Mientras…»; en el corte, la hora; abajo: la frase del trabajo hecho y una tarjeta de prueba. La cinta entra y sale a la misma altura que en la lámina vecina.
+(Si es la última slide, la composición es: la última hora con la foto más baja (470 px), la frase, un chat de dos mensajes y la caja del CTA.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU CAPTURA: adjunta también la captura real (tu pantalla, tu resultado o tu mensaje) y cópiala tal cual, sin reescribir los textos ni inventar números.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**Arreglar una palabra**
+```
+Edita la imagen anterior: cambia únicamente "[palabra mal escrita]" por "[palabra correcta]", con la misma letra y el mismo tamaño. Todo lo demás igual.
+```
+
+---
+
+## G79 · El alegato por comparaciones (un límite en portada, ejemplos cotidianos y el remate)
+
+**Ejemplo:** @prclarity.co · https://www.instagram.com/p/DgFp0ZVFbIk/ · 2.195 likes · 78 comentarios · 12 slides (es de precios: la portada dice que la tarifa no se negocia, siguen el pasaje de avión y la comida rápida, y termina pidiendo que nadie ajuste su precio al bolsillo ajeno; solo texto en rojo, crema y negro. Las imágenes guardadas son las láminas 1, 2, 3 y 12)
+
+**Visual detallado**
+```
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 70 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: un color plano distinto por lámina (crema, rosa, coral, ciruela) con la foto real de la comparación en la mitad de abajo; en el cierre la foto sube y el remate queda sobre el color más oscuro.
+PALETA (usa SOLO estos colores): #FCEFDB = polvo: fondo de la portada y texto sobre oscuro · #EE5A45 = coral: palabra enorme, fondo de una comparación y caja del CTA · #3A0E2C = ciruela: tinta, franja de pie y fondo del cierre · #F7B7AE = rosa: fondo de la otra comparación y el remate
+TIPOGRAFÍA:
+- título: Anton 400, mayúsculas, 124 px; 206 px en la palabra que pesa de la portada
+- respuesta: Instrument Serif 400 / itálica, 76 px; la parte que remata va en itálica
+- CTA y pie: Figtree 700 / 900, 40 px; el pie va a 30 px
+PORTADA: el límite en una frase de tres líneas: la palabra que pesa enorme en el acento, el final en itálica; un objeto del oficio en foto grande abajo.
+SLIDES DEL MEDIO: color plano nuevo; título de dos líneas con la comparación; respuesta en serif con la parte clave en itálica; foto de ese lugar abajo y franja con el @ y el número.
+CIERRE: foto del oficio arriba, «Conmigo es igual» + el remate en otro color, la razón en una frase y la caja del CTA.
+ELEMENTOS GRÁFICOS: un solo límite por carrusel · una comparación por lámina · títulos en mayúsculas y respuestas en itálica · un color de fondo por lámina
+EVITA: frases sueltas sin remate común (eso es G10 o G35); comparaciones discutibles; tono de pelea; marcas reales.
+```
+
+> Cada slide lleva poco texto (máx. ~24 palabras): el modelo lo puede escribir, pero revisa tildes y eñes letra por letra antes de publicar.
+
+### 1 · Guion (cualquier chat)
+```
+Arma un carrusel «alegato por comparaciones» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. El límite que me cuesta sostener: [MI LÍMITE]. La razón real: [POR QUÉ LO NECESITO].
+Portada: mi límite en UNA frase de máximo 7 palabras (dame 3 opciones y marca qué palabra va enorme).
+Luego busca [N] situaciones cotidianas donde esa MISMA regla existe y nadie la discute (un pasaje, un salón, un hotel, un cine). Por cada una:
+- título: qué no hace ese lugar por ti (máximo 8 palabras);
+- respuesta: qué pasa ahí, en 1 o 2 frases cortas.
+Descarta las comparaciones que alguien podría discutir y ordénalas de la más obvia a la más parecida a mi negocio.
+Remate: «Conmigo es igual: [LA REGLA DICHA A FAVOR DE LA CLIENTA]» + una frase con mi razón real.
+Tono firme y tranquilo, sin regañar. Sin nombrar marcas ni cifras que yo no te dé.
+Cierre: «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+
+### 2 · Claude Code
+```
+hazme un carrusel tipo G79 (El alegato por comparaciones (un límite en portada, ejemplos cotidianos y el remate)) sobre [TEMA] para [MI NICHO]
+```
+
+### 3 · HTML en Claude, ChatGPT o Gemini (texto perfecto)
+```
+Actúa como diseñadora de carruseles de Instagram. Vas a construir el carrusel en HTML para que el texto salga perfecto (tildes, eñes y listas).
+
+GUION:
+[PEGA AQUÍ EL GUION APROBADO, SLIDE POR SLIDE, con el texto exacto de cada una]
+
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 70 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: un color plano distinto por lámina (crema, rosa, coral, ciruela) con la foto real de la comparación en la mitad de abajo; en el cierre la foto sube y el remate queda sobre el color más oscuro.
+PALETA (usa SOLO estos colores): #FCEFDB = polvo: fondo de la portada y texto sobre oscuro · #EE5A45 = coral: palabra enorme, fondo de una comparación y caja del CTA · #3A0E2C = ciruela: tinta, franja de pie y fondo del cierre · #F7B7AE = rosa: fondo de la otra comparación y el remate
+TIPOGRAFÍA:
+- título: Anton 400, mayúsculas, 124 px; 206 px en la palabra que pesa de la portada
+- respuesta: Instrument Serif 400 / itálica, 76 px; la parte que remata va en itálica
+- CTA y pie: Figtree 700 / 900, 40 px; el pie va a 30 px
+PORTADA: el límite en una frase de tres líneas: la palabra que pesa enorme en el acento, el final en itálica; un objeto del oficio en foto grande abajo.
+SLIDES DEL MEDIO: color plano nuevo; título de dos líneas con la comparación; respuesta en serif con la parte clave en itálica; foto de ese lugar abajo y franja con el @ y el número.
+CIERRE: foto del oficio arriba, «Conmigo es igual» + el remate en otro color, la razón en una frase y la caja del CTA.
+ELEMENTOS GRÁFICOS: un solo límite por carrusel · una comparación por lámina · títulos en mayúsculas y respuestas en itálica · un color de fondo por lámina
+EVITA: frases sueltas sin remate común (eso es G10 o G35); comparaciones discutibles; tono de pelea; marcas reales.
+TUS FOTOS: en el HTML pon una <img src="fotos/foto-1.jpg">, fotos/foto-2.jpg… por slide, en orden. Guarda tus fotos con esos nombres, en una carpeta fotos/ junto al archivo.
+
+CÓMO LO ENTREGAS:
+- UN solo archivo HTML. Cada slide es un <section class="slide"> de exactamente 1080×1350 px, uno debajo del otro, overflow hidden.
+- Fuentes de Google Fonts con <link>; nunca -apple-system ni fuentes del sistema.
+- Ningún texto puede salirse del slide ni quedar a menos de 70 px del borde. Si no cabe, acorta el texto: no bajes la letra por debajo de 36 px.
+- Arriba de todo, un botón "Descargar PNG" que use html2canvas (https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js) con scale: 2 y baje cada slide como slide-01.png, slide-02.png…
+- Tutea en todo el texto.
+Muéstrame el resultado en la vista previa (Canvas/Artifacts) y dime qué slide te costó más encajar.
+(Para bajar los PNG: descarga el archivo .html y ábrelo con doble clic en tu navegador; dentro de la vista previa del chat el botón puede no descargar.)
+```
+
+### 4 · Gemini (Nano Banana)
+**A · Con tus fotos (las adjuntas en el mismo mensaje)**
+```
+Genera la PORTADA de un carrusel de Instagram.
+Texto exacto, tal cual, con sus tildes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~6% a los lados y nada importante en el 9% de abajo.
+FONDO: un color plano distinto por lámina (crema, rosa, coral, ciruela) con la foto real de la comparación en la mitad de abajo; en el cierre la foto sube y el remate queda sobre el color más oscuro.
+PALETA (usa SOLO estos colores): #FCEFDB = polvo: fondo de la portada y texto sobre oscuro · #EE5A45 = coral: palabra enorme, fondo de una comparación y caja del CTA · #3A0E2C = ciruela: tinta, franja de pie y fondo del cierre · #F7B7AE = rosa: fondo de la otra comparación y el remate
+TIPOGRAFÍA:
+- título: estilo Anton (400), mayúsculas, letra de ~9% del alto; 206 px en la palabra que pesa de la portada
+- respuesta: estilo Instrument Serif (400 / itálica), letra de ~6% del alto; la parte que remata va en itálica
+- CTA y pie: estilo Figtree (700 / 900), letra de ~3% del alto; el pie va a 30 px
+COMPOSICIÓN DE ESTA SLIDE: el límite en una frase de tres líneas: la palabra que pesa enorme en el acento, el final en itálica; un objeto del oficio en foto grande abajo.
+ELEMENTOS GRÁFICOS: un solo límite por carrusel · una comparación por lámina · títulos en mayúsculas y respuestas en itálica · un color de fondo por lámina
+EVITA: frases sueltas sin remate común (eso es G10 o G35); comparaciones discutibles; tono de pelea; marcas reales.
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+El texto debe verse nítido, sin letras inventadas ni palabras extra. Nada de marcas de agua.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**B · Con tu marca**
+```
+Genera la PORTADA de un carrusel de Instagram, imagen vertical 4:5, con MI marca en lugar de esta paleta.
+Mis colores: [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex]. Mi tipografía: [nombre o "sans ultra bold" / "serif elegante" / "manuscrita"].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+Mantén esta composición y cambia solo colores y letra:
+FONDO: un color plano distinto por lámina (crema, rosa, coral, ciruela) con la foto real de la comparación en la mitad de abajo; en el cierre la foto sube y el remate queda sobre el color más oscuro.
+COMPOSICIÓN: el límite en una frase de tres líneas: la palabra que pesa enorme en el acento, el final en itálica; un objeto del oficio en foto grande abajo.
+ELEMENTOS: un solo límite por carrusel · una comparación por lámina · títulos en mayúsculas y respuestas en itálica · un color de fondo por lámina
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: lleva tus fotos o capturas reales (un color plano distinto por lámina (crema, rosa, coral, ciruela) con la foto real de la comparación en la mitad de abajo; en el cierre la foto sube y el remate queda sobre el color más oscuro.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Perfecto. Ahora la slide [N] con EXACTAMENTE el mismo estilo, paleta, tipografía y márgenes que la imagen anterior. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición de esta slide: color plano nuevo; título de dos líneas con la comparación; respuesta en serif con la parte clave en itálica; foto de ese lugar abajo y franja con el @ y el número.
+(Si es la última slide, la composición es: foto del oficio arriba, «Conmigo es igual» + el remate en otro color, la razón en una frase y la caja del CTA.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**Arreglar una palabra**
+```
+En la última imagen, corrige SOLO esta palabra: "[palabra mal escrita]" → "[palabra correcta]". No cambies nada más.
+```
+
+### 5 · ChatGPT (Imágenes)
+**A · Con tus fotos (las adjuntas en el mismo mensaje)**
+```
+Crea la imagen de la PORTADA de un carrusel de Instagram.
+Escribe este texto EXACTO, respetando tildes y eñes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~6% a los lados y nada importante en el 9% de abajo.
+FONDO: un color plano distinto por lámina (crema, rosa, coral, ciruela) con la foto real de la comparación en la mitad de abajo; en el cierre la foto sube y el remate queda sobre el color más oscuro.
+PALETA (usa SOLO estos colores): #FCEFDB = polvo: fondo de la portada y texto sobre oscuro · #EE5A45 = coral: palabra enorme, fondo de una comparación y caja del CTA · #3A0E2C = ciruela: tinta, franja de pie y fondo del cierre · #F7B7AE = rosa: fondo de la otra comparación y el remate
+TIPOGRAFÍA:
+- título: estilo Anton (400), mayúsculas, letra de ~9% del alto; 206 px en la palabra que pesa de la portada
+- respuesta: estilo Instrument Serif (400 / itálica), letra de ~6% del alto; la parte que remata va en itálica
+- CTA y pie: estilo Figtree (700 / 900), letra de ~3% del alto; el pie va a 30 px
+COMPOSICIÓN DE ESTA SLIDE: el límite en una frase de tres líneas: la palabra que pesa enorme en el acento, el final en itálica; un objeto del oficio en foto grande abajo.
+ELEMENTOS GRÁFICOS: un solo límite por carrusel · una comparación por lámina · títulos en mayúsculas y respuestas en itálica · un color de fondo por lámina
+EVITA: frases sueltas sin remate común (eso es G10 o G35); comparaciones discutibles; tono de pelea; marcas reales.
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+Antes de generar, repíteme en una línea el texto que vas a escribir para confirmar que está bien.
+```
+**B · Con tu marca**
+```
+Crea la PORTADA de un carrusel de Instagram, vertical 4:5, con esta composición pero con MI identidad:
+colores [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex] y tipografía [descripción].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+FONDO: un color plano distinto por lámina (crema, rosa, coral, ciruela) con la foto real de la comparación en la mitad de abajo; en el cierre la foto sube y el remate queda sobre el color más oscuro.
+COMPOSICIÓN: el límite en una frase de tres líneas: la palabra que pesa enorme en el acento, el final en itálica; un objeto del oficio en foto grande abajo.
+ELEMENTOS: un solo límite por carrusel · una comparación por lámina · títulos en mayúsculas y respuestas en itálica · un color de fondo por lámina
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: lleva tus fotos o capturas reales (un color plano distinto por lámina (crema, rosa, coral, ciruela) con la foto real de la comparación en la mitad de abajo; en el cierre la foto sube y el remate queda sobre el color más oscuro.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Ahora la slide [N]. Mismo estilo, misma paleta, misma tipografía y mismo encuadre que la imagen anterior: es una serie. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición: color plano nuevo; título de dos líneas con la comparación; respuesta en serif con la parte clave en itálica; foto de ese lugar abajo y franja con el @ y el número.
+(Si es la última slide, la composición es: foto del oficio arriba, «Conmigo es igual» + el remate en otro color, la razón en una frase y la caja del CTA.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**Arreglar una palabra**
+```
+Edita la imagen anterior: cambia únicamente "[palabra mal escrita]" por "[palabra correcta]", con la misma letra y el mismo tamaño. Todo lo demás igual.
+```
+
+---
+
+## G80 · «Si se ve así, el problema es…» (la señal a la vista, el diagnóstico y qué hacer)
+
+**Ejemplo:** cuenta de estadística · https://www.instagram.com/p/DaJJ30fDe-l/ · 2.618 likes · 20 comentarios · 7 slides (es de estadísticas: cada lámina repite «si tu gráfica se ve así…» sobre una curva distinta, dice cuál es el problema y qué hacer en un recuadro amarillo; cierra preguntando cuál aparece más. Las imágenes guardadas son las láminas 1, 3, 4 y 7)
+
+**Visual detallado**
+```
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 70 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: color liso que alterna entre claro y oscuro por lámina; la foto de la señal en un marco redondeado siempre en el mismo lugar, para que se puedan comparar al deslizar.
+PALETA (usa SOLO estos colores): #24439B = azul añil: fondo alterno, títulos y caja del CTA · #FFF4DD = crema: fondo claro y texto sobre azul · #FFCB45 = mantequilla: rótulo de la señal, caja «Qué hacer» y palabra del CTA · #6A2F12 = corteza: texto · #CFE0F7 = cielo: fondo del cierre
+TIPOGRAFÍA:
+- frase fija y problema: Bagel Fat One 400, 92 px; 138 px en la portada; 88 px en el problema
+- explicación: Figtree 600, 43 px; una o dos líneas
+- «Qué hacer» y CTA: Figtree 600 / 900, 41 px; la etiqueta «Qué hacer:» en 900
+- rótulo de la señal: Figtree 800, 38 px; máximo 5 palabras, en placa sobre la foto
+PORTADA: título de dos líneas arriba con la mitad en el acento, foto grande de lo que se va a revisar y un rótulo «Compárala con la tuya →».
+SLIDES DEL MEDIO: frase fija arriba, foto con la señal rotulada (y un círculo si el detalle es chico), «El problema es que» + causa en grande, una explicación y la caja «Qué hacer» abajo.
+CIERRE: la foto de cómo se ve cuando está bien, «no le cambies nada», la pregunta «¿Cuál se parece más a la tuya?» y la caja del CTA.
+ELEMENTOS GRÁFICOS: la misma frase y el mismo orden en cada lámina · una señal visible por foto · una causa y una sola acción · cierre con cómo se ve bien
+EVITA: describir la señal sin mostrarla (eso es F01); fotos parecidas entre sí; varias causas por lámina; temas de salud.
+```
+
+> OJO: esta ficha lleva más de ~25 palabras por slide. Los modelos de imagen fallan tildes y listas largas: usa la VARIANTE C (fondo sin texto) y pon el texto con la opción HTML.
+
+### 1 · Guion (cualquier chat)
+```
+Arma un carrusel «si se ve así, el problema es…» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. Lo que mi clienta puede mirar o fotografiar: [LA COSA QUE DA SEÑALES].
+Las fallas que más veo: [LISTA DE FALLAS REALES Y SU CAUSA].
+Por cada falla dame, siempre en este orden:
+- «Si tu [COSA] se ve así…»;
+- qué se tiene que ver en la foto y un rótulo de máximo 5 palabras que nombre la señal;
+- «El problema es que [CAUSA]» (máximo 5 palabras) + 1 frase que explique por qué pasa;
+- «Qué hacer:» una sola acción que pueda hacer la próxima vez.
+Usa solo causas que yo te di; si una señal puede tener varias, dime cuál es la más común y márcalo.
+Portada: «Tu [COSA] te dice [QUÉ]» (dame 3 opciones de máximo 8 palabras).
+Cierre: cómo se ve cuando está bien + «¿Cuál se parece más a la tuya?» + «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+
+### 2 · Claude Code
+```
+hazme un carrusel tipo G80 («Si se ve así, el problema es…» (la señal a la vista, el diagnóstico y qué hacer)) sobre [TEMA] para [MI NICHO]
+```
+
+### 3 · HTML en Claude, ChatGPT o Gemini (texto perfecto)
+```
+Actúa como diseñadora de carruseles de Instagram. Vas a construir el carrusel en HTML para que el texto salga perfecto (tildes, eñes y listas).
+
+GUION:
+[PEGA AQUÍ EL GUION APROBADO, SLIDE POR SLIDE, con el texto exacto de cada una]
+
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 70 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: color liso que alterna entre claro y oscuro por lámina; la foto de la señal en un marco redondeado siempre en el mismo lugar, para que se puedan comparar al deslizar.
+PALETA (usa SOLO estos colores): #24439B = azul añil: fondo alterno, títulos y caja del CTA · #FFF4DD = crema: fondo claro y texto sobre azul · #FFCB45 = mantequilla: rótulo de la señal, caja «Qué hacer» y palabra del CTA · #6A2F12 = corteza: texto · #CFE0F7 = cielo: fondo del cierre
+TIPOGRAFÍA:
+- frase fija y problema: Bagel Fat One 400, 92 px; 138 px en la portada; 88 px en el problema
+- explicación: Figtree 600, 43 px; una o dos líneas
+- «Qué hacer» y CTA: Figtree 600 / 900, 41 px; la etiqueta «Qué hacer:» en 900
+- rótulo de la señal: Figtree 800, 38 px; máximo 5 palabras, en placa sobre la foto
+PORTADA: título de dos líneas arriba con la mitad en el acento, foto grande de lo que se va a revisar y un rótulo «Compárala con la tuya →».
+SLIDES DEL MEDIO: frase fija arriba, foto con la señal rotulada (y un círculo si el detalle es chico), «El problema es que» + causa en grande, una explicación y la caja «Qué hacer» abajo.
+CIERRE: la foto de cómo se ve cuando está bien, «no le cambies nada», la pregunta «¿Cuál se parece más a la tuya?» y la caja del CTA.
+ELEMENTOS GRÁFICOS: la misma frase y el mismo orden en cada lámina · una señal visible por foto · una causa y una sola acción · cierre con cómo se ve bien
+EVITA: describir la señal sin mostrarla (eso es F01); fotos parecidas entre sí; varias causas por lámina; temas de salud.
+TUS FOTOS: en el HTML pon una <img src="fotos/foto-1.jpg">, fotos/foto-2.jpg… por slide, en orden. Guarda tus fotos con esos nombres, en una carpeta fotos/ junto al archivo.
+TU PRODUCTO: pon la foto real de tu producto como <img src="fotos/producto.jpg"> y las variaciones como fotos/idea-1.jpg, fotos/idea-2.jpg… No las redibujes con CSS.
+
+CÓMO LO ENTREGAS:
+- UN solo archivo HTML. Cada slide es un <section class="slide"> de exactamente 1080×1350 px, uno debajo del otro, overflow hidden.
+- Fuentes de Google Fonts con <link>; nunca -apple-system ni fuentes del sistema.
+- Ningún texto puede salirse del slide ni quedar a menos de 70 px del borde. Si no cabe, acorta el texto: no bajes la letra por debajo de 36 px.
+- Arriba de todo, un botón "Descargar PNG" que use html2canvas (https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js) con scale: 2 y baje cada slide como slide-01.png, slide-02.png…
+- Tutea en todo el texto.
+Muéstrame el resultado en la vista previa (Canvas/Artifacts) y dime qué slide te costó más encajar.
+(Para bajar los PNG: descarga el archivo .html y ábrelo con doble clic en tu navegador; dentro de la vista previa del chat el botón puede no descargar.)
+```
+
+### 4 · Gemini (Nano Banana)
+**A · Con tus fotos (las adjuntas en el mismo mensaje)**
+```
+Genera la PORTADA de un carrusel de Instagram.
+Texto exacto, tal cual, con sus tildes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~6% a los lados y nada importante en el 9% de abajo.
+FONDO: color liso que alterna entre claro y oscuro por lámina; la foto de la señal en un marco redondeado siempre en el mismo lugar, para que se puedan comparar al deslizar.
+PALETA (usa SOLO estos colores): #24439B = azul añil: fondo alterno, títulos y caja del CTA · #FFF4DD = crema: fondo claro y texto sobre azul · #FFCB45 = mantequilla: rótulo de la señal, caja «Qué hacer» y palabra del CTA · #6A2F12 = corteza: texto · #CFE0F7 = cielo: fondo del cierre
+TIPOGRAFÍA:
+- frase fija y problema: estilo Bagel Fat One (400), letra de ~7% del alto; 138 px en la portada; 88 px en el problema
+- explicación: estilo Figtree (600), letra de ~3% del alto; una o dos líneas
+- «Qué hacer» y CTA: estilo Figtree (600 / 900), letra de ~3% del alto; la etiqueta «Qué hacer:» en 900
+- rótulo de la señal: estilo Figtree (800), letra de ~3% del alto; máximo 5 palabras, en placa sobre la foto
+COMPOSICIÓN DE ESTA SLIDE: título de dos líneas arriba con la mitad en el acento, foto grande de lo que se va a revisar y un rótulo «Compárala con la tuya →».
+ELEMENTOS GRÁFICOS: la misma frase y el mismo orden en cada lámina · una señal visible por foto · una causa y una sola acción · cierre con cómo se ve bien
+EVITA: describir la señal sin mostrarla (eso es F01); fotos parecidas entre sí; varias causas por lámina; temas de salud.
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+El texto debe verse nítido, sin letras inventadas ni palabras extra. Nada de marcas de agua.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**B · Con tu marca**
+```
+Genera la PORTADA de un carrusel de Instagram, imagen vertical 4:5, con MI marca en lugar de esta paleta.
+Mis colores: [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex]. Mi tipografía: [nombre o "sans ultra bold" / "serif elegante" / "manuscrita"].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+Mantén esta composición y cambia solo colores y letra:
+FONDO: color liso que alterna entre claro y oscuro por lámina; la foto de la señal en un marco redondeado siempre en el mismo lugar, para que se puedan comparar al deslizar.
+COMPOSICIÓN: título de dos líneas arriba con la mitad en el acento, foto grande de lo que se va a revisar y un rótulo «Compárala con la tuya →».
+ELEMENTOS: la misma frase y el mismo orden en cada lámina · una señal visible por foto · una causa y una sola acción · cierre con cómo se ve bien
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: lleva tus fotos o capturas reales (color liso que alterna entre claro y oscuro por lámina; la foto de la señal en un marco redondeado siempre en el mismo lugar, para que se puedan comparar al deslizar.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Perfecto. Ahora la slide [N] con EXACTAMENTE el mismo estilo, paleta, tipografía y márgenes que la imagen anterior. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición de esta slide: frase fija arriba, foto con la señal rotulada (y un círculo si el detalle es chico), «El problema es que» + causa en grande, una explicación y la caja «Qué hacer» abajo.
+(Si es la última slide, la composición es: la foto de cómo se ve cuando está bien, «no le cambies nada», la pregunta «¿Cuál se parece más a la tuya?» y la caja del CTA.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**Arreglar una palabra**
+```
+En la última imagen, corrige SOLO esta palabra: "[palabra mal escrita]" → "[palabra correcta]". No cambies nada más.
+```
+
+### 5 · ChatGPT (Imágenes)
+**A · Con tus fotos (las adjuntas en el mismo mensaje)**
+```
+Crea la imagen de la PORTADA de un carrusel de Instagram.
+Escribe este texto EXACTO, respetando tildes y eñes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~6% a los lados y nada importante en el 9% de abajo.
+FONDO: color liso que alterna entre claro y oscuro por lámina; la foto de la señal en un marco redondeado siempre en el mismo lugar, para que se puedan comparar al deslizar.
+PALETA (usa SOLO estos colores): #24439B = azul añil: fondo alterno, títulos y caja del CTA · #FFF4DD = crema: fondo claro y texto sobre azul · #FFCB45 = mantequilla: rótulo de la señal, caja «Qué hacer» y palabra del CTA · #6A2F12 = corteza: texto · #CFE0F7 = cielo: fondo del cierre
+TIPOGRAFÍA:
+- frase fija y problema: estilo Bagel Fat One (400), letra de ~7% del alto; 138 px en la portada; 88 px en el problema
+- explicación: estilo Figtree (600), letra de ~3% del alto; una o dos líneas
+- «Qué hacer» y CTA: estilo Figtree (600 / 900), letra de ~3% del alto; la etiqueta «Qué hacer:» en 900
+- rótulo de la señal: estilo Figtree (800), letra de ~3% del alto; máximo 5 palabras, en placa sobre la foto
+COMPOSICIÓN DE ESTA SLIDE: título de dos líneas arriba con la mitad en el acento, foto grande de lo que se va a revisar y un rótulo «Compárala con la tuya →».
+ELEMENTOS GRÁFICOS: la misma frase y el mismo orden en cada lámina · una señal visible por foto · una causa y una sola acción · cierre con cómo se ve bien
+EVITA: describir la señal sin mostrarla (eso es F01); fotos parecidas entre sí; varias causas por lámina; temas de salud.
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+Antes de generar, repíteme en una línea el texto que vas a escribir para confirmar que está bien.
+```
+**B · Con tu marca**
+```
+Crea la PORTADA de un carrusel de Instagram, vertical 4:5, con esta composición pero con MI identidad:
+colores [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex] y tipografía [descripción].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+FONDO: color liso que alterna entre claro y oscuro por lámina; la foto de la señal en un marco redondeado siempre en el mismo lugar, para que se puedan comparar al deslizar.
+COMPOSICIÓN: título de dos líneas arriba con la mitad en el acento, foto grande de lo que se va a revisar y un rótulo «Compárala con la tuya →».
+ELEMENTOS: la misma frase y el mismo orden en cada lámina · una señal visible por foto · una causa y una sola acción · cierre con cómo se ve bien
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: lleva tus fotos o capturas reales (color liso que alterna entre claro y oscuro por lámina; la foto de la señal en un marco redondeado siempre en el mismo lugar, para que se puedan comparar al deslizar.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Ahora la slide [N]. Mismo estilo, misma paleta, misma tipografía y mismo encuadre que la imagen anterior: es una serie. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición: frase fija arriba, foto con la señal rotulada (y un círculo si el detalle es chico), «El problema es que» + causa en grande, una explicación y la caja «Qué hacer» abajo.
+(Si es la última slide, la composición es: la foto de cómo se ve cuando está bien, «no le cambies nada», la pregunta «¿Cuál se parece más a la tuya?» y la caja del CTA.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**Arreglar una palabra**
+```
+Edita la imagen anterior: cambia únicamente "[palabra mal escrita]" por "[palabra correcta]", con la misma letra y el mismo tamaño. Todo lo demás igual.
+```
+
+---
+
+## G81 · El mismo objeto en N estilos (cambia solo el estilo; cada lámina es su propia muestra)
+
+**Ejemplo:** @marvelloux.academy · https://www.instagram.com/marvelloux.academy/ · 775 likes · 9 comentarios · 12 slides (es de diseño gráfico: la misma hamburguesa hecha póster en distintos estilos, con el número y el nombre del estilo arriba. Las láminas 1 y 2 son de ese carrusel; la 3 y la 4 son cuadros de un video de otra cuenta con la misma mecánica (el mismo auto rojo en 10 estilos de animación))
+
+**Visual detallado**
+```
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 76 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: cada lámina tiene el fondo de su estilo: salvia liso con un círculo claro para el minimalista, óxido con ondas de colores para el retro y turquesa con rayos para el de mercado. La portada junta los tres en franjas verticales bajo un bloque crema con el título.
+PALETA (usa SOLO estos colores): #FFF3DC = crema: fondo del título en la portada · #CFE0D3 = salvia: el estilo minimalista · #7A2C1B = óxido: el estilo retro · #00A79D = turquesa: el estilo de mercado · #D9481C = naranja quemado: la parte clave del título · #FFE14A = amarillo: palabra del CTA y acento del estilo de mercado
+TIPOGRAFÍA:
+- título de portada: Bricolage Grotesque 800, 128 px; una sola frase; lo que cambia va en color
+- nombre del estilo: la letra propia de cada estilo (Bricolage Grotesque, Shrikhand, Bungee) 800 / 400, 100 px; el nombre ya es una muestra
+- rasgos y para quién: Bricolage Grotesque 700, 46 px; máximo 12 palabras
+- CTA: Bricolage Grotesque 700 / 800, 44 px; caja plana con la palabra resaltada
+PORTADA: título grande arriba y, debajo, el mismo objeto repetido una vez por estilo, cada uno sobre la franja de color de su estilo.
+SLIDES DEL MEDIO: número en un círculo + nombre del estilo arriba, el objeto grande al centro (siempre en el mismo sitio) y abajo una frase con los rasgos y para quién va.
+CIERRE: el último estilo con el objeto a la izquierda; a la derecha sus rasgos y la pregunta «¿Cuál te llevas? 1, 2 o 3»; abajo la caja del CTA.
+ELEMENTOS GRÁFICOS: el mismo objeto, misma posición y mismo texto en todas · fondo, letra y color cambian con el estilo · número para votar · ningún estilo gana
+EVITA: cambiar el ángulo o el objeto entre láminas; decir cuál es mejor (eso es G38); estilos que se parecen; dejar el mismo fondo en todas.
+```
+
+> Cada slide lleva poco texto (máx. ~18 palabras): el modelo lo puede escribir, pero revisa tildes y eñes letra por letra antes de publicar.
+
+### 1 · Guion (cualquier chat)
+```
+Arma un carrusel «el mismo objeto en [N] estilos» para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. El objeto que se repite en todas las láminas: [UN PRODUCTO, PIEZA O ESPACIO MÍO, CON SU FOTO].
+Elige [N] estilos de mi rubro que se vean MUY distintos entre sí. Ninguno es mejor que otro: cada uno sirve para algo.
+Por cada estilo dame: el nombre en 1 a 3 palabras, los 2 rasgos que lo definen, para quién o para qué sirve (todo en una frase de máximo 12 palabras), los colores en hex, el tipo de letra y cómo queda el fondo.
+Lo que NO cambia en ninguna lámina: el objeto, su posición, su tamaño y el texto que lleva.
+Portada: el objeto con los [N] estilos lado a lado + una frase de máximo 8 palabras que diga qué es lo mismo y qué cambia (dame 3 opciones).
+Sin cifras que yo no te dé.
+Cierre: «¿Cuál te llevas?» para que respondan con un número + «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+
+### 2 · Claude Code
+```
+hazme un carrusel tipo G81 (El mismo objeto en N estilos (cambia solo el estilo; cada lámina es su propia muestra)) sobre [TEMA] para [MI NICHO]
+```
+
+### 3 · HTML en Claude, ChatGPT o Gemini (texto perfecto)
+```
+Actúa como diseñadora de carruseles de Instagram. Vas a construir el carrusel en HTML para que el texto salga perfecto (tildes, eñes y listas).
+
+GUION:
+[PEGA AQUÍ EL GUION APROBADO, SLIDE POR SLIDE, con el texto exacto de cada una]
+
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 76 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: cada lámina tiene el fondo de su estilo: salvia liso con un círculo claro para el minimalista, óxido con ondas de colores para el retro y turquesa con rayos para el de mercado. La portada junta los tres en franjas verticales bajo un bloque crema con el título.
+PALETA (usa SOLO estos colores): #FFF3DC = crema: fondo del título en la portada · #CFE0D3 = salvia: el estilo minimalista · #7A2C1B = óxido: el estilo retro · #00A79D = turquesa: el estilo de mercado · #D9481C = naranja quemado: la parte clave del título · #FFE14A = amarillo: palabra del CTA y acento del estilo de mercado
+TIPOGRAFÍA:
+- título de portada: Bricolage Grotesque 800, 128 px; una sola frase; lo que cambia va en color
+- nombre del estilo: la letra propia de cada estilo (Bricolage Grotesque, Shrikhand, Bungee) 800 / 400, 100 px; el nombre ya es una muestra
+- rasgos y para quién: Bricolage Grotesque 700, 46 px; máximo 12 palabras
+- CTA: Bricolage Grotesque 700 / 800, 44 px; caja plana con la palabra resaltada
+PORTADA: título grande arriba y, debajo, el mismo objeto repetido una vez por estilo, cada uno sobre la franja de color de su estilo.
+SLIDES DEL MEDIO: número en un círculo + nombre del estilo arriba, el objeto grande al centro (siempre en el mismo sitio) y abajo una frase con los rasgos y para quién va.
+CIERRE: el último estilo con el objeto a la izquierda; a la derecha sus rasgos y la pregunta «¿Cuál te llevas? 1, 2 o 3»; abajo la caja del CTA.
+ELEMENTOS GRÁFICOS: el mismo objeto, misma posición y mismo texto en todas · fondo, letra y color cambian con el estilo · número para votar · ningún estilo gana
+EVITA: cambiar el ángulo o el objeto entre láminas; decir cuál es mejor (eso es G38); estilos que se parecen; dejar el mismo fondo en todas.
+TU FOTO: en el HTML pon la foto como <img src="fotos/foto-1.jpg"> a sangre. Guarda tu foto con ese nombre, en una carpeta fotos/ junto al archivo.
+TU PRODUCTO: pon la foto real de tu producto como <img src="fotos/producto.jpg"> y las variaciones como fotos/idea-1.jpg, fotos/idea-2.jpg… No las redibujes con CSS.
+
+CÓMO LO ENTREGAS:
+- UN solo archivo HTML. Cada slide es un <section class="slide"> de exactamente 1080×1350 px, uno debajo del otro, overflow hidden.
+- Fuentes de Google Fonts con <link>; nunca -apple-system ni fuentes del sistema.
+- Ningún texto puede salirse del slide ni quedar a menos de 76 px del borde. Si no cabe, acorta el texto: no bajes la letra por debajo de 36 px.
+- Arriba de todo, un botón "Descargar PNG" que use html2canvas (https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js) con scale: 2 y baje cada slide como slide-01.png, slide-02.png…
+- Tutea en todo el texto.
+Muéstrame el resultado en la vista previa (Canvas/Artifacts) y dime qué slide te costó más encajar.
+(Para bajar los PNG: descarga el archivo .html y ábrelo con doble clic en tu navegador; dentro de la vista previa del chat el botón puede no descargar.)
+```
+
+### 4 · Gemini (Nano Banana)
+**A · Con tu foto (la adjuntas en el mismo mensaje)**
+```
+Genera la PORTADA de un carrusel de Instagram.
+Texto exacto, tal cual, con sus tildes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~7% a los lados y nada importante en el 9% de abajo.
+FONDO: cada lámina tiene el fondo de su estilo: salvia liso con un círculo claro para el minimalista, óxido con ondas de colores para el retro y turquesa con rayos para el de mercado. La portada junta los tres en franjas verticales bajo un bloque crema con el título.
+PALETA (usa SOLO estos colores): #FFF3DC = crema: fondo del título en la portada · #CFE0D3 = salvia: el estilo minimalista · #7A2C1B = óxido: el estilo retro · #00A79D = turquesa: el estilo de mercado · #D9481C = naranja quemado: la parte clave del título · #FFE14A = amarillo: palabra del CTA y acento del estilo de mercado
+TIPOGRAFÍA:
+- título de portada: estilo Bricolage Grotesque (800), letra de ~9% del alto; una sola frase; lo que cambia va en color
+- nombre del estilo: estilo la letra propia de cada estilo (Bricolage Grotesque, Shrikhand, Bungee) (800 / 400), letra de ~7% del alto; el nombre ya es una muestra
+- rasgos y para quién: estilo Bricolage Grotesque (700), letra de ~3% del alto; máximo 12 palabras
+- CTA: estilo Bricolage Grotesque (700 / 800), letra de ~3% del alto; caja plana con la palabra resaltada
+COMPOSICIÓN DE ESTA SLIDE: título grande arriba y, debajo, el mismo objeto repetido una vez por estilo, cada uno sobre la franja de color de su estilo.
+ELEMENTOS GRÁFICOS: el mismo objeto, misma posición y mismo texto en todas · fondo, letra y color cambian con el estilo · número para votar · ningún estilo gana
+EVITA: cambiar el ángulo o el objeto entre láminas; decir cuál es mejor (eso es G38); estilos que se parecen; dejar el mismo fondo en todas.
+TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+El texto debe verse nítido, sin letras inventadas ni palabras extra. Nada de marcas de agua.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**B · Con tu marca**
+```
+Genera la PORTADA de un carrusel de Instagram, imagen vertical 4:5, con MI marca en lugar de esta paleta.
+Mis colores: [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex]. Mi tipografía: [nombre o "sans ultra bold" / "serif elegante" / "manuscrita"].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+Mantén esta composición y cambia solo colores y letra:
+FONDO: cada lámina tiene el fondo de su estilo: salvia liso con un círculo claro para el minimalista, óxido con ondas de colores para el retro y turquesa con rayos para el de mercado. La portada junta los tres en franjas verticales bajo un bloque crema con el título.
+COMPOSICIÓN: título grande arriba y, debajo, el mismo objeto repetido una vez por estilo, cada uno sobre la franja de color de su estilo.
+ELEMENTOS: el mismo objeto, misma posición y mismo texto en todas · fondo, letra y color cambian con el estilo · número para votar · ningún estilo gana
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (cada lámina tiene el fondo de su estilo: salvia liso con un círculo claro para el minimalista, óxido con ondas de colores para el retro y turquesa con rayos para el de mercado. La portada junta los tres en franjas verticales bajo un bloque crema con el título.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Perfecto. Ahora la slide [N] con EXACTAMENTE el mismo estilo, paleta, tipografía y márgenes que la imagen anterior. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición de esta slide: número en un círculo + nombre del estilo arriba, el objeto grande al centro (siempre en el mismo sitio) y abajo una frase con los rasgos y para quién va.
+(Si es la última slide, la composición es: el último estilo con el objeto a la izquierda; a la derecha sus rasgos y la pregunta «¿Cuál te llevas? 1, 2 o 3»; abajo la caja del CTA.)
+TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+En la última imagen, corrige SOLO esta palabra: "[palabra mal escrita]" → "[palabra correcta]". No cambies nada más.
+```
+
+### 5 · ChatGPT (Imágenes)
+**A · Con tu foto (la adjuntas en el mismo mensaje)**
+```
+Crea la imagen de la PORTADA de un carrusel de Instagram.
+Escribe este texto EXACTO, respetando tildes y eñes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~7% a los lados y nada importante en el 9% de abajo.
+FONDO: cada lámina tiene el fondo de su estilo: salvia liso con un círculo claro para el minimalista, óxido con ondas de colores para el retro y turquesa con rayos para el de mercado. La portada junta los tres en franjas verticales bajo un bloque crema con el título.
+PALETA (usa SOLO estos colores): #FFF3DC = crema: fondo del título en la portada · #CFE0D3 = salvia: el estilo minimalista · #7A2C1B = óxido: el estilo retro · #00A79D = turquesa: el estilo de mercado · #D9481C = naranja quemado: la parte clave del título · #FFE14A = amarillo: palabra del CTA y acento del estilo de mercado
+TIPOGRAFÍA:
+- título de portada: estilo Bricolage Grotesque (800), letra de ~9% del alto; una sola frase; lo que cambia va en color
+- nombre del estilo: estilo la letra propia de cada estilo (Bricolage Grotesque, Shrikhand, Bungee) (800 / 400), letra de ~7% del alto; el nombre ya es una muestra
+- rasgos y para quién: estilo Bricolage Grotesque (700), letra de ~3% del alto; máximo 12 palabras
+- CTA: estilo Bricolage Grotesque (700 / 800), letra de ~3% del alto; caja plana con la palabra resaltada
+COMPOSICIÓN DE ESTA SLIDE: título grande arriba y, debajo, el mismo objeto repetido una vez por estilo, cada uno sobre la franja de color de su estilo.
+ELEMENTOS GRÁFICOS: el mismo objeto, misma posición y mismo texto en todas · fondo, letra y color cambian con el estilo · número para votar · ningún estilo gana
+EVITA: cambiar el ángulo o el objeto entre láminas; decir cuál es mejor (eso es G38); estilos que se parecen; dejar el mismo fondo en todas.
+TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Antes de generar, repíteme en una línea el texto que vas a escribir para confirmar que está bien.
+```
+**B · Con tu marca**
+```
+Crea la PORTADA de un carrusel de Instagram, vertical 4:5, con esta composición pero con MI identidad:
+colores [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex] y tipografía [descripción].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+FONDO: cada lámina tiene el fondo de su estilo: salvia liso con un círculo claro para el minimalista, óxido con ondas de colores para el retro y turquesa con rayos para el de mercado. La portada junta los tres en franjas verticales bajo un bloque crema con el título.
+COMPOSICIÓN: título grande arriba y, debajo, el mismo objeto repetido una vez por estilo, cada uno sobre la franja de color de su estilo.
+ELEMENTOS: el mismo objeto, misma posición y mismo texto en todas · fondo, letra y color cambian con el estilo · número para votar · ningún estilo gana
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (cada lámina tiene el fondo de su estilo: salvia liso con un círculo claro para el minimalista, óxido con ondas de colores para el retro y turquesa con rayos para el de mercado. La portada junta los tres en franjas verticales bajo un bloque crema con el título.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Ahora la slide [N]. Mismo estilo, misma paleta, misma tipografía y mismo encuadre que la imagen anterior: es una serie. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición: número en un círculo + nombre del estilo arriba, el objeto grande al centro (siempre en el mismo sitio) y abajo una frase con los rasgos y para quién va.
+(Si es la última slide, la composición es: el último estilo con el objeto a la izquierda; a la derecha sus rasgos y la pregunta «¿Cuál te llevas? 1, 2 o 3»; abajo la caja del CTA.)
+TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+Edita la imagen anterior: cambia únicamente "[palabra mal escrita]" por "[palabra correcta]", con la misma letra y el mismo tamaño. Todo lo demás igual.
+```
+
+---
+
+## G82 · De menor a mayor (portada con barras que suben y una opción por lámina, cada una más potente que la anterior)
+
+**Ejemplo:** @artem.novitckii · https://www.instagram.com/p/DgmdTsOFsTP/ · 8.149 likes · 3.144 comentarios · 12 slides (es de herramientas de IA: portada con 10 barras grises que suben y la última en amarillo, cada una con su ícono encima; dentro, una herramienta por lámina con nombre enorme, una frase, una captura que la demuestra y puntos de avance; al final una lámina solo para el CTA)
+
+**Visual detallado**
+```
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 76 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: liso y plano, un color por lámina que se vuelve más fuerte al subir: rosa en la portada, crema de leche en la primera opción, caramelo en la segunda y tueste casi negro en la última.
+PALETA (usa SOLO estos colores): #F7B9C6 = rosa: portada, título del último escalón y caja del CTA · #F3D6A8 = leche: primer escalón · #C8702B = caramelo: segundo escalón · #2E130C = tueste: tinta y último escalón · #E8392B = rojo: escalerita llena y palabra del CTA
+TIPOGRAFÍA:
+- título de portada: Caprasimo 400, 122 px; la mitad que promete va en rojo
+- nombre de la opción: Caprasimo 400, 148 px; máximo 3 palabras
+- frase que la explica: Gabarito 700, 48 px; máximo 12 palabras
+- medida: Caprasimo + Gabarito 400 / 800, 88 px; la misma medida en todas las láminas
+- CTA: Gabarito 700 / 800, 46 px; caja plana con la palabra resaltada
+PORTADA: título arriba a la izquierda; abajo las barras que suben de izquierda a derecha, cada una con su foto redondeada encima y su nombre dentro; la última es la más oscura.
+SLIDES DEL MEDIO: nombre enorme arriba, escalerita a la derecha con el escalón encendido, una frase, foto grande de la opción y abajo la medida dibujada (un grano de café y las gotas de agua que lleva).
+CIERRE: la opción más potente con la escalerita llena, su foto, su medida y la caja del CTA.
+ELEMENTOS GRÁFICOS: barras que suben en la portada · una opción por lámina, de menor a mayor · escalerita de avance · la misma medida en todas · el fondo se vuelve más fuerte en cada escalón
+EVITA: opciones que no suben de verdad; cambiar de medida entre láminas; puntajes inventados; mostrar toda la clasificación en una sola tabla (eso es G18 o F17).
+```
+
+> Cada slide lleva poco texto (máx. ~24 palabras): el modelo lo puede escribir, pero revisa tildes y eñes letra por letra antes de publicar.
+
+### 1 · Guion (cualquier chat)
+```
+Arma un carrusel «de menor a mayor» con [N] opciones para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. Las opciones que manejo: [LISTA DE PRODUCTOS, MÉTODOS, TÉCNICAS O HERRAMIENTAS].
+Primero elige UNA sola vara para ordenarlas (más suave a más intenso, más fácil a más difícil, más barato a más caro…) y dime por qué esa. Tiene que ser algo que se pueda medir o comprobar.
+Ordénalas de menor a mayor con esa vara. Si dos empatan, deja solo una.
+Por cada opción: el nombre (máximo 3 palabras), una frase de qué la hace distinta (máximo 12 palabras), el dato de la vara (la MISMA medida en todas) y qué foto o captura mía la demuestra.
+Portada: un título de máximo 9 palabras que diga el orden («[N] [COSAS], de la más [X] a la más [Y]»). Dame 3 opciones.
+Si no te di un dato, pregúntamelo: no inventes puntajes ni cifras.
+Cierre: la opción más potente + «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+
+### 2 · Claude Code
+```
+hazme un carrusel tipo G82 (De menor a mayor (portada con barras que suben y una opción por lámina, cada una más potente que la anterior)) sobre [TEMA] para [MI NICHO]
+```
+
+### 3 · HTML en Claude, ChatGPT o Gemini (texto perfecto)
+```
+Actúa como diseñadora de carruseles de Instagram. Vas a construir el carrusel en HTML para que el texto salga perfecto (tildes, eñes y listas).
+
+GUION:
+[PEGA AQUÍ EL GUION APROBADO, SLIDE POR SLIDE, con el texto exacto de cada una]
+
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 76 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: liso y plano, un color por lámina que se vuelve más fuerte al subir: rosa en la portada, crema de leche en la primera opción, caramelo en la segunda y tueste casi negro en la última.
+PALETA (usa SOLO estos colores): #F7B9C6 = rosa: portada, título del último escalón y caja del CTA · #F3D6A8 = leche: primer escalón · #C8702B = caramelo: segundo escalón · #2E130C = tueste: tinta y último escalón · #E8392B = rojo: escalerita llena y palabra del CTA
+TIPOGRAFÍA:
+- título de portada: Caprasimo 400, 122 px; la mitad que promete va en rojo
+- nombre de la opción: Caprasimo 400, 148 px; máximo 3 palabras
+- frase que la explica: Gabarito 700, 48 px; máximo 12 palabras
+- medida: Caprasimo + Gabarito 400 / 800, 88 px; la misma medida en todas las láminas
+- CTA: Gabarito 700 / 800, 46 px; caja plana con la palabra resaltada
+PORTADA: título arriba a la izquierda; abajo las barras que suben de izquierda a derecha, cada una con su foto redondeada encima y su nombre dentro; la última es la más oscura.
+SLIDES DEL MEDIO: nombre enorme arriba, escalerita a la derecha con el escalón encendido, una frase, foto grande de la opción y abajo la medida dibujada (un grano de café y las gotas de agua que lleva).
+CIERRE: la opción más potente con la escalerita llena, su foto, su medida y la caja del CTA.
+ELEMENTOS GRÁFICOS: barras que suben en la portada · una opción por lámina, de menor a mayor · escalerita de avance · la misma medida en todas · el fondo se vuelve más fuerte en cada escalón
+EVITA: opciones que no suben de verdad; cambiar de medida entre láminas; puntajes inventados; mostrar toda la clasificación en una sola tabla (eso es G18 o F17).
+TUS FOTOS: en el HTML pon una <img src="fotos/foto-1.jpg">, fotos/foto-2.jpg… por slide, en orden. Guarda tus fotos con esos nombres, en una carpeta fotos/ junto al archivo.
+TU PRODUCTO: pon la foto real de tu producto como <img src="fotos/producto.jpg"> y las variaciones como fotos/idea-1.jpg, fotos/idea-2.jpg… No las redibujes con CSS.
+
+CÓMO LO ENTREGAS:
+- UN solo archivo HTML. Cada slide es un <section class="slide"> de exactamente 1080×1350 px, uno debajo del otro, overflow hidden.
+- Fuentes de Google Fonts con <link>; nunca -apple-system ni fuentes del sistema.
+- Ningún texto puede salirse del slide ni quedar a menos de 76 px del borde. Si no cabe, acorta el texto: no bajes la letra por debajo de 36 px.
+- Arriba de todo, un botón "Descargar PNG" que use html2canvas (https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js) con scale: 2 y baje cada slide como slide-01.png, slide-02.png…
+- Tutea en todo el texto.
+Muéstrame el resultado en la vista previa (Canvas/Artifacts) y dime qué slide te costó más encajar.
+(Para bajar los PNG: descarga el archivo .html y ábrelo con doble clic en tu navegador; dentro de la vista previa del chat el botón puede no descargar.)
+```
+
+### 4 · Gemini (Nano Banana)
+**A · Con tus fotos (las adjuntas en el mismo mensaje)**
+```
+Genera la PORTADA de un carrusel de Instagram.
+Texto exacto, tal cual, con sus tildes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~7% a los lados y nada importante en el 9% de abajo.
+FONDO: liso y plano, un color por lámina que se vuelve más fuerte al subir: rosa en la portada, crema de leche en la primera opción, caramelo en la segunda y tueste casi negro en la última.
+PALETA (usa SOLO estos colores): #F7B9C6 = rosa: portada, título del último escalón y caja del CTA · #F3D6A8 = leche: primer escalón · #C8702B = caramelo: segundo escalón · #2E130C = tueste: tinta y último escalón · #E8392B = rojo: escalerita llena y palabra del CTA
+TIPOGRAFÍA:
+- título de portada: estilo Caprasimo (400), letra de ~9% del alto; la mitad que promete va en rojo
+- nombre de la opción: estilo Caprasimo (400), letra de ~11% del alto; máximo 3 palabras
+- frase que la explica: estilo Gabarito (700), letra de ~4% del alto; máximo 12 palabras
+- medida: estilo Caprasimo + Gabarito (400 / 800), letra de ~7% del alto; la misma medida en todas las láminas
+- CTA: estilo Gabarito (700 / 800), letra de ~3% del alto; caja plana con la palabra resaltada
+COMPOSICIÓN DE ESTA SLIDE: título arriba a la izquierda; abajo las barras que suben de izquierda a derecha, cada una con su foto redondeada encima y su nombre dentro; la última es la más oscura.
+ELEMENTOS GRÁFICOS: barras que suben en la portada · una opción por lámina, de menor a mayor · escalerita de avance · la misma medida en todas · el fondo se vuelve más fuerte en cada escalón
+EVITA: opciones que no suben de verdad; cambiar de medida entre láminas; puntajes inventados; mostrar toda la clasificación en una sola tabla (eso es G18 o F17).
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+El texto debe verse nítido, sin letras inventadas ni palabras extra. Nada de marcas de agua.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**B · Con tu marca**
+```
+Genera la PORTADA de un carrusel de Instagram, imagen vertical 4:5, con MI marca en lugar de esta paleta.
+Mis colores: [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex]. Mi tipografía: [nombre o "sans ultra bold" / "serif elegante" / "manuscrita"].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+Mantén esta composición y cambia solo colores y letra:
+FONDO: liso y plano, un color por lámina que se vuelve más fuerte al subir: rosa en la portada, crema de leche en la primera opción, caramelo en la segunda y tueste casi negro en la última.
+COMPOSICIÓN: título arriba a la izquierda; abajo las barras que suben de izquierda a derecha, cada una con su foto redondeada encima y su nombre dentro; la última es la más oscura.
+ELEMENTOS: barras que suben en la portada · una opción por lámina, de menor a mayor · escalerita de avance · la misma medida en todas · el fondo se vuelve más fuerte en cada escalón
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (liso y plano, un color por lámina que se vuelve más fuerte al subir: rosa en la portada, crema de leche en la primera opción, caramelo en la segunda y tueste casi negro en la última.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Perfecto. Ahora la slide [N] con EXACTAMENTE el mismo estilo, paleta, tipografía y márgenes que la imagen anterior. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición de esta slide: nombre enorme arriba, escalerita a la derecha con el escalón encendido, una frase, foto grande de la opción y abajo la medida dibujada (un grano de café y las gotas de agua que lleva).
+(Si es la última slide, la composición es: la opción más potente con la escalerita llena, su foto, su medida y la caja del CTA.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+En la última imagen, corrige SOLO esta palabra: "[palabra mal escrita]" → "[palabra correcta]". No cambies nada más.
+```
+
+### 5 · ChatGPT (Imágenes)
+**A · Con tus fotos (las adjuntas en el mismo mensaje)**
+```
+Crea la imagen de la PORTADA de un carrusel de Instagram.
+Escribe este texto EXACTO, respetando tildes y eñes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~7% a los lados y nada importante en el 9% de abajo.
+FONDO: liso y plano, un color por lámina que se vuelve más fuerte al subir: rosa en la portada, crema de leche en la primera opción, caramelo en la segunda y tueste casi negro en la última.
+PALETA (usa SOLO estos colores): #F7B9C6 = rosa: portada, título del último escalón y caja del CTA · #F3D6A8 = leche: primer escalón · #C8702B = caramelo: segundo escalón · #2E130C = tueste: tinta y último escalón · #E8392B = rojo: escalerita llena y palabra del CTA
+TIPOGRAFÍA:
+- título de portada: estilo Caprasimo (400), letra de ~9% del alto; la mitad que promete va en rojo
+- nombre de la opción: estilo Caprasimo (400), letra de ~11% del alto; máximo 3 palabras
+- frase que la explica: estilo Gabarito (700), letra de ~4% del alto; máximo 12 palabras
+- medida: estilo Caprasimo + Gabarito (400 / 800), letra de ~7% del alto; la misma medida en todas las láminas
+- CTA: estilo Gabarito (700 / 800), letra de ~3% del alto; caja plana con la palabra resaltada
+COMPOSICIÓN DE ESTA SLIDE: título arriba a la izquierda; abajo las barras que suben de izquierda a derecha, cada una con su foto redondeada encima y su nombre dentro; la última es la más oscura.
+ELEMENTOS GRÁFICOS: barras que suben en la portada · una opción por lámina, de menor a mayor · escalerita de avance · la misma medida en todas · el fondo se vuelve más fuerte en cada escalón
+EVITA: opciones que no suben de verdad; cambiar de medida entre láminas; puntajes inventados; mostrar toda la clasificación en una sola tabla (eso es G18 o F17).
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Antes de generar, repíteme en una línea el texto que vas a escribir para confirmar que está bien.
+```
+**B · Con tu marca**
+```
+Crea la PORTADA de un carrusel de Instagram, vertical 4:5, con esta composición pero con MI identidad:
+colores [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex] y tipografía [descripción].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+FONDO: liso y plano, un color por lámina que se vuelve más fuerte al subir: rosa en la portada, crema de leche en la primera opción, caramelo en la segunda y tueste casi negro en la última.
+COMPOSICIÓN: título arriba a la izquierda; abajo las barras que suben de izquierda a derecha, cada una con su foto redondeada encima y su nombre dentro; la última es la más oscura.
+ELEMENTOS: barras que suben en la portada · una opción por lámina, de menor a mayor · escalerita de avance · la misma medida en todas · el fondo se vuelve más fuerte en cada escalón
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (liso y plano, un color por lámina que se vuelve más fuerte al subir: rosa en la portada, crema de leche en la primera opción, caramelo en la segunda y tueste casi negro en la última.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Ahora la slide [N]. Mismo estilo, misma paleta, misma tipografía y mismo encuadre que la imagen anterior: es una serie. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición: nombre enorme arriba, escalerita a la derecha con el escalón encendido, una frase, foto grande de la opción y abajo la medida dibujada (un grano de café y las gotas de agua que lleva).
+(Si es la última slide, la composición es: la opción más potente con la escalerita llena, su foto, su medida y la caja del CTA.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+Edita la imagen anterior: cambia únicamente "[palabra mal escrita]" por "[palabra correcta]", con la misma letra y el mismo tamaño. Todo lo demás igual.
+```
+
+---
+
+## G83 · Lo que le pedirías a tu rubro (deseos que aún no existen: el pedido y, al deslizar, cómo se vería)
+
+**Ejemplo:** @guille.colladomk · https://www.instagram.com/p/DhOKF2RCKeU/ · 2.400 likes · 101 comentarios · 14 slides (es de marketing: funciones que le pide a una red social; un pedido en mayúsculas rojas sobre papel arrugado y, en la lámina siguiente, un celular con la pantalla imaginada; cierra preguntando cuál añadirías tú)
+
+**Visual detallado**
+```
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 66 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: plano y de color: amarillo para la portada y la maqueta (con un círculo más claro detrás del objeto), celeste para el pedido y rojo coral para el cierre.
+PALETA (usa SOLO estos colores): #FFC531 = sol: portada, maqueta y palabra del CTA · #10204A = noche: titulares, texto y caja del CTA · #1D4FC4 = azul: el pedido · #D93A22 = coral: fondo del cierre; un tono más claro (#E8432A) en la etiqueta «idea, no existe» · #BFE2F7 = celeste: fondo del pedido
+TIPOGRAFÍA:
+- pedido y títulos: Passion One 900, mayúsculas, 190 px; máximo 6 palabras, en 2 o 3 líneas apretadas
+- remate del pedido: Yellowtail 400, 136 px; manuscrita roja; una sola idea
+- molestia y notas: Figtree 700, 46 px; una frase
+- etiqueta de lo imaginado: Figtree 800, mayúsculas, 38 px; «idea · no existe», siempre dentro de la imagen
+- CTA: Figtree 700 / 800, 46 px; caja plana con la palabra resaltada
+PORTADA: tres líneas enormes en mayúsculas, el remate manuscrito a la izquierda («y todavía no existe») y el objeto recortado a la derecha.
+SLIDES DEL MEDIO: en pareja: 1) el pedido numerado en letra enorme, la molestia en una frase y la foto que la muestra; 2) «Se vería así» con la maqueta, la etiqueta roja y dos notas blancas unidas con una línea.
+CIERRE: «¿Qué le pides tú?» en grande, tres deseos sueltos en globos para dar ideas, el objeto a la derecha y la caja del CTA.
+ELEMENTOS GRÁFICOS: pedido y maqueta en láminas seguidas · etiqueta «idea · no existe» en cada maqueta · la molestia real en una frase · globos con otros deseos en el cierre
+EVITA: que parezca una noticia (eso es G02); maquetas sin rotular; pedir algo que ya existe; pedidos vagos que no se pueden dibujar.
+```
+
+> OJO: esta ficha lleva más de ~25 palabras por slide. Los modelos de imagen fallan tildes y listas largas: usa la VARIANTE C (fondo sin texto) y pon el texto con la opción HTML.
+
+### 1 · Guion (cualquier chat)
+```
+Arma un carrusel «lo que le pedirías a [MI RUBRO, PRODUCTO O HERRAMIENTA]» para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. Las molestias que más escucho de mis clientas: [LISTA].
+Dame [N] deseos (de 3 a 6) que TODAVÍA NO EXISTAN. Antes de proponer cada uno, busca si ya existe algo así; si existe, cámbialo.
+Por cada deseo: el pedido en máximo 6 palabras («Que lave mi ropa mientras vuelo»), la molestia real que lo provoca en una frase con un poco de humor, y cómo se vería: qué foto uso, qué le agrego encima y 2 notas cortas de cómo funcionaría.
+Escribe «IDEA · NO EXISTE» en cada lámina donde se vea lo imaginado.
+Portada: a quién se lo pido + que todavía no existe, en máximo 10 palabras (dame 3 opciones).
+Sin cifras que yo no te dé y sin fechas de lanzamiento.
+Cierre: «¿Qué le pides tú?» + «comenta [PALABRA] y te mando [REGALO]».
+Tutea.
+```
+
+### 2 · Claude Code
+```
+hazme un carrusel tipo G83 (Lo que le pedirías a tu rubro (deseos que aún no existen: el pedido y, al deslizar, cómo se vería)) sobre [TEMA] para [MI NICHO]
+```
+
+### 3 · HTML en Claude, ChatGPT o Gemini (texto perfecto)
+```
+Actúa como diseñadora de carruseles de Instagram. Vas a construir el carrusel en HTML para que el texto salga perfecto (tildes, eñes y listas).
+
+GUION:
+[PEGA AQUÍ EL GUION APROBADO, SLIDE POR SLIDE, con el texto exacto de cada una]
+
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 66 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: plano y de color: amarillo para la portada y la maqueta (con un círculo más claro detrás del objeto), celeste para el pedido y rojo coral para el cierre.
+PALETA (usa SOLO estos colores): #FFC531 = sol: portada, maqueta y palabra del CTA · #10204A = noche: titulares, texto y caja del CTA · #1D4FC4 = azul: el pedido · #D93A22 = coral: fondo del cierre; un tono más claro (#E8432A) en la etiqueta «idea, no existe» · #BFE2F7 = celeste: fondo del pedido
+TIPOGRAFÍA:
+- pedido y títulos: Passion One 900, mayúsculas, 190 px; máximo 6 palabras, en 2 o 3 líneas apretadas
+- remate del pedido: Yellowtail 400, 136 px; manuscrita roja; una sola idea
+- molestia y notas: Figtree 700, 46 px; una frase
+- etiqueta de lo imaginado: Figtree 800, mayúsculas, 38 px; «idea · no existe», siempre dentro de la imagen
+- CTA: Figtree 700 / 800, 46 px; caja plana con la palabra resaltada
+PORTADA: tres líneas enormes en mayúsculas, el remate manuscrito a la izquierda («y todavía no existe») y el objeto recortado a la derecha.
+SLIDES DEL MEDIO: en pareja: 1) el pedido numerado en letra enorme, la molestia en una frase y la foto que la muestra; 2) «Se vería así» con la maqueta, la etiqueta roja y dos notas blancas unidas con una línea.
+CIERRE: «¿Qué le pides tú?» en grande, tres deseos sueltos en globos para dar ideas, el objeto a la derecha y la caja del CTA.
+ELEMENTOS GRÁFICOS: pedido y maqueta en láminas seguidas · etiqueta «idea · no existe» en cada maqueta · la molestia real en una frase · globos con otros deseos en el cierre
+EVITA: que parezca una noticia (eso es G02); maquetas sin rotular; pedir algo que ya existe; pedidos vagos que no se pueden dibujar.
+TUS FOTOS: en el HTML pon una <img src="fotos/foto-1.jpg">, fotos/foto-2.jpg… por slide, en orden. Guarda tus fotos con esos nombres, en una carpeta fotos/ junto al archivo.
+TU PRODUCTO: pon la foto real de tu producto como <img src="fotos/producto.jpg"> y las variaciones como fotos/idea-1.jpg, fotos/idea-2.jpg… No las redibujes con CSS.
+
+CÓMO LO ENTREGAS:
+- UN solo archivo HTML. Cada slide es un <section class="slide"> de exactamente 1080×1350 px, uno debajo del otro, overflow hidden.
+- Fuentes de Google Fonts con <link>; nunca -apple-system ni fuentes del sistema.
+- Ningún texto puede salirse del slide ni quedar a menos de 66 px del borde. Si no cabe, acorta el texto: no bajes la letra por debajo de 36 px.
+- Arriba de todo, un botón "Descargar PNG" que use html2canvas (https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js) con scale: 2 y baje cada slide como slide-01.png, slide-02.png…
+- Tutea en todo el texto.
+Muéstrame el resultado en la vista previa (Canvas/Artifacts) y dime qué slide te costó más encajar.
+(Para bajar los PNG: descarga el archivo .html y ábrelo con doble clic en tu navegador; dentro de la vista previa del chat el botón puede no descargar.)
+```
+
+### 4 · Gemini (Nano Banana)
+**A · Con tus fotos (las adjuntas en el mismo mensaje)**
+```
+Genera la PORTADA de un carrusel de Instagram.
+Texto exacto, tal cual, con sus tildes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~6% a los lados y nada importante en el 9% de abajo.
+FONDO: plano y de color: amarillo para la portada y la maqueta (con un círculo más claro detrás del objeto), celeste para el pedido y rojo coral para el cierre.
+PALETA (usa SOLO estos colores): #FFC531 = sol: portada, maqueta y palabra del CTA · #10204A = noche: titulares, texto y caja del CTA · #1D4FC4 = azul: el pedido · #D93A22 = coral: fondo del cierre; un tono más claro (#E8432A) en la etiqueta «idea, no existe» · #BFE2F7 = celeste: fondo del pedido
+TIPOGRAFÍA:
+- pedido y títulos: estilo Passion One (900), mayúsculas, letra de ~14% del alto; máximo 6 palabras, en 2 o 3 líneas apretadas
+- remate del pedido: estilo Yellowtail (400), letra de ~10% del alto; manuscrita roja; una sola idea
+- molestia y notas: estilo Figtree (700), letra de ~3% del alto; una frase
+- etiqueta de lo imaginado: estilo Figtree (800), mayúsculas, letra de ~3% del alto; «idea · no existe», siempre dentro de la imagen
+- CTA: estilo Figtree (700 / 800), letra de ~3% del alto; caja plana con la palabra resaltada
+COMPOSICIÓN DE ESTA SLIDE: tres líneas enormes en mayúsculas, el remate manuscrito a la izquierda («y todavía no existe») y el objeto recortado a la derecha.
+ELEMENTOS GRÁFICOS: pedido y maqueta en láminas seguidas · etiqueta «idea · no existe» en cada maqueta · la molestia real en una frase · globos con otros deseos en el cierre
+EVITA: que parezca una noticia (eso es G02); maquetas sin rotular; pedir algo que ya existe; pedidos vagos que no se pueden dibujar.
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+El texto debe verse nítido, sin letras inventadas ni palabras extra. Nada de marcas de agua.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**B · Con tu marca**
+```
+Genera la PORTADA de un carrusel de Instagram, imagen vertical 4:5, con MI marca en lugar de esta paleta.
+Mis colores: [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex]. Mi tipografía: [nombre o "sans ultra bold" / "serif elegante" / "manuscrita"].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+Mantén esta composición y cambia solo colores y letra:
+FONDO: plano y de color: amarillo para la portada y la maqueta (con un círculo más claro detrás del objeto), celeste para el pedido y rojo coral para el cierre.
+COMPOSICIÓN: tres líneas enormes en mayúsculas, el remate manuscrito a la izquierda («y todavía no existe») y el objeto recortado a la derecha.
+ELEMENTOS: pedido y maqueta en láminas seguidas · etiqueta «idea · no existe» en cada maqueta · la molestia real en una frase · globos con otros deseos en el cierre
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (plano y de color: amarillo para la portada y la maqueta (con un círculo más claro detrás del objeto), celeste para el pedido y rojo coral para el cierre.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Perfecto. Ahora la slide [N] con EXACTAMENTE el mismo estilo, paleta, tipografía y márgenes que la imagen anterior. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición de esta slide: en pareja: 1) el pedido numerado en letra enorme, la molestia en una frase y la foto que la muestra; 2) «Se vería así» con la maqueta, la etiqueta roja y dos notas blancas unidas con una línea.
+(Si es la última slide, la composición es: «¿Qué le pides tú?» en grande, tres deseos sueltos en globos para dar ideas, el objeto a la derecha y la caja del CTA.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+En la última imagen, corrige SOLO esta palabra: "[palabra mal escrita]" → "[palabra correcta]". No cambies nada más.
+```
+
+### 5 · ChatGPT (Imágenes)
+**A · Con tus fotos (las adjuntas en el mismo mensaje)**
+```
+Crea la imagen de la PORTADA de un carrusel de Instagram.
+Escribe este texto EXACTO, respetando tildes y eñes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~6% a los lados y nada importante en el 9% de abajo.
+FONDO: plano y de color: amarillo para la portada y la maqueta (con un círculo más claro detrás del objeto), celeste para el pedido y rojo coral para el cierre.
+PALETA (usa SOLO estos colores): #FFC531 = sol: portada, maqueta y palabra del CTA · #10204A = noche: titulares, texto y caja del CTA · #1D4FC4 = azul: el pedido · #D93A22 = coral: fondo del cierre; un tono más claro (#E8432A) en la etiqueta «idea, no existe» · #BFE2F7 = celeste: fondo del pedido
+TIPOGRAFÍA:
+- pedido y títulos: estilo Passion One (900), mayúsculas, letra de ~14% del alto; máximo 6 palabras, en 2 o 3 líneas apretadas
+- remate del pedido: estilo Yellowtail (400), letra de ~10% del alto; manuscrita roja; una sola idea
+- molestia y notas: estilo Figtree (700), letra de ~3% del alto; una frase
+- etiqueta de lo imaginado: estilo Figtree (800), mayúsculas, letra de ~3% del alto; «idea · no existe», siempre dentro de la imagen
+- CTA: estilo Figtree (700 / 800), letra de ~3% del alto; caja plana con la palabra resaltada
+COMPOSICIÓN DE ESTA SLIDE: tres líneas enormes en mayúsculas, el remate manuscrito a la izquierda («y todavía no existe») y el objeto recortado a la derecha.
+ELEMENTOS GRÁFICOS: pedido y maqueta en láminas seguidas · etiqueta «idea · no existe» en cada maqueta · la molestia real en una frase · globos con otros deseos en el cierre
+EVITA: que parezca una noticia (eso es G02); maquetas sin rotular; pedir algo que ya existe; pedidos vagos que no se pueden dibujar.
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Antes de generar, repíteme en una línea el texto que vas a escribir para confirmar que está bien.
+```
+**B · Con tu marca**
+```
+Crea la PORTADA de un carrusel de Instagram, vertical 4:5, con esta composición pero con MI identidad:
+colores [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex] y tipografía [descripción].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+FONDO: plano y de color: amarillo para la portada y la maqueta (con un círculo más claro detrás del objeto), celeste para el pedido y rojo coral para el cierre.
+COMPOSICIÓN: tres líneas enormes en mayúsculas, el remate manuscrito a la izquierda («y todavía no existe») y el objeto recortado a la derecha.
+ELEMENTOS: pedido y maqueta en láminas seguidas · etiqueta «idea · no existe» en cada maqueta · la molestia real en una frase · globos con otros deseos en el cierre
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (plano y de color: amarillo para la portada y la maqueta (con un círculo más claro detrás del objeto), celeste para el pedido y rojo coral para el cierre.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Ahora la slide [N]. Mismo estilo, misma paleta, misma tipografía y mismo encuadre que la imagen anterior: es una serie. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición: en pareja: 1) el pedido numerado en letra enorme, la molestia en una frase y la foto que la muestra; 2) «Se vería así» con la maqueta, la etiqueta roja y dos notas blancas unidas con una línea.
+(Si es la última slide, la composición es: «¿Qué le pides tú?» en grande, tres deseos sueltos en globos para dar ideas, el objeto a la derecha y la caja del CTA.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+Edita la imagen anterior: cambia únicamente "[palabra mal escrita]" por "[palabra correcta]", con la misma letra y el mismo tamaño. Todo lo demás igual.
+```
+
+---
+
+## G84 · Mira lo que otros hicieron con esto (una pieza real de tu comunidad por lámina, con crédito)
+
+**Ejemplo:** @openai · https://www.instagram.com/p/Dg-L5bdG2z8/ · 20.991 likes · 286 comentarios · 16 slides (es de tecnología: portada con seis imágenes inclinadas asomando y el título al centro; después, una publicación real por lámina dentro de una tarjeta blanca, con foto, nombre, @, texto y lo que construyó; la segunda referencia usa un titular corto encima de cada pieza)
+
+**Visual detallado**
+```
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 64 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: un color liso distinto en cada lámina (rosa, verde botella, mostaza, rosa) y encima una tarjeta crema grande; en la portada, seis fotos de piezas inclinadas asoman por arriba y por abajo.
+PALETA (usa SOLO estos colores): #F9D9D0 = rosa empolvado: fondo de portada y cierre · #B3245C = frambuesa: título, rótulos y caja del CTA · #1E4B3E = verde botella: fondo de una lámina · #F2B632 = mostaza: fondo de una lámina, rayas y palabra del CTA · #FFFAF3 = papel: tarjeta · #33141F = ciruela oscuro: textos
+TIPOGRAFÍA:
+- título de portada: Young Serif 400, 124 px; una frase de máximo 8 palabras
+- frase de la persona: Young Serif 400, 50 px; entre comillas, en sus palabras
+- nombre y @: Figtree 900 / 600, 42 px; siempre visibles: es el crédito
+- datos: Figtree 800, 36 px; qué pieza es y con qué se hizo
+- CTA: Figtree 700 / 900, 44 px; caja lisa con la palabra resaltada
+PORTADA: seis fotos inclinadas, tres arriba y tres abajo, con el título al centro y una línea corta que invita a deslizar.
+SLIDES DEL MEDIO: una tarjeta: persona y @, su frase, la foto grande de la pieza y dos datos abajo; cambia el color del fondo.
+CIERRE: la tarjeta de la pieza más fácil de imitar, con la foto más baja, y debajo la caja del CTA con cómo se hace.
+ELEMENTOS GRÁFICOS: nombre y @ en cada pieza · la foto manda · palabras de la persona, sin pulir · dos datos para repetirlo
+EVITA: publicar sin permiso o sin crédito; frases inventadas; fotos de catálogo; confundirla con G70 (allá son respuestas, aquí cosas hechas).
+```
+
+> OJO: esta ficha lleva más de ~25 palabras por slide. Los modelos de imagen fallan tildes y listas largas: usa la VARIANTE C (fondo sin texto) y pon el texto con la opción HTML.
+
+### 1 · Guion (cualquier chat)
+```
+Arma un carrusel «mira lo que otros hicieron con esto» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. Lo que usaron: [MI PRODUCTO, CLASE, RECETA O MÉTODO].
+Las piezas que me dieron permiso de mostrar: [POR CADA UNA: NOMBRE, @, QUÉ HIZO, QUÉ ME ESCRIBIÓ, FOTO].
+Usa SOLO esas personas y sus palabras. Puedes acortarlas, pero no inventes frases, nombres ni resultados. Si me falta alguna, dime qué pedirle.
+Portada: una frase de máximo 8 palabras que empiece con «Mira lo que…» y diga con qué lo hicieron (dame 3 opciones).
+Por slide: nombre y @, su frase (máximo 18 palabras), qué pieza es y con qué la hizo (máximo 6 palabras cada dato).
+Ordena de la más llamativa a la más fácil de imitar.
+Cierre: la más fácil + «comenta [PALABRA] y te mando [REGALO: CÓMO SE HACE ESA PIEZA]».
+Escríbeme también el mensaje corto para pedir permiso a cada persona. Tutea.
+```
+
+### 2 · Claude Code
+```
+hazme un carrusel tipo G84 (Mira lo que otros hicieron con esto (una pieza real de tu comunidad por lámina, con crédito)) sobre [TEMA] para [MI NICHO]
+```
+
+### 3 · HTML en Claude, ChatGPT o Gemini (texto perfecto)
+```
+Actúa como diseñadora de carruseles de Instagram. Vas a construir el carrusel en HTML para que el texto salga perfecto (tildes, eñes y listas).
+
+GUION:
+[PEGA AQUÍ EL GUION APROBADO, SLIDE POR SLIDE, con el texto exacto de cada una]
+
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 64 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: un color liso distinto en cada lámina (rosa, verde botella, mostaza, rosa) y encima una tarjeta crema grande; en la portada, seis fotos de piezas inclinadas asoman por arriba y por abajo.
+PALETA (usa SOLO estos colores): #F9D9D0 = rosa empolvado: fondo de portada y cierre · #B3245C = frambuesa: título, rótulos y caja del CTA · #1E4B3E = verde botella: fondo de una lámina · #F2B632 = mostaza: fondo de una lámina, rayas y palabra del CTA · #FFFAF3 = papel: tarjeta · #33141F = ciruela oscuro: textos
+TIPOGRAFÍA:
+- título de portada: Young Serif 400, 124 px; una frase de máximo 8 palabras
+- frase de la persona: Young Serif 400, 50 px; entre comillas, en sus palabras
+- nombre y @: Figtree 900 / 600, 42 px; siempre visibles: es el crédito
+- datos: Figtree 800, 36 px; qué pieza es y con qué se hizo
+- CTA: Figtree 700 / 900, 44 px; caja lisa con la palabra resaltada
+PORTADA: seis fotos inclinadas, tres arriba y tres abajo, con el título al centro y una línea corta que invita a deslizar.
+SLIDES DEL MEDIO: una tarjeta: persona y @, su frase, la foto grande de la pieza y dos datos abajo; cambia el color del fondo.
+CIERRE: la tarjeta de la pieza más fácil de imitar, con la foto más baja, y debajo la caja del CTA con cómo se hace.
+ELEMENTOS GRÁFICOS: nombre y @ en cada pieza · la foto manda · palabras de la persona, sin pulir · dos datos para repetirlo
+EVITA: publicar sin permiso o sin crédito; frases inventadas; fotos de catálogo; confundirla con G70 (allá son respuestas, aquí cosas hechas).
+TUS FOTOS: en el HTML pon una <img src="fotos/foto-1.jpg">, fotos/foto-2.jpg… por slide, en orden. Guarda tus fotos con esos nombres, en una carpeta fotos/ junto al archivo.
+TU PRODUCTO: pon la foto real de tu producto como <img src="fotos/producto.jpg"> y las variaciones como fotos/idea-1.jpg, fotos/idea-2.jpg… No las redibujes con CSS.
+
+CÓMO LO ENTREGAS:
+- UN solo archivo HTML. Cada slide es un <section class="slide"> de exactamente 1080×1350 px, uno debajo del otro, overflow hidden.
+- Fuentes de Google Fonts con <link>; nunca -apple-system ni fuentes del sistema.
+- Ningún texto puede salirse del slide ni quedar a menos de 64 px del borde. Si no cabe, acorta el texto: no bajes la letra por debajo de 36 px.
+- Arriba de todo, un botón "Descargar PNG" que use html2canvas (https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js) con scale: 2 y baje cada slide como slide-01.png, slide-02.png…
+- Tutea en todo el texto.
+Muéstrame el resultado en la vista previa (Canvas/Artifacts) y dime qué slide te costó más encajar.
+(Para bajar los PNG: descarga el archivo .html y ábrelo con doble clic en tu navegador; dentro de la vista previa del chat el botón puede no descargar.)
+```
+
+### 4 · Gemini (Nano Banana)
+**A · Con tus fotos (las adjuntas en el mismo mensaje)**
+```
+Genera la PORTADA de un carrusel de Instagram.
+Texto exacto, tal cual, con sus tildes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~6% a los lados y nada importante en el 9% de abajo.
+FONDO: un color liso distinto en cada lámina (rosa, verde botella, mostaza, rosa) y encima una tarjeta crema grande; en la portada, seis fotos de piezas inclinadas asoman por arriba y por abajo.
+PALETA (usa SOLO estos colores): #F9D9D0 = rosa empolvado: fondo de portada y cierre · #B3245C = frambuesa: título, rótulos y caja del CTA · #1E4B3E = verde botella: fondo de una lámina · #F2B632 = mostaza: fondo de una lámina, rayas y palabra del CTA · #FFFAF3 = papel: tarjeta · #33141F = ciruela oscuro: textos
+TIPOGRAFÍA:
+- título de portada: estilo Young Serif (400), letra de ~9% del alto; una frase de máximo 8 palabras
+- frase de la persona: estilo Young Serif (400), letra de ~4% del alto; entre comillas, en sus palabras
+- nombre y @: estilo Figtree (900 / 600), letra de ~3% del alto; siempre visibles: es el crédito
+- datos: estilo Figtree (800), letra de ~3% del alto; qué pieza es y con qué se hizo
+- CTA: estilo Figtree (700 / 900), letra de ~3% del alto; caja lisa con la palabra resaltada
+COMPOSICIÓN DE ESTA SLIDE: seis fotos inclinadas, tres arriba y tres abajo, con el título al centro y una línea corta que invita a deslizar.
+ELEMENTOS GRÁFICOS: nombre y @ en cada pieza · la foto manda · palabras de la persona, sin pulir · dos datos para repetirlo
+EVITA: publicar sin permiso o sin crédito; frases inventadas; fotos de catálogo; confundirla con G70 (allá son respuestas, aquí cosas hechas).
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+El texto debe verse nítido, sin letras inventadas ni palabras extra. Nada de marcas de agua.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**B · Con tu marca**
+```
+Genera la PORTADA de un carrusel de Instagram, imagen vertical 4:5, con MI marca en lugar de esta paleta.
+Mis colores: [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex]. Mi tipografía: [nombre o "sans ultra bold" / "serif elegante" / "manuscrita"].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+Mantén esta composición y cambia solo colores y letra:
+FONDO: un color liso distinto en cada lámina (rosa, verde botella, mostaza, rosa) y encima una tarjeta crema grande; en la portada, seis fotos de piezas inclinadas asoman por arriba y por abajo.
+COMPOSICIÓN: seis fotos inclinadas, tres arriba y tres abajo, con el título al centro y una línea corta que invita a deslizar.
+ELEMENTOS: nombre y @ en cada pieza · la foto manda · palabras de la persona, sin pulir · dos datos para repetirlo
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: lleva tus fotos o capturas reales (un color liso distinto en cada lámina (rosa, verde botella, mostaza, rosa) y encima una tarjeta crema grande; en la portada, seis fotos de piezas inclinadas asoman por arriba y por abajo.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Perfecto. Ahora la slide [N] con EXACTAMENTE el mismo estilo, paleta, tipografía y márgenes que la imagen anterior. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición de esta slide: una tarjeta: persona y @, su frase, la foto grande de la pieza y dos datos abajo; cambia el color del fondo.
+(Si es la última slide, la composición es: la tarjeta de la pieza más fácil de imitar, con la foto más baja, y debajo la caja del CTA con cómo se hace.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**Arreglar una palabra**
+```
+En la última imagen, corrige SOLO esta palabra: "[palabra mal escrita]" → "[palabra correcta]". No cambies nada más.
+```
+
+### 5 · ChatGPT (Imágenes)
+**A · Con tus fotos (las adjuntas en el mismo mensaje)**
+```
+Crea la imagen de la PORTADA de un carrusel de Instagram.
+Escribe este texto EXACTO, respetando tildes y eñes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~6% a los lados y nada importante en el 9% de abajo.
+FONDO: un color liso distinto en cada lámina (rosa, verde botella, mostaza, rosa) y encima una tarjeta crema grande; en la portada, seis fotos de piezas inclinadas asoman por arriba y por abajo.
+PALETA (usa SOLO estos colores): #F9D9D0 = rosa empolvado: fondo de portada y cierre · #B3245C = frambuesa: título, rótulos y caja del CTA · #1E4B3E = verde botella: fondo de una lámina · #F2B632 = mostaza: fondo de una lámina, rayas y palabra del CTA · #FFFAF3 = papel: tarjeta · #33141F = ciruela oscuro: textos
+TIPOGRAFÍA:
+- título de portada: estilo Young Serif (400), letra de ~9% del alto; una frase de máximo 8 palabras
+- frase de la persona: estilo Young Serif (400), letra de ~4% del alto; entre comillas, en sus palabras
+- nombre y @: estilo Figtree (900 / 600), letra de ~3% del alto; siempre visibles: es el crédito
+- datos: estilo Figtree (800), letra de ~3% del alto; qué pieza es y con qué se hizo
+- CTA: estilo Figtree (700 / 900), letra de ~3% del alto; caja lisa con la palabra resaltada
+COMPOSICIÓN DE ESTA SLIDE: seis fotos inclinadas, tres arriba y tres abajo, con el título al centro y una línea corta que invita a deslizar.
+ELEMENTOS GRÁFICOS: nombre y @ en cada pieza · la foto manda · palabras de la persona, sin pulir · dos datos para repetirlo
+EVITA: publicar sin permiso o sin crédito; frases inventadas; fotos de catálogo; confundirla con G70 (allá son respuestas, aquí cosas hechas).
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+Antes de generar, repíteme en una línea el texto que vas a escribir para confirmar que está bien.
+```
+**B · Con tu marca**
+```
+Crea la PORTADA de un carrusel de Instagram, vertical 4:5, con esta composición pero con MI identidad:
+colores [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex] y tipografía [descripción].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+FONDO: un color liso distinto en cada lámina (rosa, verde botella, mostaza, rosa) y encima una tarjeta crema grande; en la portada, seis fotos de piezas inclinadas asoman por arriba y por abajo.
+COMPOSICIÓN: seis fotos inclinadas, tres arriba y tres abajo, con el título al centro y una línea corta que invita a deslizar.
+ELEMENTOS: nombre y @ en cada pieza · la foto manda · palabras de la persona, sin pulir · dos datos para repetirlo
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: lleva tus fotos o capturas reales (un color liso distinto en cada lámina (rosa, verde botella, mostaza, rosa) y encima una tarjeta crema grande; en la portada, seis fotos de piezas inclinadas asoman por arriba y por abajo.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Ahora la slide [N]. Mismo estilo, misma paleta, misma tipografía y mismo encuadre que la imagen anterior: es una serie. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición: una tarjeta: persona y @, su frase, la foto grande de la pieza y dos datos abajo; cambia el color del fondo.
+(Si es la última slide, la composición es: la tarjeta de la pieza más fácil de imitar, con la foto más baja, y debajo la caja del CTA con cómo se hace.)
+TUS FOTOS: adjunta en este mismo mensaje las fotos de esta slide, en orden, y úsalas tal cual: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarlas.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**Arreglar una palabra**
+```
+Edita la imagen anterior: cambia únicamente "[palabra mal escrita]" por "[palabra correcta]", con la misma letra y el mismo tamaño. Todo lo demás igual.
+```
+
+---
+
+## G85 · El cementerio (lo que desapareció por un cambio: qué era, qué lo reemplazó y la ironía final)
+
+**Ejemplo:** @okaashish · https://www.instagram.com/p/DemPt4GD_N8/ · 17.289 likes · 233 comentarios · 11 slides (es de servicios que perdieron su lugar por la IA: portada con lápidas dibujadas a mano, una lámina por cosa con su nombre subrayado, su imagen y dos o tres frases, dos personajes chicos que miran, y una lámina final llamada «la ironía»)
+
+**Visual detallado**
+```
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 70 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: noche azul verdosa lisa con estrellas chicas, lomas de pasto dibujadas y una lápida grande de piedra clara que contiene todo; en la portada, cinco lápidas con el dibujo de cada objeto y una luna.
+PALETA (usa SOLO estos colores): #214A50 = noche: fondo · #D3CCBB = piedra: lápida · #5F8A45 = pasto: base de todas las láminas · #F3C64B = luna: línea de portada, título de la ironía y caja del CTA · #E4603F = coral: flores y palabra del CTA · #F6EBD3 = crema: títulos sobre la noche y letrero · #17292D = tinta: contornos y textos
+TIPOGRAFÍA:
+- título de portada: Grenze Gotisch 800, 178 px; letra gótica que se lee bien en grande
+- nombre en la lápida: Grenze Gotisch 800, 118 px; máximo 4 palabras
+- qué era / lo reemplazó: Alegreya Sans 500 / 900, 45 px; «Lo reemplazó» en negrita terracota
+- letrero «todavía respira»: Alegreya Sans 700, 38 px; solo si algo sigue vivo
+- CTA: Alegreya Sans 700 / 900, 46 px; caja amarilla con la palabra resaltada
+PORTADA: título grande arriba, la línea con el cambio que lo causó y cinco lápidas con el dibujo de cada objeto; el personaje saluda.
+SLIDES DEL MEDIO: una lápida que ocupa la lámina: «aquí descansa», el nombre, la foto enmarcada, qué era y qué lo reemplazó; abajo el personaje y el letrero de lo que sigue vivo.
+CIERRE: «La ironía»: dos frases sobre lo que el cambio no reemplazó, una foto que lo muestra, el personaje y la caja del CTA.
+ELEMENTOS GRÁFICOS: una lápida por cosa · qué era + qué lo reemplazó · el mismo personaje en todas · la ironía antes del CTA
+EVITA: cosas que siguen vivas presentadas como muertas; años o cifras sin fuente; burlarse de quien aún lo usa; quedarse sin la ironía; confundirla con G02 (noticia) o G25.
+```
+
+> OJO: esta ficha lleva más de ~25 palabras por slide. Los modelos de imagen fallan tildes y listas largas: usa la VARIANTE C (fondo sin texto) y pon el texto con la opción HTML.
+
+### 1 · Guion (cualquier chat)
+```
+Arma un carrusel «el cementerio» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. El cambio que transformó mi rubro: [QUÉ CAMBIÓ].
+Propón 8 objetos, oficios o costumbres de mi rubro que desaparecieron o casi por ese cambio. Marca cuáles siguen vivos en algún lugar y no los des por muertos. Yo elijo [N].
+Por cada uno: nombre (máximo 4 palabras), qué era con un detalle que se pueda recordar (máximo 18 palabras) y qué lo reemplazó (máximo 15 palabras).
+Pon un año o una cifra solo si me das el enlace de la fuente. Si no, escríbelo sin número.
+Portada: «El cementerio de [MI RUBRO]» + una línea de máximo 8 palabras con el cambio que lo causó.
+La ironía: 2 frases sobre lo que el cambio no pudo reemplazar, conectadas con lo que yo hago.
+Cierre: «comenta [PALABRA] y te mando [REGALO]». Dime qué foto o dibujo va en cada lápida. Tutea.
+```
+
+### 2 · Claude Code
+```
+hazme un carrusel tipo G85 (El cementerio (lo que desapareció por un cambio: qué era, qué lo reemplazó y la ironía final)) sobre [TEMA] para [MI NICHO]
+```
+
+### 3 · HTML en Claude, ChatGPT o Gemini (texto perfecto)
+```
+Actúa como diseñadora de carruseles de Instagram. Vas a construir el carrusel en HTML para que el texto salga perfecto (tildes, eñes y listas).
+
+GUION:
+[PEGA AQUÍ EL GUION APROBADO, SLIDE POR SLIDE, con el texto exacto de cada una]
+
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 70 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: noche azul verdosa lisa con estrellas chicas, lomas de pasto dibujadas y una lápida grande de piedra clara que contiene todo; en la portada, cinco lápidas con el dibujo de cada objeto y una luna.
+PALETA (usa SOLO estos colores): #214A50 = noche: fondo · #D3CCBB = piedra: lápida · #5F8A45 = pasto: base de todas las láminas · #F3C64B = luna: línea de portada, título de la ironía y caja del CTA · #E4603F = coral: flores y palabra del CTA · #F6EBD3 = crema: títulos sobre la noche y letrero · #17292D = tinta: contornos y textos
+TIPOGRAFÍA:
+- título de portada: Grenze Gotisch 800, 178 px; letra gótica que se lee bien en grande
+- nombre en la lápida: Grenze Gotisch 800, 118 px; máximo 4 palabras
+- qué era / lo reemplazó: Alegreya Sans 500 / 900, 45 px; «Lo reemplazó» en negrita terracota
+- letrero «todavía respira»: Alegreya Sans 700, 38 px; solo si algo sigue vivo
+- CTA: Alegreya Sans 700 / 900, 46 px; caja amarilla con la palabra resaltada
+PORTADA: título grande arriba, la línea con el cambio que lo causó y cinco lápidas con el dibujo de cada objeto; el personaje saluda.
+SLIDES DEL MEDIO: una lápida que ocupa la lámina: «aquí descansa», el nombre, la foto enmarcada, qué era y qué lo reemplazó; abajo el personaje y el letrero de lo que sigue vivo.
+CIERRE: «La ironía»: dos frases sobre lo que el cambio no reemplazó, una foto que lo muestra, el personaje y la caja del CTA.
+ELEMENTOS GRÁFICOS: una lápida por cosa · qué era + qué lo reemplazó · el mismo personaje en todas · la ironía antes del CTA
+EVITA: cosas que siguen vivas presentadas como muertas; años o cifras sin fuente; burlarse de quien aún lo usa; quedarse sin la ironía; confundirla con G02 (noticia) o G25.
+TU FOTO: en el HTML pon la foto como <img src="fotos/foto-1.jpg"> a sangre. Guarda tu foto con ese nombre, en una carpeta fotos/ junto al archivo.
+
+CÓMO LO ENTREGAS:
+- UN solo archivo HTML. Cada slide es un <section class="slide"> de exactamente 1080×1350 px, uno debajo del otro, overflow hidden.
+- Fuentes de Google Fonts con <link>; nunca -apple-system ni fuentes del sistema.
+- Ningún texto puede salirse del slide ni quedar a menos de 70 px del borde. Si no cabe, acorta el texto: no bajes la letra por debajo de 36 px.
+- Arriba de todo, un botón "Descargar PNG" que use html2canvas (https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js) con scale: 2 y baje cada slide como slide-01.png, slide-02.png…
+- Tutea en todo el texto.
+Muéstrame el resultado en la vista previa (Canvas/Artifacts) y dime qué slide te costó más encajar.
+(Para bajar los PNG: descarga el archivo .html y ábrelo con doble clic en tu navegador; dentro de la vista previa del chat el botón puede no descargar.)
+```
+
+### 4 · Gemini (Nano Banana)
+**A · Con tu foto (la adjuntas en el mismo mensaje)**
+```
+Genera la PORTADA de un carrusel de Instagram.
+Texto exacto, tal cual, con sus tildes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~6% a los lados y nada importante en el 9% de abajo.
+FONDO: noche azul verdosa lisa con estrellas chicas, lomas de pasto dibujadas y una lápida grande de piedra clara que contiene todo; en la portada, cinco lápidas con el dibujo de cada objeto y una luna.
+PALETA (usa SOLO estos colores): #214A50 = noche: fondo · #D3CCBB = piedra: lápida · #5F8A45 = pasto: base de todas las láminas · #F3C64B = luna: línea de portada, título de la ironía y caja del CTA · #E4603F = coral: flores y palabra del CTA · #F6EBD3 = crema: títulos sobre la noche y letrero · #17292D = tinta: contornos y textos
+TIPOGRAFÍA:
+- título de portada: estilo Grenze Gotisch (800), letra de ~13% del alto; letra gótica que se lee bien en grande
+- nombre en la lápida: estilo Grenze Gotisch (800), letra de ~9% del alto; máximo 4 palabras
+- qué era / lo reemplazó: estilo Alegreya Sans (500 / 900), letra de ~3% del alto; «Lo reemplazó» en negrita terracota
+- letrero «todavía respira»: estilo Alegreya Sans (700), letra de ~3% del alto; solo si algo sigue vivo
+- CTA: estilo Alegreya Sans (700 / 900), letra de ~3% del alto; caja amarilla con la palabra resaltada
+COMPOSICIÓN DE ESTA SLIDE: título grande arriba, la línea con el cambio que lo causó y cinco lápidas con el dibujo de cada objeto; el personaje saluda.
+ELEMENTOS GRÁFICOS: una lápida por cosa · qué era + qué lo reemplazó · el mismo personaje en todas · la ironía antes del CTA
+EVITA: cosas que siguen vivas presentadas como muertas; años o cifras sin fuente; burlarse de quien aún lo usa; quedarse sin la ironía; confundirla con G02 (noticia) o G25.
+TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
+El texto debe verse nítido, sin letras inventadas ni palabras extra. Nada de marcas de agua.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**B · Con tu marca**
+```
+Genera la PORTADA de un carrusel de Instagram, imagen vertical 4:5, con MI marca en lugar de esta paleta.
+Mis colores: [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex]. Mi tipografía: [nombre o "sans ultra bold" / "serif elegante" / "manuscrita"].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+Mantén esta composición y cambia solo colores y letra:
+FONDO: noche azul verdosa lisa con estrellas chicas, lomas de pasto dibujadas y una lápida grande de piedra clara que contiene todo; en la portada, cinco lápidas con el dibujo de cada objeto y una luna.
+COMPOSICIÓN: título grande arriba, la línea con el cambio que lo causó y cinco lápidas con el dibujo de cada objeto; el personaje saluda.
+ELEMENTOS: una lápida por cosa · qué era + qué lo reemplazó · el mismo personaje en todas · la ironía antes del CTA
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (noche azul verdosa lisa con estrellas chicas, lomas de pasto dibujadas y una lápida grande de piedra clara que contiene todo; en la portada, cinco lápidas con el dibujo de cada objeto y una luna.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Perfecto. Ahora la slide [N] con EXACTAMENTE el mismo estilo, paleta, tipografía y márgenes que la imagen anterior. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición de esta slide: una lápida que ocupa la lámina: «aquí descansa», el nombre, la foto enmarcada, qué era y qué lo reemplazó; abajo el personaje y el letrero de lo que sigue vivo.
+(Si es la última slide, la composición es: «La ironía»: dos frases sobre lo que el cambio no reemplazó, una foto que lo muestra, el personaje y la caja del CTA.)
+TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+En la última imagen, corrige SOLO esta palabra: "[palabra mal escrita]" → "[palabra correcta]". No cambies nada más.
+```
+
+### 5 · ChatGPT (Imágenes)
+**A · Con tu foto (la adjuntas en el mismo mensaje)**
+```
+Crea la imagen de la PORTADA de un carrusel de Instagram.
+Escribe este texto EXACTO, respetando tildes y eñes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~6% a los lados y nada importante en el 9% de abajo.
+FONDO: noche azul verdosa lisa con estrellas chicas, lomas de pasto dibujadas y una lápida grande de piedra clara que contiene todo; en la portada, cinco lápidas con el dibujo de cada objeto y una luna.
+PALETA (usa SOLO estos colores): #214A50 = noche: fondo · #D3CCBB = piedra: lápida · #5F8A45 = pasto: base de todas las láminas · #F3C64B = luna: línea de portada, título de la ironía y caja del CTA · #E4603F = coral: flores y palabra del CTA · #F6EBD3 = crema: títulos sobre la noche y letrero · #17292D = tinta: contornos y textos
+TIPOGRAFÍA:
+- título de portada: estilo Grenze Gotisch (800), letra de ~13% del alto; letra gótica que se lee bien en grande
+- nombre en la lápida: estilo Grenze Gotisch (800), letra de ~9% del alto; máximo 4 palabras
+- qué era / lo reemplazó: estilo Alegreya Sans (500 / 900), letra de ~3% del alto; «Lo reemplazó» en negrita terracota
+- letrero «todavía respira»: estilo Alegreya Sans (700), letra de ~3% del alto; solo si algo sigue vivo
+- CTA: estilo Alegreya Sans (700 / 900), letra de ~3% del alto; caja amarilla con la palabra resaltada
+COMPOSICIÓN DE ESTA SLIDE: título grande arriba, la línea con el cambio que lo causó y cinco lápidas con el dibujo de cada objeto; el personaje saluda.
+ELEMENTOS GRÁFICOS: una lápida por cosa · qué era + qué lo reemplazó · el mismo personaje en todas · la ironía antes del CTA
+EVITA: cosas que siguen vivas presentadas como muertas; años o cifras sin fuente; burlarse de quien aún lo usa; quedarse sin la ironía; confundirla con G02 (noticia) o G25.
+TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Antes de generar, repíteme en una línea el texto que vas a escribir para confirmar que está bien.
+```
+**B · Con tu marca**
+```
+Crea la PORTADA de un carrusel de Instagram, vertical 4:5, con esta composición pero con MI identidad:
+colores [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex] y tipografía [descripción].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+FONDO: noche azul verdosa lisa con estrellas chicas, lomas de pasto dibujadas y una lápida grande de piedra clara que contiene todo; en la portada, cinco lápidas con el dibujo de cada objeto y una luna.
+COMPOSICIÓN: título grande arriba, la línea con el cambio que lo causó y cinco lápidas con el dibujo de cada objeto; el personaje saluda.
+ELEMENTOS: una lápida por cosa · qué era + qué lo reemplazó · el mismo personaje en todas · la ironía antes del CTA
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: el fondo es liso o tipográfico (noche azul verdosa lisa con estrellas chicas, lomas de pasto dibujadas y una lápida grande de piedra clara que contiene todo; en la portada, cinco lápidas con el dibujo de cada objeto y una luna.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Ahora la slide [N]. Mismo estilo, misma paleta, misma tipografía y mismo encuadre que la imagen anterior: es una serie. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición: una lápida que ocupa la lámina: «aquí descansa», el nombre, la foto enmarcada, qué era y qué lo reemplazó; abajo el personaje y el letrero de lo que sigue vivo.
+(Si es la última slide, la composición es: «La ironía»: dos frases sobre lo que el cambio no reemplazó, una foto que lo muestra, el personaje y la caja del CTA.)
+TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+```
+**Arreglar una palabra**
+```
+Edita la imagen anterior: cambia únicamente "[palabra mal escrita]" por "[palabra correcta]", con la misma letra y el mismo tamaño. Todo lo demás igual.
+```
+
+---
+
+## G86 · Todo lo que hizo por mí en 24 horas (un ayudante que aparece HACIENDO cada tarea)
+
+**Ejemplo:** @juliaanasantos · https://www.instagram.com/p/DgkY-76FTLw/ · 20.302 likes · 34.267 comentarios · 7 slides (es de una herramienta de IA: portada con una selfie y la mascota metida en la foto con la misma taza; después, una tarea por lámina con la mascota haciéndola, titular en pasado con exclamación, una frase fina y fondos marrón y azul que se alternan; cierre con la mascota saludando)
+
+**Visual detallado**
+```
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 70 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: foto real del lugar en la portada, con el ayudante parado dentro de la escena; las demás láminas en color liso que alterna tomate y manteca, con un piso más oscuro donde se apoya el ayudante.
+PALETA (usa SOLO estos colores): #E2492F = tomate: fondo, cintas de portada y zapatos del ayudante · #FBE0A0 = manteca: fondo alterno y palabra del CTA · #2A5BD7 = azul: el ayudante y la caja del CTA · #FFF3D6 = crema: textos sobre tomate, manos y hojas · #2B1A12 = café oscuro: contornos y textos
+TIPOGRAFÍA:
+- título de portada: Gabarito 900, 112 px; en cintas planas inclinadas, una idea por cinta
+- titular de la tarea: Gabarito 900, 112 px; en pasado y con exclamación
+- qué pasó: Gabarito 600, 46 px; una o dos frases
+- hojas y globos: Gabarito 700 / 900, 40 px; la prueba de la tarea
+- CTA: Gabarito 700 / 900, 50 px; caja azul con la palabra resaltada
+PORTADA: foto real a sangre, el título repartido en cintas de color y el ayudante grande con un objeto del lugar en la mano.
+SLIDES DEL MEDIO: titular arriba, una o dos frases, y abajo el ayudante haciendo la tarea junto a la prueba (el horario corregido, los estantes contados).
+CIERRE: lo que ganaste tú, la caja del CTA y el ayudante enorme saludando desde abajo.
+ELEMENTOS GRÁFICOS: el mismo ayudante en todas · siempre haciendo algo · verbo en pasado con exclamación · la prueba de la tarea a la vista
+EVITA: ayudante parado sin hacer nada; cambiarle el diseño entre láminas; tareas que no pasaron; mascotas de marcas ajenas; confundirla con G16 (allá el protagonista es lo que tú construiste).
+```
+
+> OJO: esta ficha lleva más de ~25 palabras por slide. Los modelos de imagen fallan tildes y listas largas: usa la VARIANTE C (fondo sin texto) y pon el texto con la opción HTML.
+
+### 1 · Guion (cualquier chat)
+```
+Arma un carrusel «todo lo que hizo por mí en 24 horas» de [N] slides para [MI CLIENTA IDEAL] sobre [TEMA].
+Mi negocio: [QUÉ VENDO Y A QUIÉN]. Mi ayudante es: [UNA PLANTILLA, LIBRETA, APARATO, SISTEMA O PRODUCTO QUE DE VERDAD USO].
+Lo que hizo en un día real: [LISTA DE TAREAS QUE SÍ PASARON]. Usa solo esas y no inventes resultados ni cifras.
+Por tarea: un titular en pasado con exclamación (máximo 7 palabras, empieza con el verbo), 1 o 2 frases de qué pasó (máximo 20 palabras) y qué está haciendo el ayudante en el dibujo, con qué objeto en la mano y qué prueba se ve al lado.
+Diseña al ayudante una sola vez: forma, colores, cara, brazos y zapatos. Repite esa descripción igual en todas las láminas.
+Portada: «Todo lo que [MI AYUDANTE] hizo por mí en 24 horas» + qué foto mía va de fondo.
+Ordena las tareas según la hora en que pasaron.
+Cierre: lo que gané yo ese día + «comenta [PALABRA] y te mando [REGALO: LO MISMO QUE USÉ]». Tutea.
+```
+
+### 2 · Claude Code
+```
+hazme un carrusel tipo G86 (Todo lo que hizo por mí en 24 horas (un ayudante que aparece HACIENDO cada tarea)) sobre [TEMA] para [MI NICHO]
+```
+
+### 3 · HTML en Claude, ChatGPT o Gemini (texto perfecto)
+```
+Actúa como diseñadora de carruseles de Instagram. Vas a construir el carrusel en HTML para que el texto salga perfecto (tildes, eñes y listas).
+
+GUION:
+[PEGA AQUÍ EL GUION APROBADO, SLIDE POR SLIDE, con el texto exacto de cada una]
+
+LIENZO: 1080 × 1350 px (vertical 4:5). Márgenes de seguridad: 70 px a los lados; nada importante en los 120 px de abajo (ahí tapa la interfaz de Instagram).
+FONDO: foto real del lugar en la portada, con el ayudante parado dentro de la escena; las demás láminas en color liso que alterna tomate y manteca, con un piso más oscuro donde se apoya el ayudante.
+PALETA (usa SOLO estos colores): #E2492F = tomate: fondo, cintas de portada y zapatos del ayudante · #FBE0A0 = manteca: fondo alterno y palabra del CTA · #2A5BD7 = azul: el ayudante y la caja del CTA · #FFF3D6 = crema: textos sobre tomate, manos y hojas · #2B1A12 = café oscuro: contornos y textos
+TIPOGRAFÍA:
+- título de portada: Gabarito 900, 112 px; en cintas planas inclinadas, una idea por cinta
+- titular de la tarea: Gabarito 900, 112 px; en pasado y con exclamación
+- qué pasó: Gabarito 600, 46 px; una o dos frases
+- hojas y globos: Gabarito 700 / 900, 40 px; la prueba de la tarea
+- CTA: Gabarito 700 / 900, 50 px; caja azul con la palabra resaltada
+PORTADA: foto real a sangre, el título repartido en cintas de color y el ayudante grande con un objeto del lugar en la mano.
+SLIDES DEL MEDIO: titular arriba, una o dos frases, y abajo el ayudante haciendo la tarea junto a la prueba (el horario corregido, los estantes contados).
+CIERRE: lo que ganaste tú, la caja del CTA y el ayudante enorme saludando desde abajo.
+ELEMENTOS GRÁFICOS: el mismo ayudante en todas · siempre haciendo algo · verbo en pasado con exclamación · la prueba de la tarea a la vista
+EVITA: ayudante parado sin hacer nada; cambiarle el diseño entre láminas; tareas que no pasaron; mascotas de marcas ajenas; confundirla con G16 (allá el protagonista es lo que tú construiste).
+TU FOTO: en el HTML pon la foto como <img src="fotos/foto-1.jpg"> a sangre. Guarda tu foto con ese nombre, en una carpeta fotos/ junto al archivo.
+TU PRODUCTO: pon la foto real de tu producto como <img src="fotos/producto.jpg"> y las variaciones como fotos/idea-1.jpg, fotos/idea-2.jpg… No las redibujes con CSS.
+
+CÓMO LO ENTREGAS:
+- UN solo archivo HTML. Cada slide es un <section class="slide"> de exactamente 1080×1350 px, uno debajo del otro, overflow hidden.
+- Fuentes de Google Fonts con <link>; nunca -apple-system ni fuentes del sistema.
+- Ningún texto puede salirse del slide ni quedar a menos de 70 px del borde. Si no cabe, acorta el texto: no bajes la letra por debajo de 36 px.
+- Arriba de todo, un botón "Descargar PNG" que use html2canvas (https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js) con scale: 2 y baje cada slide como slide-01.png, slide-02.png…
+- Tutea en todo el texto.
+Muéstrame el resultado en la vista previa (Canvas/Artifacts) y dime qué slide te costó más encajar.
+(Para bajar los PNG: descarga el archivo .html y ábrelo con doble clic en tu navegador; dentro de la vista previa del chat el botón puede no descargar.)
+```
+
+### 4 · Gemini (Nano Banana)
+**A · Con tu foto (la adjuntas en el mismo mensaje)**
+```
+Genera la PORTADA de un carrusel de Instagram.
+Texto exacto, tal cual, con sus tildes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~6% a los lados y nada importante en el 9% de abajo.
+FONDO: foto real del lugar en la portada, con el ayudante parado dentro de la escena; las demás láminas en color liso que alterna tomate y manteca, con un piso más oscuro donde se apoya el ayudante.
+PALETA (usa SOLO estos colores): #E2492F = tomate: fondo, cintas de portada y zapatos del ayudante · #FBE0A0 = manteca: fondo alterno y palabra del CTA · #2A5BD7 = azul: el ayudante y la caja del CTA · #FFF3D6 = crema: textos sobre tomate, manos y hojas · #2B1A12 = café oscuro: contornos y textos
+TIPOGRAFÍA:
+- título de portada: estilo Gabarito (900), letra de ~8% del alto; en cintas planas inclinadas, una idea por cinta
+- titular de la tarea: estilo Gabarito (900), letra de ~8% del alto; en pasado y con exclamación
+- qué pasó: estilo Gabarito (600), letra de ~3% del alto; una o dos frases
+- hojas y globos: estilo Gabarito (700 / 900), letra de ~3% del alto; la prueba de la tarea
+- CTA: estilo Gabarito (700 / 900), letra de ~4% del alto; caja azul con la palabra resaltada
+COMPOSICIÓN DE ESTA SLIDE: foto real a sangre, el título repartido en cintas de color y el ayudante grande con un objeto del lugar en la mano.
+ELEMENTOS GRÁFICOS: el mismo ayudante en todas · siempre haciendo algo · verbo en pasado con exclamación · la prueba de la tarea a la vista
+EVITA: ayudante parado sin hacer nada; cambiarle el diseño entre láminas; tareas que no pasaron; mascotas de marcas ajenas; confundirla con G16 (allá el protagonista es lo que tú construiste).
+TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+El texto debe verse nítido, sin letras inventadas ni palabras extra. Nada de marcas de agua.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**B · Con tu marca**
+```
+Genera la PORTADA de un carrusel de Instagram, imagen vertical 4:5, con MI marca en lugar de esta paleta.
+Mis colores: [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex]. Mi tipografía: [nombre o "sans ultra bold" / "serif elegante" / "manuscrita"].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+Mantén esta composición y cambia solo colores y letra:
+FONDO: foto real del lugar en la portada, con el ayudante parado dentro de la escena; las demás láminas en color liso que alterna tomate y manteca, con un piso más oscuro donde se apoya el ayudante.
+COMPOSICIÓN: foto real a sangre, el título repartido en cintas de color y el ayudante grande con un objeto del lugar en la mano.
+ELEMENTOS: el mismo ayudante en todas · siempre haciendo algo · verbo en pasado con exclamación · la prueba de la tarea a la vista
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: lleva tus fotos o capturas reales (foto real del lugar en la portada, con el ayudante parado dentro de la escena; las demás láminas en color liso que alterna tomate y manteca, con un piso más oscuro donde se apoya el ayudante.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Perfecto. Ahora la slide [N] con EXACTAMENTE el mismo estilo, paleta, tipografía y márgenes que la imagen anterior. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición de esta slide: titular arriba, una o dos frases, y abajo el ayudante haciendo la tarea junto a la prueba (el horario corregido, los estantes contados).
+(Si es la última slide, la composición es: lo que ganaste tú, la caja del CTA y el ayudante enorme saludando desde abajo.)
+TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+```
+**Arreglar una palabra**
+```
+En la última imagen, corrige SOLO esta palabra: "[palabra mal escrita]" → "[palabra correcta]". No cambies nada más.
+```
+
+### 5 · ChatGPT (Imágenes)
+**A · Con tu foto (la adjuntas en el mismo mensaje)**
+```
+Crea la imagen de la PORTADA de un carrusel de Instagram.
+Escribe este texto EXACTO, respetando tildes y eñes: "[TEXTO DE LA PORTADA]".
+FORMATO: imagen vertical 4:5. La imagen llega hasta el borde: sin marco, sin passepartout ni franjas blancas alrededor. Deja un margen limpio de ~6% a los lados y nada importante en el 9% de abajo.
+FONDO: foto real del lugar en la portada, con el ayudante parado dentro de la escena; las demás láminas en color liso que alterna tomate y manteca, con un piso más oscuro donde se apoya el ayudante.
+PALETA (usa SOLO estos colores): #E2492F = tomate: fondo, cintas de portada y zapatos del ayudante · #FBE0A0 = manteca: fondo alterno y palabra del CTA · #2A5BD7 = azul: el ayudante y la caja del CTA · #FFF3D6 = crema: textos sobre tomate, manos y hojas · #2B1A12 = café oscuro: contornos y textos
+TIPOGRAFÍA:
+- título de portada: estilo Gabarito (900), letra de ~8% del alto; en cintas planas inclinadas, una idea por cinta
+- titular de la tarea: estilo Gabarito (900), letra de ~8% del alto; en pasado y con exclamación
+- qué pasó: estilo Gabarito (600), letra de ~3% del alto; una o dos frases
+- hojas y globos: estilo Gabarito (700 / 900), letra de ~3% del alto; la prueba de la tarea
+- CTA: estilo Gabarito (700 / 900), letra de ~4% del alto; caja azul con la palabra resaltada
+COMPOSICIÓN DE ESTA SLIDE: foto real a sangre, el título repartido en cintas de color y el ayudante grande con un objeto del lugar en la mano.
+ELEMENTOS GRÁFICOS: el mismo ayudante en todas · siempre haciendo algo · verbo en pasado con exclamación · la prueba de la tarea a la vista
+EVITA: ayudante parado sin hacer nada; cambiarle el diseño entre láminas; tareas que no pasaron; mascotas de marcas ajenas; confundirla con G16 (allá el protagonista es lo que tú construiste).
+TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Si un elemento pide un texto que no te di (una nota al margen, una etiqueta, una pantalla), déjalo sin letras: no inventes palabras ni rellenes con texto de mentira.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
+Antes de generar, repíteme en una línea el texto que vas a escribir para confirmar que está bien.
+```
+**B · Con tu marca**
+```
+Crea la PORTADA de un carrusel de Instagram, vertical 4:5, con esta composición pero con MI identidad:
+colores [FONDO #hex] · [TEXTO #hex] · [ACENTO #hex] y tipografía [descripción].
+Texto exacto: "[TEXTO DE LA PORTADA]".
+FONDO: foto real del lugar en la portada, con el ayudante parado dentro de la escena; las demás láminas en color liso que alterna tomate y manteca, con un piso más oscuro donde se apoya el ayudante.
+COMPOSICIÓN: foto real a sangre, el título repartido en cintas de color y el ayudante grande con un objeto del lugar en la mano.
+ELEMENTOS: el mismo ayudante en todas · siempre haciendo algo · verbo en pasado con exclamación · la prueba de la tarea a la vista
+```
+**C · Solo fondo, sin texto**
+```
+Esta ficha no necesita un fondo generado con IA: lleva tus fotos o capturas reales (foto real del lugar en la portada, con el ayudante parado dentro de la escena; las demás láminas en color liso que alterna tomate y manteca, con un piso más oscuro donde se apoya el ayudante.)
+Usa la opción «HTML en cualquier chat» para armarla con el texto perfecto, o la variante A/B si quieres que el modelo haga la slide completa.
+```
+**Seguir con el slide N**
+```
+Ahora la slide [N]. Mismo estilo, misma paleta, misma tipografía y mismo encuadre que la imagen anterior: es una serie. Texto exacto: "[TEXTO DE LA SLIDE N]".
+Composición: titular arriba, una o dos frases, y abajo el ayudante haciendo la tarea junto a la prueba (el horario corregido, los estantes contados).
+(Si es la última slide, la composición es: lo que ganaste tú, la caja del CTA y el ayudante enorme saludando desde abajo.)
+TU FOTO: adjunta tu foto en este mismo mensaje y úsala de fondo: soy yo. No cambies mi cara, mi pelo ni mi ropa; puedes recortarla a 4:5.
+TU PRODUCTO: adjunta en este mismo mensaje la foto real de tu producto y úsala tal cual: no cambies su forma, su color ni su etiqueta.
+Lo que aparece entre «» en la descripción es solo un ejemplo de tono: no lo escribas. En la imagen va SOLO el texto exacto.
+Si la slide lleva foto, conserva sus colores reales: la paleta es para el texto y los elementos, no para teñir la foto.
 ```
 **Arreglar una palabra**
 ```

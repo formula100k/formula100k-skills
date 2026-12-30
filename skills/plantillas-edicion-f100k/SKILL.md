@@ -100,6 +100,7 @@ Lee su guion, su video o su tema y propón **2 plantillas** (nombre — por qué
 | «Siempre / nunca», bien y mal | Siempre / Nunca · Antes y ahora |
 | Dos puntos de vista | Dos de ti · Novato vs. experto |
 | Clase larga horizontal | YouTube educativo · YouTube notitas |
+| Video horizontal corto: cuenta algo que le pasó, o da una opinión | Reality horizontal · Conversación horizontal |
 | Video largo para sacar reels | Clips rankeados |
 | Grabó una escena sin hablar (llega, trabaja, celebra) y la quiere como película | Tu video hecho película |
 | Solo un tema, no quiere grabarse | Avatar 3D · Avatar con poses |

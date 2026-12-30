@@ -1,0 +1,20 @@
+{
+ "dur": 10.3,
+ "colores": {"acento": "#F2D36B", "tinta": "#17141c", "hueso": "#f5f1e8"},
+ "luz_corte": 985,
+ "escenas": [
+  {"t": 0, "tipo": "camara", "destello": true, "b": [{"molde": "cruz", "g": {"t": "cafetería", "w": 1}, "a": {"t": "tu", "w": 0}}]},
+  {"t": 0.95, "tipo": "lienzo", "fondo": "acento", "abre": true,
+   "b": [{"molde": "libre", "l": [{"t": "llena", "w": 3, "e": "grot_b", "abre": -1, "an": 900, "x": 110, "y": 420}, {"t": "los sábados", "w": 4, "x": 120, "y": 580}]}],
+   "fotos": [{"f": "fotos/r_taza.png", "h": 820, "x": 1080, "y": 230, "de": "aba"}]},
+  {"t": 2.0, "tipo": "camara", "b": [{"molde": "lado", "lado": "izq", "g": {"t": "vacía", "w": 7}, "z": {"t": "los martes", "w": 8}}]},
+  {"t": 3.2, "tipo": "solo", "dx": -330, "b": [{"molde": "lado", "lado": "der", "claro": true, "x": 985, "a": {"t": "no te faltan", "w": 10}, "g": {"t": "clientes", "w": 13}, "y": 540}]},
+  {"t": 4.5, "tipo": "camara", "b": [{"molde": "lado", "lado": "izq", "a": {"t": "te falta una", "w": 14}, "g": {"t": "razón", "w": 17, "e": "serif", "c": "acento"}, "z": {"t": "para volver", "w": 18}}]},
+  {"t": 6.2, "tipo": "insercion", "f": "fotos/local.jpg", "corre": 330, "x": 600,
+   "b": [{"molde": "lado", "lado": "der", "x": 1000, "a": {"t": "ponle nombre al", "w": 20}, "g": {"t": "martes", "w": 23, "e": "serif_l", "c": "hueso"}, "y": 560}]},
+  {"t": 7.5, "tipo": "columnas", "c": [
+   {"f": "fotos/pan.jpg", "en": 7.5, "t": "PAN CALIENTE", "w": 24},
+   {"f": "fotos/taza.jpg", "en": 8.3, "t": "CAFÉ NUEVO", "w": 26},
+   {"f": "fotos/local.jpg", "en": 9.05, "t": "TU MESA", "w": 29}]}
+ ]
+}

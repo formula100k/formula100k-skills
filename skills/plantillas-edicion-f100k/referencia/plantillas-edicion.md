@@ -1,4 +1,4 @@
-# Plantillas de edición (268)
+# Plantillas de edición (270)
 
 Generado desde `plantillas-edicion.json` (la fuente de verdad: si cambias algo, cámbialo ahí). Una fila por plantilla: nombre · qué se ve · qué necesitas · comando · motor.
 
@@ -52,7 +52,7 @@ Generado desde `plantillas-edicion.json` (la fuente de verdad: si cambias algo, 
 | **Tu video hecho película** (también: Celular a cine, Mi video como película, Cine desde tu celular) | Tu toma del celular vuelve a filmarse como escena de película: los mismos movimientos, tu misma cara y un plano de cine distinto cada 2 segundos. | Un clip de 6 a 15 s con el celular apoyado, una foto tuya de cuerpo entero con la misma ropa y créditos de Higgsfield. | `convierte mi video en película con la plantilla «Tu video hecho película»` | `celular-a-cine-f100k` → seedance-2-5-vs-wan-3 · módulo Edición |
 | **Edición girlie** (también: Girlie, Estilo girlie, Edición TikTok, Una palabra a la vez con memes) | Tú a cámara al estilo nativo de TikTok: corte sin aire, una palabra a la vez color crema arriba de tu cabeza, pruebas reales cuando nombras algo y, en cada chiste, un meme, una nota a mano, un zoom seco o brillos. Si es una serie, su sello se repite en cada capítulo. | Tu video grabado vertical (con aire arriba de tu cabeza). Opcional: capturas o memes de lo que nombras y el nombre y número de tu serie. | `edita mi video con la plantilla «Edición girlie»` | `edicion-girlie-f100k` → hablado · módulo Edición |
 
-## YouTube 16:9 (11)
+## YouTube 16:9 (12)
 
 | Nombre | Qué se ve | Necesita | Comando | Motor |
 |---|---|---|---|---|
@@ -67,6 +67,7 @@ Generado desde `plantillas-edicion.json` (la fuente de verdad: si cambias algo, 
 | **Motion para YouTube** | Etiquetas, comparativas, tarjetas y capítulos en 16:9 en los espacios libres del cuadro. | Tu video horizontal (archivo o enlace). | `edita mi video con la plantilla «Motion para YouTube»` | `motion-youtube-f100k` → overlays 16:9 · módulo Edición |
 | **Takeover a pantalla completa** (también: Takeover) | En los momentos clave tu cara sale y entra una animación que llena la pantalla. | Tu video horizontal. | `edita mi video con la plantilla «Takeover a pantalla completa»` | `motion-takeover-f100k` → takeover · módulo Edición |
 | **Pizarra para grabar** | Una pizarra blanca 16:9 por bloque, con capturas reales de la fuente, para grabar tu video de YouTube encima. | El enlace de la entrevista, podcast o charla que vas a comentar. | `hazme la pizarra para grabar con la plantilla «Pizarra para grabar» de [ENLACE]` | `pizarra-youtube-f100k` → pizarra · módulo Animación |
+| **Conversación horizontal** (también: Edición conversación horizontal, Edición conversación) | Tú en blanco y negro, la palabra clave gigante cruzando detrás de tu cabeza y cortes a color con la foto de lo que nombras. | Tu video horizontal hablado (mejor de menos de 40 s) y fotos de lo que nombras. El recorte es lento: déjalo trabajando. | `edita mi video con la plantilla «Conversación horizontal»` | `edicion-conversacion-horizontal-f100k` → conversación horizontal · plugin formula100k |
 
 ## Sin grabar (6)
 

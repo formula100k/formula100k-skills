@@ -119,7 +119,7 @@ else:
                 e=o.evaluated_get(dg);w=e.matrix_world;P+=[w@Vector(c) for c in e.bound_box]
         P=np.array([p[:] for p in P]);return P.min(0),P.max(0)
     fs=np.linspace(L0,L1,6) if ANIM else [1];mn,mx=cajas(fs);tam=np.maximum(mx-mn,1e-6);an_=math.radians(abs(AZ));ancho=tam[0]*math.cos(an_)+tam[1]*math.sin(an_) if ANIM else math.hypot(tam[0],tam[1])
-    k=min(1.85/tam[2],(1.45 if ANIM else 1.2)/ancho)*float(FI.get('tamano',1));alto=tam[2]*k;PED=0 if ANIM or alto>1.35 else min(.55,1.72-alto)
+    GIRO=float(FI.get('giro',0 if ANIM else 20));k=min(1.85/tam[2],(1.45 if ANIM else 1.35 if abs(GIRO)<=40 else 1.2)/ancho)*float(FI.get('tamano',1));alto=tam[2]*k;PED=0 if ANIM or alto>1.35 else min(.42,.12+alto*.4,1.72-alto)
     pies.scale=(k,)*3;c=(mn+mx)/2;pies.location=(-c[0]*k,-c[1]*k,-mn[2]*k);eje.location.z=PED
     print('MODELO alto',round(float(alto),2),'pedestal',round(float(PED),2),'animado',ANIM)
     hechos=set()
@@ -143,9 +143,14 @@ else:
                         [t.links.remove(l) for l in list(b.inputs[nm].links)];b.inputs[nm].default_value=v
                     b.inputs['Subsurface Scale'].default_value=.05;n.l(n.bump(h.outputs[0],.5,.016),b.inputs['Normal'])
     if PED:
-        bpy.ops.mesh.primitive_cylinder_add(vertices=96,radius=min(.5,max(.3,ancho*k/2+.04)),depth=PED,location=(0,0,PED/2));o=bpy.context.object;w=o.modifiers.new('b','BEVEL');w.width=.02;w.segments=4;n=N('pedestal');n.pbr(lin(COL.get('detalle','#efe4d0')),.5);n.aov('id',1.0);n.aov('parte',6.0);o.data.materials.append(n.m)
+        # la base se mide donde el objeto se apoya: un asa o una correa no la agrandan
+        dg=bpy.context.evaluated_depsgraph_get();B=[]
+        for o in mallas:
+            e=o.evaluated_get(dg);q=e.to_mesh();v=np.empty(len(q.vertices)*3,np.float32);q.vertices.foreach_get('co',v);w=np.array(e.matrix_world);v=v.reshape(-1,3)@w[:3,:3].T+w[:3,3];e.to_mesh_clear();B.append(v[v[:,2]<PED+alto*.06])
+        B=np.concatenate(B);cb=(B.min(0)+B.max(0))/2;rb=float(np.hypot(*(B[:,:2]-cb[:2]).T).max())
+        bpy.ops.mesh.primitive_cylinder_add(vertices=96,radius=min(.62,max(.2,rb+.03)),depth=PED,location=(float(cb[0]),float(cb[1]),PED/2));o=bpy.context.object;w=o.modifiers.new('b','BEVEL');w.width=.02;w.segments=4;n=N('pedestal');n.pbr(lin(COL.get('detalle','#efe4d0')),.5);n.aov('id',1.0);n.aov('parte',6.0);o.data.materials.append(n.m);o.parent=eje;o.location.z-=PED
         for q in o.data.polygons:q.use_smooth=len(q.vertices)==4
-    GIRO=float(FI.get('giro',0 if ANIM else 60));FRENTE=0 if ANIM or 'angulo' in FI else -20      # un objeto muestra su frente todo el video
+    FRENTE=0 if ANIM or 'angulo' in FI else AZ-4      # un objeto mira a la cámara: su frente se lee todo el video
     def poner(f):
         if ANIM:sc.frame_set(int(L0+f%max(1,L1-L0)))
         eje.rotation_euler.z=math.radians(GIRO*((f/max(1,TOTAL-1))-.5)+FRENTE)

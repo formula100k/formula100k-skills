@@ -93,7 +93,7 @@ def comic(q,f):
             l=G(q.L,.8);t=l+(dot-.5)*.42;c=np.where((t>.62)[...,None],hx(cs[2]),np.where((t>.24)[...,None],hx(cs[1]),hx(cs[0])));o=np.where(M[...,None],c,o)
     e=tinta(q,.35,q.lm);o=mix(o,ink,np.clip(e*q.lm*1.,0,1));o=mix(o,ink,borde(q.lm,2)*.9);o=mix(o,ink,borde(q.ti,2)*.9)
     ed=tinta(q,.5,q.su)*q.su;o=mix(o,ink,G(ed,.7)*.9)
-    k=luz(q,(-.62,.62,.5),2.2);base=np.zeros((RH,RW,3),np.float32)+hx('#fff1d6');sh=np.zeros((RH,RW,3),np.float32)+hx('#8b6fc0')
+    k=luz(q,(-.45,.5,.75) if PRO else (-.62,.62,.5),2.2);base=np.zeros((RH,RW,3),np.float32)+hx('#fff1d6');sh=np.zeros((RH,RW,3),np.float32)+hx('#8b6fc0')
     if 'traje' in COL:base[:]=hx(COL['traje']);sh[:]=osc(hx(COL['traje']),.6)
     dt=COL.get('detalle','#ff6a3d');vi=COL.get('visor','#19c3c9')
     for M,a,b in((q.gu,dt,'#a02a4f'),(q.bo,dt,'#8e2350'),(q.ar,'#ffc93c','#c9702f'),(q.pe,'#ffc93c','#c9702f'),(q.v,vi,'#12305e'),(q.pd,'#ffc93c','#c9702f')):base[M]=hx(a);sh[M]=hx(b) if a[0]=='#' and a in('#ff6a3d','#ffc93c','#19c3c9') else osc(hx(a))
@@ -153,7 +153,9 @@ def mapa(q,f):
     o=mix(hx('#03141c'),hx('#5fb0ae'),b**1.25);o=mix(o,hx('#c8fff0'),cu[sl]*.20)
     vi=st(330,760,np.hypot((xx-360)*1.3,yy-640));o=o*(1-.6*vi[...,None])
     som=G(np.roll(q.mb.astype(np.float32),(round(26*S),round(-22*S)),(0,1)),13);o=o*(1-.75*som[...,None])
-    k=luz(q,(.55,.62,.55));tx=q.C.mean(-1);c=mix(hx('#06222b'),hx('#e6fff8'),np.clip(.10+.72*np.clip(k,0,1)*(.45+.7*tx)+.12*tx,0,1));c=np.where(q.v[...,None],mix(hx('#04161d'),hx('#ffd23e'),np.clip(k,0,1)**2.2),c)
+    k=luz(q,(.55,.62,.55));tx=q.C.mean(-1)
+    if PRO and q.mb.any():lo,hi=np.percentile(tx[q.mb&~q.pd] if (q.mb&~q.pd).any() else tx[q.mb],(4,98));tx=np.clip((tx-lo)/max(hi-lo,.25),0,1)*1.25-.1      # sin color, lo claro y lo oscuro se separan más para que las letras se lean
+    c=mix(hx('#06222b'),hx('#e6fff8'),np.clip(.10+.72*np.clip(k,0,1)*(.45+.7*tx)+.12*tx,0,1));c=np.where(q.v[...,None],mix(hx('#04161d'),hx('#ffd23e'),np.clip(k,0,1)**2.2),c)
     o=mix(o,c,q.m);o=mix(o,hx('#04161d'),gordo(tinta(q,.5),2)*.6*q.mb);o=mix(o,1.,borde(q.mb,4))
     n=min(1,f/16);n=1-(1-n)**2
     def fn(d):

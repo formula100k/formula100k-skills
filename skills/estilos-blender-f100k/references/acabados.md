@@ -18,7 +18,7 @@ Un sujeto 3D en movimiento y diez formas de dibujarlo. Aquí no hay `escena.py`:
 
 | Clave | Qué hace |
 |---|---|
-| `giro` | grados que gira el objeto en todo el video (60 de fábrica, así su frente se ve siempre; 0 lo deja quieto) |
+| `giro` | grados que gira el objeto en todo el video (20 de fábrica: su frente y sus letras se leen todo el video; 0 lo deja quieto; más de 40 muestra los lados, pero las letras se van hacia el borde) |
 | `angulo` | desde dónde se mira: 0 de frente, 28 de fábrica, 75 casi de lado (bueno para animales) |
 | `tamano` | 1 de fábrica; 1.2 lo agranda |
 | `avanza` | metros por segundo que corre el suelo si tu personaje camina en su sitio (1.1 es un paso normal) |
@@ -41,6 +41,7 @@ Los demás no llevan texto. El astronauta con «Archivo lunar» siempre está en
 `"acabado": "todos"`: un estilo distinto cada segundo, sin cortar el movimiento. Lleva los textos de todos: complétalos o déjalos vacíos.
 
 ## Qué mirar en la hoja
+- ¿Su nombre o etiqueta se lee en todos los cuadros? El frente del modelo tiene que mirar hacia -Y en Blender; si salió de lado, corrígelo en el modelo.
 - ¿El producto se reconoce sin leer nada? Si no, cambia `angulo` o mejora `modelo.py`.
 - ¿Algún texto tapa al sujeto o no cabe? Acórtalo.
 - ¿El color del producto se pierde con el fondo? Prueba otro acabado antes que otro color.

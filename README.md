@@ -117,6 +117,7 @@ de cine. Dices «edita mi video con la plantilla …» y funciona sin instalar n
 - `guionizacion-humanizada` — Quitar el tono de IA y aplicar voz personal
 - `carrusel-viral-formula100k` — Carruseles completos slide por slide
 - `multiplicador-de-contenido` — Convertir 1 idea en múltiples formatos
+- `multiplicador-de-tomas-f100k` — Una grabación, varios videos: mira tus tomas, propone qué videos distintos salen y, cuando apruebas, los edita en vertical con título y subtítulos. Tú pones la voz. Sin créditos. Probada en Mac con chip Apple; en Windows todavía no
 - `optimizador-cta-formula100k` — Analizar y mejorar llamados a la acción
 - `corrector-guiones-formula100k` — Revisión profunda de guiones
 - `evaluador-ganchos-formula100k` — Evaluar la viralidad de hooks

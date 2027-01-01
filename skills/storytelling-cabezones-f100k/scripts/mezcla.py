@@ -27,13 +27,46 @@ def musica(c,d):
             if m>0:o[p:p+m]+=1.1*g[:m]
         k+=1
     o=grave(o[:n],fc);return o/(np.sqrt(np.mean(o**2))+1e-9)
+# ---- tema con ritmo: un solo motivo (contrabajo, marimba, piano, batería grave); cada tramo arranca en el tiempo fuerte
+RI={'ritmo':[(38,[53,57,60]),(43,[53,59,62]),(36,[52,55,59]),(45,[55,58,61])],'ritmo-suave':[(38,[53,57,60]),(43,[53,59,62])],
+ 'ritmo-tenso':[(38,[53,56,60]),(37,[53,56,59])],'ritmo-duda':[(43,[53,58,62]),(45,[55,58,61])],'ritmo-alegre':[(41,[52,57,60]),(43,[53,59,62]),(40,[55,59,62]),(45,[55,60,64])]}
+def ritmo(c,d,final):
+    n=int(d*SR);o=np.zeros(n);b=60/104;SW=.62;hz=lambda m:440*2**((m-69)/12);tenso=c=='ritmo-tenso';lleno=c in('ritmo','ritmo-alegre')
+    def pon(t,y,g):
+        i=int(t*SR);m=min(len(y),n-i)
+        if m>0:o[i:i+m]+=y[:m]*g
+    def nota(m,d,q,ar,fm=0,q2=5):
+        t=np.arange(int(d*SR))/SR;f=2*np.pi*hz(m)*t;return np.minimum(1,t/.006)*np.exp(-t*q)*np.minimum(1,(d-t)/.04)*sum(a*np.sin(h*f+fm*np.exp(-t*5)*np.sin(f))*np.exp(-t*q2*(h>1)) for h,a in ar)
+    bajo=lambda m,d=.5:nota(m,d,4.5,((1,1),(2,.55),(3,.28)));mar=lambda m:nota(m,.7,7,((1,1),(3.9,.22)),q2=22);pia=lambda m,d:nota(m,d,2.6,((1,1),),.9)
+    comp=int(d/b)
+    for j in range(comp+1):
+        t=j*b;q=j%4;ba,vo=RI[c][(j//4)%len(RI[c])]
+        if final and t>d-1.3: break
+        if q==0:pon(t,bajo(ba),.6)
+        elif q==2:pon(t,bajo(ba if tenso else ba+7),.5)
+        elif q==3 and not tenso:pon(t+SW*b,bajo(ba+(10 if j%8==3 else -1),.3),.4)
+        if tenso and q==0:
+            for x in vo:pon(t,pia(x-12,1.9),.42)
+        elif not tenso and q in(1,3):
+            for x in vo:pon(t,pia(x,.42),.3)
+        if tenso or q in(0,2) and c!='ritmo-duda':pon(t,tono(62,46,.3,13),.6 if q==0 else .36)
+        if lleno and q in(1,3):pon(t,ruido(.16,lambda u:np.exp(-u*4.2),1900),.2)
+        if lleno:
+            for z,x in(((0,69),(.5,72),(1,74),(2.5,72),(3,69)) if (j//4)%2==0 else((0,67),(.5,69),(1.5,65),(3,64))):
+                if int(z)==q:pon(t+(z%1>0)*SW*b,mar(x),.62)
+    if final:
+        for x in(36,52,55,59,62):pon(min(j*b,max(0,d-1)),pia(x,1),.3)
+    return grave(o,2600)/.2
 voz=np.zeros(N)
 for v in V:
     w=wave.open(v['f']);s=np.frombuffer(w.readframes(w.getnframes()),'<i2')/32768;i=int(v['t0']*SR);m=min(len(s),N-i);voz[i:i+m]+=s[:m]
 mus=np.zeros(N);C=D['climas'] or [[0,'calma']]
 for i,(t,c) in enumerate(C):
-    if c not in AC and c!='silencio': sys.exit(f'No existe el clima «{c}». Hay: silencio, '+', '.join(AC))
-    fin=C[i+1][0] if i+1<len(C) else N/SR;a=max(0,t-(.4 if i else 0));d=min(N/SR,fin+.6)-a;s=musica(c,d);e=np.ones(len(s));z=int(.6*SR);e[:z]=np.linspace(0,1,z)[:len(e)] if i else 1;e[-z:]*=np.linspace(1,0,min(z,len(e)));p=int(a*SR);m=min(len(s),N-p);mus[p:p+m]+=(s*e)[:m]
+    if c not in AC and c not in RI and c!='silencio': sys.exit(f'No existe el clima «{c}». Hay: silencio, '+', '.join([*AC,*RI]))
+    fin=C[i+1][0] if i+1<len(C) else N/SR
+    if c in RI:   # entra a tiempo y corta en seco: el silencio del remate se tiene que notar
+        p=int(t*SR);s=ritmo(c,fin-t,i+1==len(C))[:N-p];z=min(len(s),int(.06*SR));s[len(s)-z:]*=np.linspace(1,0,z);mus[p:p+len(s)]+=s;continue
+    a=max(0,t-(.4 if i else 0));d=min(N/SR,fin+.6)-a;s=musica(c,d);e=np.ones(len(s));z=int(.6*SR);e[:z]=np.linspace(0,1,z)[:len(e)] if i else 1;e[-z:]*=np.linspace(1,0,min(z,len(e)));p=int(a*SR);m=min(len(s),N-p);mus[p:p+m]+=(s*e)[:m]
 k=int(.25*SR);env=np.sqrt(np.convolve(np.pad(voz**2,(k//2,k-k//2-1)),np.ones(k)/k,'valid')) if k<6000 else None
 if env is None:
     cs=np.cumsum(np.insert(voz**2,0,0));i0=np.clip(np.arange(N)-k//2,0,N);i1=np.clip(np.arange(N)+k//2,0,N);env=np.sqrt(np.maximum(0,cs[i1]-cs[i0])/k)

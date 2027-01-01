@@ -33,8 +33,14 @@ En 35–45 s caben los 7 con 6 a 8 frases. En 90–120 s, los momentos 3 a 5 se 
 - Números en palabras dentro de `lineas.json` («cuarenta años»): así los dice bien la voz.
 - Nada de «pero antes, una cosa…», «mira esto» ni «no vas a creer».
 
-## Gancho en pantalla
-De 2 a 5 palabras en dos o tres líneas, la importante en color. Dice lo mismo que la primera frase hablada. Se queda hasta que la voz termina esa idea.
+## Gancho
+**Lo que se ve:** la escena más fuerte de la historia, con la acción ya empezada. El objeto, animal o personaje del caso sale enorme y haciendo algo. Las dos personas del sofá entran después; abrir con ellas sentadas conversando no frena a nadie.
+Si hay un video de referencia, mira su primer cuadro a tamaño real: qué se ve, de qué tamaño y qué está pasando. Monta esa misma situación con tu dibujo.
+
+**Lo que se lee:** de 2 a 5 palabras en dos o tres líneas, con el hecho o el duelo («Tu perro contra un lobo»). La moraleja («no pidas ayuda antes de probar») va a mitad o al final. Dice lo mismo que la primera frase hablada y se queda hasta que la voz termina esa idea.
+
+## Cierre
+Antes del paso pequeño, una de las dos dice en voz alta qué significa la historia para la vida o el negocio de quien mira, con la imagen del caso («lo que te funciona lo descubres tú, probando»). Un consejo suelto sin esa explicación deja el video a medias.
 
 ## Lo que se ve y nadie comenta
 Elige **un** objeto o animal que aparezca en casi todos los mundos sin que nadie lo mencione, cambiando un poco cada vez, y que haga algo en el cierre. En el motor ya hay un cerdo; puedes dibujar otro que tenga que ver con el negocio. Es lo que hace volver a ver el video.

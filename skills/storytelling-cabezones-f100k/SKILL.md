@@ -15,6 +15,7 @@ La primera vez se descarga un modelo de transcripción (unos 500 MB). Después t
 ## 1. Guion
 Lee `references/storytelling.md`.
 - **Si trae guion propio, no lo reescribas:** corrige erratas y propone lo demás aparte.
+- **Si parte de un video viral de referencia, mira primero qué lo hizo viral:** lee la transcripción completa y los comentarios más votados, y nombra en una línea el momento o la discusión que movió a la gente. Eso va dentro del guion, contado a su manera, y con su propia escena. El título no basta. Copia la idea, nunca el texto ni el dibujo. Cada dato se comprueba en su fuente original.
 - Si trae una idea, haz solo las preguntas que falten de los «5 datos» y escribe el guion.
 - Todo sale de SU rubro. La panadería de la plantilla es un ejemplo inventado: no puede quedar nada de ella.
 
@@ -38,6 +39,9 @@ Lee `references/motor.md` y reescribe `CORTO/escenas.js` en este orden: elenco �
 - Alterna general, primer plano y objeto. Nunca tres generales seguidos.
 - El objeto sembrado sale en casi todos los mundos y hace algo en el cierre.
 - **Nada con cara de maqueta.** Cada mundo lleva gente con cara y ropa propias, objetos con 2 o 3 detalles que se reconozcan y algo que se mueva atrás. Un óvalo, un muñeco sin rasgos o un fondo vacío es un borrador: termínalo antes de mostrarlo.
+- **Un solo tema de música.** En curiosidades y humor usa los climas `ritmo…` y `silencio` en los remates; no pegues ambientes distintos cada pocos segundos (`references/motor.md`, Sonido).
+- **El primer plano no es el sofá:** abre con la escena fuerte del caso, enorme y en movimiento (`references/storytelling.md`, Gancho).
+- **Estilo plumón sobre papel:** fondo en un solo tono, personajes a color, letra a mano. Viene hecho en el motor; elige los colores de cada mundo (`references/motor.md`, Estilo).
 - No dibujes personajes, logos ni marcas ajenas.
 
 ## 4. Mirar y corregir
@@ -63,5 +67,6 @@ Para retocar, cambia solo esa parte de `escenas.js` y repite los pasos 4 y 5.
 | `la frase 2 no dice «x»` | Usa la palabra tal como está en `lineas.json`, con tilde |
 | `Falta el audio de la frase N` | Pon `voz/0N.*` o corre `voz.py` |
 | `Necesitas Google Chrome` | Instala Chrome |
-| `subtítulo muy ancho` | Parte la frase con una coma en `lineas.json` y repite `tiempos.py` |
+| `la letra a mano no tiene «x»` | Escribe ese signo con palabras |
+| `… is not defined` en un corto viejo | Ese corto usa el motor anterior: sigue con su propia carpeta `motor/`, no la reemplaces |
 | Bocas o planos a destiempo | `tiempos.py CORTO --modelo large-v3-turbo` (descarga más grande) |
